@@ -79,8 +79,7 @@ Site Internet/
 ## Credits
 
 - **Brskyng**
-- **Malefikosse**
-- **the Jewblade**
+- **Malefikosse and The Jewblade**
 
 ---
 
