@@ -18,26 +18,21 @@ L’interface s’inspire du style graphique de **Persona 3 Reload**.
 
 ## Voir le site
 
-[**Accéder au wiki Persona**](https://brskyng.github.io/)
+[**Accéder au wiki Persona**](https://brskyng.github.io/Persona-Wiki/)
 
 ## Publication sur GitHub Pages
 
-La page d’accueil du wiki se trouve actuellement dans `False/index.html`. Pour qu’elle s’affiche directement à l’adresse `https://brskyng.github.io/`, le contenu du dossier `False` doit être publié à la racine du site avec `index.html` comme page d’accueil.
+La page d’accueil est le fichier `index.html` à la racine du dépôt. GitHub Pages doit publier la branche du projet depuis la racine (`/`). Le site du dépôt **Persona-Wiki** est alors accessible à l’adresse `https://brskyng.github.io/Persona-Wiki/`.
+
+Ne pas utiliser l’ancienne adresse `/Persona-Wiki/False/index.html` : la page d’accueil du site n’est plus dans ce dossier.
 
 ## Contenu du projet
 
 | Element | Description |
 | --- | --- |
-| `False/index.html` | Page d’accueil du wiki |
-| `False/presentation.html` | Présentation de la franchise Persona |
-| `False/infos.html` | Informations sur les jeux et personnages |
-| `False/galerie.html` | Galerie d'images |
-| `False/credits.html` | Crédits du projet |
-| `False/contact.html` | Informations de contact |
-| `False/style.css` | Mise en forme du site |
-| `False/images/` | Images utilisées dans le wiki |
-| `Persona 3 Reload Pause Menu.htm` | Référence graphique du menu de Persona 3 Reload |
-| `Persona 3 Reload Pause Menu_files/` | Ressources locales de la référence graphique |
+| `index.html` | Page d’accueil complète du wiki, avec styles intégrés |
+| `False/` | Anciens fichiers de pages du prototype |
+| `README.md` | Présentation du projet |
 
 ## Technologies
 
@@ -49,30 +44,10 @@ La page d’accueil du wiki se trouve actuellement dans `False/index.html`. Pour
 
 ```text
 Site Internet/
+├── index.html
 ├── False/
-│   ├── index.html
-│   ├── presentation.html
-│   ├── infos.html
-│   ├── galerie.html
-│   ├── credits.html
-│   ├── contact.html
-│   ├── style.css
-│   └── images/
-├── Persona 3 Reload Pause Menu.htm
-├── Persona 3 Reload Pause Menu_files/
 └── README.md
 ```
-
-## Pages prévues
-
-- Accueil
-- Présentation de la franchise
-- Informations sur les jeux
-- Personnages principaux
-- Personas
-- Social Links
-- Galerie
-- Crédits et contact
 
 ## Credits
 
