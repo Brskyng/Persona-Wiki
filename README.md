@@ -6,40 +6,38 @@
 ![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
 
-**Un wiki francais dedie aux jeux, personnages et univers Persona.**
+**Un wiki français dédié aux jeux, personnages et univers Persona.**
 
 </div>
 
 ## A propos
 
-Ce projet est un site wiki sur la franchise **Persona**, cree avec HTML, CSS et JavaScript. Il presente les jeux de la serie, leurs personnages, leurs personnages jouables, les Personas et les elements principaux de leur univers.
+Ce projet est un site wiki sur la franchise **Persona**, créé avec HTML, CSS et JavaScript. Il présente les jeux de la série, leurs personnages, les Personas et les éléments principaux de leur univers.
 
-L'interface s'inspire du style graphique de **Persona 3 Reload**.
+L’interface s’inspire du style graphique de **Persona 3 Reload**.
 
-## En ligne
+## Voir le site
 
-Le wiki sera accessible sur GitHub Pages a l'adresse :
+[**Accéder au wiki Persona**](https://brskyng.github.io/)
 
-**https://brskyng.github.io/**
+## Publication sur GitHub Pages
 
-## Deploiement
-
-Le projet doit etre publie depuis le depot GitHub utilise par GitHub Pages pour l'utilisateur `brskyng`. La page d'accueil du site doit se trouver a la racine du depot sous le nom `index.html`.
+La page d’accueil du wiki se trouve actuellement dans `False/index.html`. Pour qu’elle s’affiche directement à l’adresse `https://brskyng.github.io/`, le contenu du dossier `False` doit être publié à la racine du site avec `index.html` comme page d’accueil.
 
 ## Contenu du projet
 
 | Element | Description |
 | --- | --- |
-| `False/index.html` | Page d'accueil du wiki |
-| `False/presentation.html` | Presentation de la franchise Persona |
+| `False/index.html` | Page d’accueil du wiki |
+| `False/presentation.html` | Présentation de la franchise Persona |
 | `False/infos.html` | Informations sur les jeux et personnages |
 | `False/galerie.html` | Galerie d'images |
-| `False/credits.html` | Credits du projet |
+| `False/credits.html` | Crédits du projet |
 | `False/contact.html` | Informations de contact |
 | `False/style.css` | Mise en forme du site |
-| `False/images/` | Images utilisees dans le wiki |
-| `Persona 3 Reload Pause Menu.htm` | Reference graphique du menu de Persona 3 Reload |
-| `Persona 3 Reload Pause Menu_files/` | Ressources locales de la reference graphique |
+| `False/images/` | Images utilisées dans le wiki |
+| `Persona 3 Reload Pause Menu.htm` | Référence graphique du menu de Persona 3 Reload |
+| `Persona 3 Reload Pause Menu_files/` | Ressources locales de la référence graphique |
 
 ## Technologies
 
@@ -65,26 +63,27 @@ Site Internet/
 └── README.md
 ```
 
-## Pages prevues
+## Pages prévues
 
 - Accueil
-- Presentation de la franchise
+- Présentation de la franchise
 - Informations sur les jeux
 - Personnages principaux
 - Personas
 - Social Links
 - Galerie
-- Credits et contact
+- Crédits et contact
 
 ## Credits
 
 - **Brskyng**
-- **Malefikosse and The Jewblade**
+- **Malefikosse**
+- **the Jewblade**
 
 ---
 
 <div align="center">
 
-_Projet realise dans le cadre d'un travail scolaire._
+_Projet réalisé dans le cadre d’un travail scolaire._
 
 </div>
