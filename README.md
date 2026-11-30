@@ -1,4 +1,4 @@
-# Persona 3 Reload - Site Internet
+# Wiki Persona
 
 <div align="center">
 
@@ -6,61 +6,51 @@
 ![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
 
-**Un prototype de site web inspire de l'univers de Persona 3 Reload.**
+**Un wiki francais dedie aux jeux, personnages et univers Persona.**
 
 </div>
 
 ## A propos
 
-Ce projet rassemble une page web sauvegardee avec ses ressources locales, ainsi qu'un dossier contenant les premieres pages d'un wiki dedie a Persona.
+Ce projet est un site wiki sur la franchise **Persona**, cree avec HTML, CSS et JavaScript. Il presente les jeux de la serie, leurs personnages, leurs personnages jouables, les Personas et les elements principaux de leur univers.
 
-Le menu de reference presente les actions principales du jeu dans une mise en page dynamique : **Skills, Items, Equip, Persona, Stats, Quests, Social Links, Calendar** et **System**.
+L'interface s'inspire du style graphique de **Persona 3 Reload**.
+
+## En ligne
+
+Le wiki sera accessible sur GitHub Pages a l'adresse :
+
+**https://brskyng.github.io/**
+
+## Deploiement
+
+Le projet doit etre publie depuis le depot GitHub utilise par GitHub Pages pour l'utilisateur `brskyng`. La page d'accueil du site doit se trouver a la racine du depot sous le nom `index.html`.
 
 ## Contenu du projet
 
 | Element | Description |
 | --- | --- |
-| `Persona 3 Reload Pause Menu.htm` | Page principale du menu sauvegarde |
-| `Persona 3 Reload Pause Menu_files/` | CSS, JavaScript, video et ressources locales |
-| `False/index.html` | Point de depart du prototype **Persona Wiki** |
-| `False/*.html` | Pages prévues pour la présentation, les informations, la galerie, les credits et le contact |
-| `False/style.css` | Feuille de style du wiki |
-| `False/images/` | Images destinees au wiki |
-
-## Demarrer le projet
-
-1. Telechargez ou clonez ce dossier.
-2. Ouvrez `Persona 3 Reload Pause Menu.htm` dans un navigateur moderne.
-3. Pour consulter le prototype wiki, ouvrez `False/index.html`.
-
-Vous pouvez aussi lancer un serveur local avec Python :
-
-```bash
-python -m http.server 8000
-```
-
-Puis ouvrez :
-
-- `http://localhost:8000/Persona%203%20Reload%20Pause%20Menu.htm`
-- `http://localhost:8000/False/index.html`
+| `False/index.html` | Page d'accueil du wiki |
+| `False/presentation.html` | Presentation de la franchise Persona |
+| `False/infos.html` | Informations sur les jeux et personnages |
+| `False/galerie.html` | Galerie d'images |
+| `False/credits.html` | Credits du projet |
+| `False/contact.html` | Informations de contact |
+| `False/style.css` | Mise en forme du site |
+| `False/images/` | Images utilisees dans le wiki |
+| `Persona 3 Reload Pause Menu.htm` | Reference graphique du menu de Persona 3 Reload |
+| `Persona 3 Reload Pause Menu_files/` | Ressources locales de la reference graphique |
 
 ## Technologies
 
 - HTML5
 - CSS3
 - JavaScript
-- Video multimedia locale
-- SVG
 
 ## Structure
 
 ```text
 Site Internet/
-├── Persona 3 Reload Pause Menu.htm
-├── Persona 3 Reload Pause Menu_files/
-│   ├── 0.BOP-1Hoy_dD-U.css
-│   ├── background_dD-U.mp4
-│   └── script_dD-U.js
 ├── False/
 │   ├── index.html
 │   ├── presentation.html
@@ -70,14 +60,21 @@ Site Internet/
 │   ├── contact.html
 │   ├── style.css
 │   └── images/
+├── Persona 3 Reload Pause Menu.htm
+├── Persona 3 Reload Pause Menu_files/
 └── README.md
 ```
 
-## Etat actuel
+## Pages prevues
 
-- La page sauvegardee du menu est complete en tant qu'apercu local.
-- Le dossier `False` contient les bases du wiki.
-- Certaines pages secondaires sont encore a completer.
+- Accueil
+- Presentation de la franchise
+- Informations sur les jeux
+- Personnages principaux
+- Personas
+- Social Links
+- Galerie
+- Credits et contact
 
 ## Credits
 
