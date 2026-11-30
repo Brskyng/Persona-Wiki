@@ -2,11 +2,400 @@
 <html lang="fr">
 <head>
     <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta http-equiv="refresh" content="0; url=./False/index.html">
-    <title>Wiki Persona</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="Wiki francophone non officiel consacré aux jeux, personnages et univers de Persona.">
+    <meta name="theme-color" content="#11131b">
+    <title>Wiki Persona — Accueil</title>
+    <style>
+        :root {
+            color-scheme: dark;
+            --bg: #11131b;
+            --surface: #1a1d28;
+            --surface-light: #222633;
+            --text: #f5f4f1;
+            --muted: #b6b8c2;
+            --red: #ff3158;
+            --blue: #70d7ed;
+            --line: rgba(255, 255, 255, .12);
+            font-family: Inter, "Segoe UI", Arial, sans-serif;
+            scroll-behavior: smooth;
+        }
+
+        * { box-sizing: border-box; }
+
+        body {
+            margin: 0;
+            color: var(--text);
+            background:
+                radial-gradient(ellipse at 12% 0%, rgba(255, 49, 88, .16), transparent 34rem),
+                radial-gradient(ellipse at 100% 30%, rgba(112, 215, 237, .09), transparent 30rem),
+                var(--bg);
+            line-height: 1.65;
+        }
+
+        a { color: inherit; }
+
+        .skip-link {
+            position: absolute;
+            top: -4rem;
+            left: 1rem;
+            z-index: 10;
+            padding: .7rem 1rem;
+            color: var(--bg);
+            background: var(--text);
+        }
+
+        .skip-link:focus { top: 1rem; }
+
+        header {
+            position: sticky;
+            top: 0;
+            z-index: 5;
+            border-bottom: 1px solid var(--line);
+            background: rgba(17, 19, 27, .88);
+            backdrop-filter: blur(14px);
+        }
+
+        .nav-wrap, main, footer {
+            width: min(1120px, calc(100% - 2.5rem));
+            margin-inline: auto;
+        }
+
+        .nav-wrap {
+            min-height: 68px;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            gap: 1.5rem;
+        }
+
+        .brand {
+            font-weight: 900;
+            font-size: 1.05rem;
+            letter-spacing: .08em;
+            text-decoration: none;
+            text-transform: uppercase;
+        }
+
+        .brand span { color: var(--red); }
+
+        nav {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: flex-end;
+            gap: .35rem;
+        }
+
+        nav a {
+            padding: .45rem .7rem;
+            color: var(--muted);
+            font-size: .88rem;
+            text-decoration: none;
+            transition: color .2s, background .2s;
+        }
+
+        nav a:hover, nav a:focus-visible {
+            color: var(--text);
+            background: var(--surface-light);
+        }
+
+        main { padding-block: 4.5rem 5rem; }
+
+        .hero {
+            position: relative;
+            overflow: hidden;
+            padding: clamp(2rem, 7vw, 5.5rem);
+            border: 1px solid var(--line);
+            background:
+                linear-gradient(115deg, rgba(17, 19, 27, .96), rgba(17, 19, 27, .72)),
+                repeating-linear-gradient(135deg, transparent 0 18px, rgba(255, 49, 88, .08) 18px 20px);
+        }
+
+        .hero::after {
+            position: absolute;
+            right: -3rem;
+            bottom: -7rem;
+            width: 22rem;
+            height: 22rem;
+            border: 2rem solid rgba(255, 49, 88, .12);
+            border-radius: 50%;
+            content: "";
+            pointer-events: none;
+        }
+
+        .eyebrow {
+            margin: 0 0 .75rem;
+            color: var(--blue);
+            font-size: .8rem;
+            font-weight: 800;
+            letter-spacing: .2em;
+            text-transform: uppercase;
+        }
+
+        h1, h2, h3, p { margin-top: 0; }
+
+        h1 {
+            max-width: 760px;
+            margin-bottom: 1rem;
+            font-size: clamp(2.7rem, 8vw, 5.8rem);
+            line-height: .98;
+            letter-spacing: -.06em;
+            text-transform: uppercase;
+        }
+
+        h1 span { color: var(--red); }
+
+        .hero-copy {
+            max-width: 640px;
+            margin-bottom: 1.7rem;
+            color: var(--muted);
+            font-size: clamp(1rem, 2vw, 1.2rem);
+        }
+
+        .button {
+            display: inline-block;
+            padding: .8rem 1.15rem;
+            color: white;
+            background: var(--red);
+            font-weight: 800;
+            text-decoration: none;
+            clip-path: polygon(0 0, 100% 0, 94% 100%, 0 100%);
+        }
+
+        section { padding-top: 4.5rem; scroll-margin-top: 90px; }
+
+        .section-heading {
+            display: flex;
+            align-items: end;
+            justify-content: space-between;
+            gap: 1rem;
+            margin-bottom: 1.4rem;
+            border-bottom: 1px solid var(--line);
+        }
+
+        .section-heading h2 {
+            margin-bottom: .75rem;
+            font-size: clamp(1.7rem, 4vw, 2.5rem);
+            letter-spacing: -.04em;
+            text-transform: uppercase;
+        }
+
+        .section-heading p {
+            margin-bottom: .9rem;
+            color: var(--muted);
+        }
+
+        .grid {
+            display: grid;
+            grid-template-columns: repeat(3, minmax(0, 1fr));
+            gap: 1rem;
+        }
+
+        .card {
+            padding: 1.35rem;
+            border: 1px solid var(--line);
+            background: linear-gradient(145deg, var(--surface-light), var(--surface));
+        }
+
+        .card h3 {
+            margin-bottom: .45rem;
+            font-size: 1.12rem;
+        }
+
+        .card p { margin-bottom: 0; color: var(--muted); }
+
+        .number {
+            display: inline-block;
+            margin-bottom: .8rem;
+            color: var(--red);
+            font-size: .8rem;
+            font-weight: 900;
+            letter-spacing: .12em;
+        }
+
+        .game-list {
+            display: grid;
+            gap: .8rem;
+        }
+
+        .game {
+            display: grid;
+            grid-template-columns: 3.2rem 1fr;
+            gap: 1rem;
+            padding: 1.2rem;
+            border-left: 3px solid var(--red);
+            background: var(--surface);
+        }
+
+        .game-mark {
+            display: grid;
+            width: 3rem;
+            height: 3rem;
+            place-items: center;
+            color: var(--bg);
+            background: var(--blue);
+            font-weight: 900;
+        }
+
+        .game h3 { margin: 0 0 .25rem; }
+        .game p { margin: 0; color: var(--muted); }
+
+        .notice {
+            margin-top: 3rem;
+            padding: 1rem 1.2rem;
+            border: 1px solid rgba(112, 215, 237, .25);
+            color: var(--muted);
+            background: rgba(112, 215, 237, .06);
+            font-size: .9rem;
+        }
+
+        footer {
+            padding-block: 1.5rem 2rem;
+            border-top: 1px solid var(--line);
+            color: var(--muted);
+            font-size: .85rem;
+        }
+
+        footer p { margin: 0; }
+
+        @media (max-width: 720px) {
+            .nav-wrap { align-items: flex-start; flex-direction: column; padding-block: .9rem; gap: .5rem; }
+            nav { justify-content: flex-start; }
+            nav a { padding-inline: .5rem; }
+            main { padding-top: 1.5rem; }
+            .grid { grid-template-columns: 1fr; }
+            .section-heading { align-items: flex-start; flex-direction: column; gap: 0; }
+        }
+
+        @media (prefers-reduced-motion: reduce) {
+            *, *::before, *::after { scroll-behavior: auto !important; transition-duration: .01ms !important; }
+        }
+    </style>
 </head>
 <body>
-    <p>Redirection vers le <a href="./False/index.html">Wiki Persona</a>…</p>
+    <a class="skip-link" href="#contenu">Aller au contenu</a>
+    <header>
+        <div class="nav-wrap">
+            <a class="brand" href="#accueil"><span>Persona</span> Wiki</a>
+            <nav aria-label="Navigation principale">
+                <a href="#univers">L’univers</a>
+                <a href="#jeux">Les jeux</a>
+                <a href="#personnages">Personnages</a>
+                <a href="#personas">Personas</a>
+            </nav>
+        </div>
+    </header>
+
+    <main id="contenu">
+        <section class="hero" id="accueil" aria-labelledby="titre-principal">
+            <p class="eyebrow">Wiki francophone non officiel</p>
+            <h1 id="titre-principal">Entrez dans<br><span>l’univers Persona</span></h1>
+            <p class="hero-copy">
+                Découvrez les jeux, les personnages et les concepts d’une série de RPG
+                où les liens que l’on tisse comptent autant que les combats.
+            </p>
+            <a class="button" href="#univers">Explorer le wiki</a>
+        </section>
+
+        <section id="univers" aria-labelledby="titre-univers">
+            <div class="section-heading">
+                <h2 id="titre-univers">L’univers</h2>
+                <p>La vie quotidienne et l’aventure surnaturelle se croisent.</p>
+            </div>
+            <div class="grid">
+                <article class="card">
+                    <span class="number">01 / QUOTIDIEN</span>
+                    <h3>Une vie à vivre</h3>
+                    <p>Suivez des étudiants dans leurs études, leurs loisirs et leurs relations avec leur entourage.</p>
+                </article>
+                <article class="card">
+                    <span class="number">02 / COMBAT</span>
+                    <h3>Des mondes mystérieux</h3>
+                    <p>Explorez des lieux étranges et affrontez des créatures grâce aux pouvoirs des Personas.</p>
+                </article>
+                <article class="card">
+                    <span class="number">03 / LIENS</span>
+                    <h3>Des choix qui comptent</h3>
+                    <p>Les relations développées au fil de l’histoire peuvent renforcer les héros et leurs Personas.</p>
+                </article>
+            </div>
+        </section>
+
+        <section id="jeux" aria-labelledby="titre-jeux">
+            <div class="section-heading">
+                <h2 id="titre-jeux">Quelques jeux</h2>
+                <p>Chaque épisode propose son histoire et son équipe.</p>
+            </div>
+            <div class="game-list">
+                <article class="game">
+                    <span class="game-mark" aria-hidden="true">3</span>
+                    <div>
+                        <h3>Persona 3 Reload</h3>
+                        <p>Un groupe d’étudiants découvre une heure cachée entre deux journées et affronte les mystères du Tartare.</p>
+                    </div>
+                </article>
+                <article class="game">
+                    <span class="game-mark" aria-hidden="true">4</span>
+                    <div>
+                        <h3>Persona 4 Golden</h3>
+                        <p>Dans la petite ville d’Inaba, une enquête mène un groupe d’amis à travers un monde lié à la télévision.</p>
+                    </div>
+                </article>
+                <article class="game">
+                    <span class="game-mark" aria-hidden="true">5</span>
+                    <div>
+                        <h3>Persona 5 Royal</h3>
+                        <p>Les Phantom Thieves entrent dans des palais mystérieux pour confronter les désirs corrompus des adultes.</p>
+                    </div>
+                </article>
+            </div>
+        </section>
+
+        <section id="personnages" aria-labelledby="titre-personnages">
+            <div class="section-heading">
+                <h2 id="titre-personnages">Les équipes</h2>
+                <p>Des groupes unis par une aventure hors du commun.</p>
+            </div>
+            <div class="grid">
+                <article class="card">
+                    <span class="number">PERSONA 3</span>
+                    <h3>SEES</h3>
+                    <p>Des élèves du lycée Gekkoukan enquêtent sur la mystérieuse Heure Sombre.</p>
+                </article>
+                <article class="card">
+                    <span class="number">PERSONA 4</span>
+                    <h3>Équipe d’investigation</h3>
+                    <p>Des amis cherchent la vérité derrière une série d’événements étranges à Inaba.</p>
+                </article>
+                <article class="card">
+                    <span class="number">PERSONA 5</span>
+                    <h3>Phantom Thieves</h3>
+                    <p>Des lycéens masqués s’attaquent aux injustices qui bouleversent leur société.</p>
+                </article>
+            </div>
+        </section>
+
+        <section id="personas" aria-labelledby="titre-personas">
+            <div class="section-heading">
+                <h2 id="titre-personas">Qu’est-ce qu’un Persona ?</h2>
+            </div>
+            <div class="card">
+                <p>
+                    Dans la série, un Persona est une manifestation du pouvoir intérieur d’un personnage.
+                    Les héros s’en servent notamment pour combattre et peuvent en développer de nouveaux
+                    au cours de leur aventure. Les Personas et leurs capacités varient selon les épisodes.
+                </p>
+            </div>
+        </section>
+
+        <p class="notice">
+            Ce site est un projet de fans non officiel. Persona est une franchise d’Atlus / SEGA.
+            Ce wiki n’est ni affilié à ces sociétés ni approuvé par elles.
+        </p>
+    </main>
+
+    <footer>
+        <p>Wiki Persona · Projet réalisé par Brskyng, Malefikosse et The Jewblade.</p>
+    </footer>
 </body>
 </html>
