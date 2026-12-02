@@ -18,14 +18,18 @@ L’interface s’inspire du style graphique de **Persona 3 Reload**.
 
 ## Voir le site
 
-[**Accéder au wiki Persona**](https://brskyng.github.io/Persona-Wiki/pause-menu/)
+[**Ouvrir le menu Pause Persona 3 Reload**](https://brskyng.github.io/Persona-Wiki/)
+
+## Publication sur GitHub Pages
+
+La page d’accueil est le menu Pause Persona 3 Reload, servi depuis `index.html` à la racine. GitHub Pages publie la branche `main` depuis la racine (`/`). La version précédente du menu reste accessible dans `pause-menu/`.
 
 ## Contenu du projet
 
 | Element | Description |
 | --- | --- |
-| `index.html` | Page d’accueil complète du wiki, avec styles intégrés |
-| `False/` | Anciens fichiers de pages du prototype |
+| `index.html` | Menu Pause Persona 3 Reload |
+| `_app/`, `fonts/`, `background.mp4` | Ressources du menu |
 | `README.md` | Présentation du projet |
 
 ## Technologies
@@ -39,7 +43,9 @@ L’interface s’inspire du style graphique de **Persona 3 Reload**.
 ```text
 Site Internet/
 ├── index.html
-├── False/
+├── background.mp4
+├── _app/
+├── fonts/
 └── README.md
 ```
 
