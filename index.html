@@ -31,6 +31,31 @@
 				}
 			</script>
 		</div>
-	
+	<audio id="background-music" src="color-your-night.mp3" autoplay loop preload="auto"></audio>
+	<p id="music-autoplay-notice" role="status" aria-live="polite" style="position: fixed; left: 1rem; bottom: 1rem; z-index: 101; padding: 0.5rem 0.75rem; background: #031f64dd; color: white; font: 14px sans-serif; pointer-events: none;"></p>
+	<script>
+		const backgroundMusic = document.getElementById("background-music");
+		const musicNotice = document.getElementById("music-autoplay-notice");
+		backgroundMusic.volume = 0.4;
+
+		const startBackgroundMusic = () => {
+			backgroundMusic.play().then(() => {
+				musicNotice.textContent = "";
+				document.removeEventListener("pointerdown", startBackgroundMusic);
+				document.removeEventListener("keydown", startBackgroundMusic);
+			}).catch(() => {
+				musicNotice.textContent = backgroundMusic.error
+					? "La musique n’a pas pu être chargée."
+					: "Clique sur la page pour activer la musique.";
+			});
+		};
+
+		backgroundMusic.addEventListener("error", () => {
+			musicNotice.textContent = "La musique n’a pas pu être chargée.";
+		});
+		startBackgroundMusic();
+		document.addEventListener("pointerdown", startBackgroundMusic);
+		document.addEventListener("keydown", startBackgroundMusic);
+	</script>
 
 </body></html>
