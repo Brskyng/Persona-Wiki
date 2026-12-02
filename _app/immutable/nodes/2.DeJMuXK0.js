@@ -6235,7 +6235,10 @@ function Da(e, n) {
     d = rt(void 0),
     g = rt(void 0),
     t = rt(0);
-  const i = new Br.Howl({ src: ["/sfx/navigation.wav"], volume: 0.5 });
+  const i = new Br.Howl({
+    src: [new URL("../../../sfx/navigation.wav", import.meta.url).href],
+    volume: 0.5,
+  });
   function a(T) {
     T !== q(f) &&
       (nt(f, T, !0), nt(d, document.getElementById(`option-${T}`), !0), h());
