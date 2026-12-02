@@ -18,15 +18,7 @@ L’interface s’inspire du style graphique de **Persona 3 Reload**.
 
 ## Voir le site
 
-[**Accéder au wiki Persona**](https://brskyng.github.io/Persona-Wiki/)
-
-[**Voir le menu Pause Persona 3 Reload**](https://brskyng.github.io/Persona-Wiki/pause-menu/)
-
-## Publication sur GitHub Pages
-
-La page d’accueil est le fichier `index.html` à la racine du dépôt. GitHub Pages doit publier la branche du projet depuis la racine (`/`). Le site du dépôt **Persona-Wiki** est alors accessible à l’adresse `https://brskyng.github.io/Persona-Wiki/`.
-
-Ne pas utiliser l’ancienne adresse `/Persona-Wiki/False/index.html` : la page d’accueil du site n’est plus dans ce dossier.
+[**Accéder au wiki Persona**](https://brskyng.github.io/Persona-Wiki/pause-menu/)
 
 ## Contenu du projet
 
@@ -55,7 +47,6 @@ Site Internet/
 
 - **Brskyng**
 - **Malefikosse**
-- **the Jewblade**
 
 ---
 
