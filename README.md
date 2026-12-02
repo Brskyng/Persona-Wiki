@@ -30,7 +30,9 @@ La page d’accueil est le menu Pause Persona 3 Reload, servi depuis `index.html
 | --- | --- |
 | `index.html` | Menu Pause Persona 3 Reload |
 | `_app/`, `fonts/`, `background.mp4` | Ressources visuelles du menu |
-| `color-your-night.mp3` | Musique de fond (lecture après interaction si l’autoplay sonore est bloqué) |
+| `sfx/navigation.wav` | Son de navigation au survol et avec les flèches |
+| `background-music.js`, `category-hover.js` | Scripts de musique et de son de navigation |
+| `color-your-night.mp3` | Musique de fond (bouton d’activation si l’autoplay est bloqué) |
 | `README.md` | Présentation du projet |
 
 ## Technologies
@@ -46,6 +48,10 @@ Site Internet/
 ├── index.html
 ├── background.mp4
 ├── color-your-night.mp3
+├── background-music.js
+├── category-hover.js
+├── sfx/
+│   └── navigation.wav
 ├── _app/
 ├── fonts/
 └── README.md
