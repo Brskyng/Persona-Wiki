@@ -6249,7 +6249,7 @@ function Da(e, n) {
       zn(q(g), { translateY: T * 56, duration: 100, easing: "easeOutQuad" }));
   }
   function p() {
-    if ((nt(l, !0), s.play(), q(c))) {
+    if ((nt(l, !0), q(_) && s.play(), q(c))) {
       const T = Math.floor(Math.random() * o.length);
       new Br.Howl({
         src: `/music/${o[T]}`,
@@ -6290,7 +6290,12 @@ function Da(e, n) {
             return q(c);
           },
           set value(de) {
-            nt(c, de, !0);
+            (nt(c, de, !0),
+              document.dispatchEvent(
+                new CustomEvent("menu-music-toggle", {
+                  detail: { enabled: de },
+                }),
+              ));
           },
           children: (de, G) => {
             Xt();
@@ -6312,7 +6317,12 @@ function Da(e, n) {
             return q(_);
           },
           set value(de) {
-            nt(_, de, !0);
+            (nt(_, de, !0),
+              document.dispatchEvent(
+                new CustomEvent("menu-sfx-toggle", {
+                  detail: { enabled: de },
+                }),
+              ));
           },
           children: (de, G) => {
             Xt();
