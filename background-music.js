@@ -12,9 +12,15 @@
   }
 
   let playAttempt;
+  let musicEnabled = true;
   backgroundMusic.volume = 0.4;
 
   const musicStarted = () => {
+    if (!musicEnabled) {
+      backgroundMusic.pause();
+      return;
+    }
+
     musicNotice.textContent = "";
     enableMusicButton.hidden = true;
     document.removeEventListener("pointerdown", handlePointerDown, true);
@@ -22,18 +28,22 @@
   };
 
   const musicBlocked = () => {
+    if (!musicEnabled) return;
+
     musicNotice.textContent =
       "Le navigateur bloque le démarrage automatique. Clique sur Activer la musique.";
     enableMusicButton.hidden = false;
   };
 
   const startBackgroundMusic = () => {
-    if (!backgroundMusic.paused || playAttempt) return;
+    if (!musicEnabled || !backgroundMusic.paused || playAttempt) return;
 
     playAttempt = backgroundMusic
       .play()
       .then(musicStarted)
       .catch((error) => {
+        if (!musicEnabled) return;
+
         if (error.name === "NotAllowedError") {
           musicBlocked();
           return;
@@ -63,8 +73,28 @@
     startBackgroundMusic();
   }
 
+  document.addEventListener("menu-music-toggle", (event) => {
+    const enabled = event.detail?.enabled;
+    if (typeof enabled !== "boolean") {
+      console.error("Événement de toggle music invalide.", event);
+      return;
+    }
+
+    musicEnabled = enabled;
+    if (musicEnabled) {
+      startBackgroundMusic();
+      return;
+    }
+
+    backgroundMusic.pause();
+    musicNotice.textContent = "";
+    enableMusicButton.hidden = true;
+  });
+
   backgroundMusic.addEventListener("playing", musicStarted);
   backgroundMusic.addEventListener("error", () => {
+    if (!musicEnabled) return;
+
     musicNotice.textContent = "Le fichier de musique de fond n'a pas pu être chargé.";
     enableMusicButton.hidden = false;
     console.error(
