@@ -1,4 +1,5 @@
 (() => {
+  const sectionRoot = document.currentScript?.dataset.sectionRoot || "";
   const sections = new Map([
     ["Use a Skill", "skill.html"],
     ["View/Use Items", "item.html"],
@@ -23,6 +24,8 @@
       return;
     }
 
-    window.location.assign(new URL(`sections/${page}`, document.baseURI));
+    window.location.assign(
+      new URL(`${sectionRoot}sections/${page}`, document.baseURI),
+    );
   });
 })();
