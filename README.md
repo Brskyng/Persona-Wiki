@@ -33,6 +33,9 @@ La page d’accueil est le menu Pause Persona 3 Reload, servi depuis `index.html
 | `sfx/navigation.wav` | Son de navigation au survol et avec les flèches |
 | `background-music.js`, `category-hover.js` | Relient les toggles du menu à la musique et aux effets sonores |
 | `color-your-night.mp3` | Musique de fond (bouton d’activation si l’autoplay est bloqué) |
+| `sections/persona.html` | Catalogue des 194 Personas |
+| `sections/persona-detail.html`, `sections/persona-detail-page.js` | Fiche locale dynamique pour chaque Persona |
+| `sections/personas-data.json`, `sections/persona-details-data.json` | Données du catalogue et détails des profils |
 | `README.md` | Présentation du projet |
 
 ## Technologies
@@ -54,6 +57,10 @@ Site Internet/
 │   └── navigation.wav
 ├── _app/
 ├── fonts/
+├── sections/
+│   ├── persona.html
+│   ├── persona-detail.html
+│   └── persona-details-data.json
 └── README.md
 ```
 

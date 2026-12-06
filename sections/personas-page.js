@@ -194,12 +194,10 @@
     container.append(image);
   }
 
-  function makeExternalLink(persona, className = "") {
+  function makePersonaLink(persona, className = "") {
     const link = document.createElement("a");
     link.className = className;
-    link.href = `https://www.ibunroku.com/p3r/personas/${encodeURIComponent(persona.slug)}`;
-    link.target = "_blank";
-    link.rel = "noopener noreferrer";
+    link.href = `persona-detail.html?slug=${encodeURIComponent(persona.slug)}`;
     return link;
   }
 
@@ -215,7 +213,7 @@
     }
 
     for (const persona of results) {
-      const card = makeExternalLink(persona, "persona-card");
+      const card = makePersonaLink(persona, "persona-card");
       const portrait = document.createElement("span");
       addPortrait(portrait, persona);
       card.append(portrait);
@@ -257,7 +255,7 @@
     for (const persona of results) {
       const row = document.createElement("tr");
       const personaCell = document.createElement("td");
-      const link = makeExternalLink(persona, "persona-table-persona");
+      const link = makePersonaLink(persona, "persona-table-persona");
       const portrait = document.createElement("span");
       addPortrait(portrait, persona, true);
       const name = document.createElement("span");
