@@ -24,8 +24,11 @@
       return;
     }
 
-    window.location.assign(
-      new URL(`${sectionRoot}sections/${page}`, document.baseURI),
+    const destination = new URL(
+      `${sectionRoot}sections/${page}`,
+      document.baseURI,
     );
+    destination.searchParams.set("navigation", Date.now().toString());
+    window.location.assign(destination);
   });
 })();
