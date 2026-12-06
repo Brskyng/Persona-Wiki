@@ -1,0 +1,3 @@
+html.menu-already-entered main > div[class~="bg-bg/90"] {
+  display: none !important;
+}
