@@ -1,0 +1,28 @@
+(() => {
+  const sections = new Map([
+    ["Use a Skill", "skill.html"],
+    ["View/Use Items", "item.html"],
+    ["View/Change Equipment", "equip.html"],
+    ["View/Change Personas", "persona.html"],
+    ["View Stats/Organize Party", "stats.html"],
+    ["View Requests", "quest.html"],
+    ["View Social Links", "social-link.html"],
+    ["View Calendar", "calendar.html"],
+    ["View Settings", "system.html"],
+  ]);
+
+  document.addEventListener("click", (event) => {
+    if (!(event.target instanceof Element)) return;
+
+    const option = event.target.closest("main button[title]");
+    if (!option) return;
+
+    const page = sections.get(option.title);
+    if (!page) {
+      console.error(`Aucune page n'est associée à l'option « ${option.title} ».`);
+      return;
+    }
+
+    window.location.assign(new URL(`sections/${page}`, document.baseURI));
+  });
+})();
