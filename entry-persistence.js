@@ -7,7 +7,7 @@
 
   function readPreference(key) {
     try {
-      const value = localStorage.getItem(key);
+      const value = sessionStorage.getItem(key);
       if (value === null) return undefined;
       if (value === "true") return true;
       if (value === "false") return false;
@@ -21,7 +21,7 @@
 
   function savePreference(key, value) {
     try {
-      localStorage.setItem(key, String(value));
+      sessionStorage.setItem(key, String(value));
     } catch (error) {
       console.error(`Impossible d'enregistrer la préférence ${key}.`, error);
     }

@@ -16,7 +16,7 @@
   backgroundMusic.volume = 0.4;
 
   try {
-    const savedPreference = localStorage.getItem("persona-wiki:music-enabled");
+    const savedPreference = sessionStorage.getItem("persona-wiki:music-enabled");
     if (savedPreference === "true") musicEnabled = true;
     if (savedPreference === "false") musicEnabled = false;
     if (savedPreference !== null && savedPreference !== "true" && savedPreference !== "false") {
