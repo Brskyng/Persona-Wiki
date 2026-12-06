@@ -2,6 +2,7 @@
   const siteRoot = new URL(".", document.currentScript.src);
   const transitionSource = new URL("p3r-sideways-transition.webp", siteRoot);
   const transitionDuration = 1833;
+  const transitionParameter = "p3r-transition";
   let navigating = false;
 
   const sections = new Map([
@@ -16,13 +17,9 @@
     ["View Settings", "system.html"],
   ]);
 
-  function navigateWithTransition(destination) {
-    if (navigating) return;
-
-    navigating = true;
+  function showArrivalTransition() {
     const overlay = document.createElement("div");
     const image = document.createElement("img");
-    let completed = false;
     let timerStarted = false;
     let fallback;
 
@@ -30,14 +27,12 @@
     overlay.setAttribute("aria-hidden", "true");
 
     const finish = () => {
-      if (completed) return;
-      completed = true;
       window.clearTimeout(fallback);
-      window.location.assign(destination.href);
+      overlay.remove();
     };
 
     const finishAfterTransition = () => {
-      if (completed || timerStarted) return;
+      if (timerStarted) return;
       timerStarted = true;
       window.clearTimeout(fallback);
       window.setTimeout(finish, transitionDuration);
@@ -53,10 +48,28 @@
 
     overlay.append(image);
     document.body.append(overlay);
-    fallback = window.setTimeout(finish, 4000);
+    fallback = window.setTimeout(() => {
+      console.error("L'image animée de transition n'a pas pu être chargée à temps.");
+      finish();
+    }, 4000);
     image.src = transitionSource.href;
 
     if (image.complete && image.naturalWidth) finishAfterTransition();
+  }
+
+  const currentUrl = new URL(window.location.href);
+  if (currentUrl.searchParams.get(transitionParameter) === "1") {
+    currentUrl.searchParams.delete(transitionParameter);
+    window.history.replaceState(window.history.state, "", currentUrl);
+    showArrivalTransition();
+  }
+
+  function navigateWithTransition(destination) {
+    if (navigating) return;
+
+    navigating = true;
+    destination.searchParams.set(transitionParameter, "1");
+    window.location.assign(destination.href);
   }
 
   document.addEventListener("click", (event) => {
