@@ -1,0 +1,3855 @@
+{
+  "source": "https://aqiu384.github.io/megaten-fusion-tool/p3r/skills",
+  "skills": [
+    {
+      "element": "sla",
+      "name": "Power Slash",
+      "cost": "7% HP",
+      "effect": "√50 pwr",
+      "target": "1 foe",
+      "rank": "1",
+      "learnedBy": "Hermes Nekomata (4) Chimera Valkyrie Berith (14) Tam Lin Gurulu",
+      "skillCard": "Sword 1"
+    },
+    {
+      "element": "sla",
+      "name": "Vacuum Slash",
+      "cost": "14% HP",
+      "effect": "√85 pwr",
+      "target": "All foes",
+      "rank": "3",
+      "learnedBy": "Hermes (13) Valkyrie (13) Rakshasa Matador Arsene (25)",
+      "skillCard": "Sword 4"
+    },
+    {
+      "element": "sla",
+      "name": "Zan-ei",
+      "cost": "10% HP",
+      "effect": "√100 pwr, 88% acc, 10% crit, dmg dealt x1.75 during New Moon",
+      "target": "1 foe",
+      "rank": "3",
+      "learnedBy": "Oberon (18) Mithras Yatagarasu Jikokuten",
+      "skillCard": "Sword 6"
+    },
+    {
+      "element": "sla",
+      "name": "Fatal End",
+      "cost": "10% HP",
+      "effect": "√110 pwr, 35% Fear",
+      "target": "1 foe",
+      "rank": "4",
+      "learnedBy": "Valkyrie (15) Tam Lin (15) Rakshasa (16) Penthesilea (27) Arsene Pale Rider Take-Mikazuchi Orthrus Yakshini Hanuman (38) Castor",
+      "skillCard": "Sword 6"
+    },
+    {
+      "element": "sla",
+      "name": "Getsu-ei",
+      "cost": "13% HP",
+      "effect": "√180 pwr, 15% crit, dmg dealt x1.75 during Full Moon",
+      "target": "1 foe",
+      "rank": "5",
+      "learnedBy": "Rakshasa (20) Take-Mikazuchi (27) Goemon Jikokuten (31) Cerberus (39) Hanuman Dakini (40) Okuninushi",
+      "skillCard": "Sword 6"
+    },
+    {
+      "element": "sla",
+      "name": "Neuro Slash",
+      "cost": "16% HP",
+      "effect": "√180 pwr, 50% Confuse",
+      "target": "All foes",
+      "rank": "5",
+      "learnedBy": "Penthesilea (44) Cendrillon Vasuki Ganga (42) Anat Pazuzu (58)",
+      "skillCard": "Sword 8"
+    },
+    {
+      "element": "sla",
+      "name": "Blade of Fury",
+      "cost": "17% HP",
+      "effect": "√42 pwr, 2-4 hits, 80% acc, 10% crit",
+      "target": "All foes",
+      "rank": "6",
+      "learnedBy": "Hermes (40) Matador (28) Goemon (31) Yakshini (33) Hanuman Castor Ose Izanagi (48)",
+      "skillCard": "Sword 8"
+    },
+    {
+      "element": "sla",
+      "name": "Tempest Slash",
+      "cost": "14% HP",
+      "effect": "√50 pwr, 1-4 hits, 8% crit",
+      "target": "1 foe",
+      "rank": "7",
+      "learnedBy": "Cerberus (60) Cendrillon (42) Ose (47) Kamu Susano-o Chernobog Raphael Masakado",
+      "skillCard": "Sword 10"
+    },
+    {
+      "element": "sla",
+      "name": "Deathbound",
+      "cost": "19% HP",
+      "effect": "√350 pwr, 85% acc, 17% crit",
+      "target": "All foes",
+      "rank": "7",
+      "learnedBy": "Hermes (54) Yakshini (37) Castor (46) Seiten Taisei A Ose (42) Okuninushi Mishaguji Ganesha Siegfried Surt Kali Abaddon",
+      "skillCard": "Sword J"
+    },
+    {
+      "element": "sla",
+      "name": "Brave Blade",
+      "cost": "20% HP",
+      "effect": "√650 pwr, 20% crit",
+      "target": "1 foe",
+      "rank": "8",
+      "learnedBy": "Hermes (71) Castor (55) Siegfried (59) Chernobog (61) Vanadis (62) Kali (64) Atavaka Futsunushi (78) Susano-o Thanatos (82) Lucifer",
+      "skillCard": "Sword Q"
+    },
+    {
+      "element": "sla",
+      "name": "Vorpal Blade",
+      "cost": "22% HP",
+      "effect": "√580 pwr, 13% crit",
+      "target": "All foes",
+      "rank": "8",
+      "learnedBy": "Hermes (75) Kamu Susano-o (53) Uriel Kali (70) Skadi Futsunushi Susano-o Chi You",
+      "skillCard": "Sword Q"
+    },
+    {
+      "element": "sla",
+      "name": "Heaven's Blade",
+      "cost": "18% HP",
+      "effect": "√500 pwr, 30% crit",
+      "target": "1 foe",
+      "rank": "99",
+      "learnedBy": "Uriel (63) Michael",
+      "skillCard": "Skill Mutation"
+    },
+    {
+      "element": "sla",
+      "name": "Masquerade",
+      "cost": "24% HP",
+      "effect": "√200 pwr, 2 hits, 30% crit",
+      "target": "All foes",
+      "rank": "99",
+      "learnedBy": "Vanadis",
+      "skillCard": ""
+    },
+    {
+      "element": "sla",
+      "name": "Cross Slash",
+      "cost": "18% HP",
+      "effect": "√150 pwr, 2 hits, 13% crit",
+      "target": "1 foe",
+      "rank": "99",
+      "learnedBy": "Izanagi",
+      "skillCard": ""
+    },
+    {
+      "element": "sla",
+      "name": "Scarlet Havoc",
+      "cost": "Gauge",
+      "effect": "√250 pwr, 20% crit, ignores resistances",
+      "target": "All foes",
+      "rank": "99",
+      "learnedBy": "Mithras (T1) Siegfried (T1)",
+      "skillCard": ""
+    },
+    {
+      "element": "sla",
+      "name": "Hack n' Blast",
+      "cost": "Gauge",
+      "effect": "√250 pwr, 20% crit, ignores resistances",
+      "target": "1 foe",
+      "rank": "99",
+      "learnedBy": "Hermes (T1)",
+      "skillCard": ""
+    },
+    {
+      "element": "str",
+      "name": "Bash",
+      "cost": "7% HP",
+      "effect": "√50 pwr, 8% crit",
+      "target": "1 foe",
+      "rank": "1",
+      "learnedBy": "Orpheus (4) Hermes (6) Ara Mitama Forneus Slime Zouchouten Oni",
+      "skillCard": "Sword 1"
+    },
+    {
+      "element": "str",
+      "name": "Sonic Punch",
+      "cost": "9% HP",
+      "effect": "√70 pwr, 10% crit, 35% Distress",
+      "target": "1 foe",
+      "rank": "2",
+      "learnedBy": "Jack Frost (11) Chimera (11) Polydeuces Mokoi",
+      "skillCard": ""
+    },
+    {
+      "element": "str",
+      "name": "Assault Dive",
+      "cost": "11% HP",
+      "effect": "√120 pwr, 88% acc, 13% crit",
+      "target": "1 foe",
+      "rank": "3",
+      "learnedBy": "Hermes (18) Berith (18) Zouchouten (16) Neko Shogun Captain Kidd Shiisaa Legion",
+      "skillCard": "Sword 6"
+    },
+    {
+      "element": "str",
+      "name": "Swift Strike",
+      "cost": "15% HP",
+      "effect": "√60 pwr, 1-2 hits, 80% acc",
+      "target": "All foes",
+      "rank": "4",
+      "learnedBy": "Zouchouten (19) Neko Shogun (20) Captain Kidd (23) Mithras (29) Palladion Oni (32) Flauros",
+      "skillCard": "Sword 4"
+    },
+    {
+      "element": "str",
+      "name": "Herculean Strike",
+      "cost": "17% HP",
+      "effect": "√230 pwr, 85% acc, 10% crit",
+      "target": "All foes",
+      "rank": "5",
+      "learnedBy": "Shiisaa (29) Johanna Flauros (36) Dakini Koumokuten Arahabaki",
+      "skillCard": "Sword 8"
+    },
+    {
+      "element": "str",
+      "name": "Gigantic Fist",
+      "cost": "14% HP",
+      "effect": "√380 pwr, 85% acc, 15% crit",
+      "target": "1 foe",
+      "rank": "6",
+      "learnedBy": "Hermes (47) Polydeuces (39) Johanna (33) Seiten Taisei A (44) Ganesha (52) Koumokuten (53) Mada Thor Melchizedek",
+      "skillCard": "Sword 10"
+    },
+    {
+      "element": "str",
+      "name": "Heat Wave",
+      "cost": "20% HP",
+      "effect": "√400 pwr, 10% crit",
+      "target": "All foes",
+      "rank": "6",
+      "learnedBy": "Palladion (53) Girimekhala (42) Castor Hecatoncheires (51) Nidhoggr Dionysus (52) Byakko Kali",
+      "skillCard": "Sword J"
+    },
+    {
+      "element": "str",
+      "name": "God's Hand",
+      "cost": "25% HP",
+      "effect": "√800 pwr, 88% acc, 13% crit",
+      "target": "1 foe",
+      "rank": "8",
+      "learnedBy": "Polydeuces (72) Castor (63) Thor (71) Melchizedek (71) Atavaka (74) Shiva (86) Asura (90) Metatron Messiah",
+      "skillCard": "Sword Q"
+    },
+    {
+      "element": "str",
+      "name": "Akasha Arts",
+      "cost": "22% HP",
+      "effect": "√300 pwr, 1-2 hits, 88% acc, 12% crit",
+      "target": "All foes",
+      "rank": "8",
+      "learnedBy": "Palladion (72) Castor (66) Loki A (64) Melchizedek (73) Qitian Dasheng (72) Vishnu Sandalphon Asura Chi You (88)",
+      "skillCard": "Sword Q"
+    },
+    {
+      "element": "str",
+      "name": "Bleeding Fury",
+      "cost": "Gauge",
+      "effect": "√280 pwr, 30% crit, ignores resistances",
+      "target": "1 foe",
+      "rank": "99",
+      "learnedBy": "Castor (T1)",
+      "skillCard": ""
+    },
+    {
+      "element": "pie",
+      "name": "Single Shot",
+      "cost": "6% HP",
+      "effect": "√45 pwr",
+      "target": "1 foe",
+      "rank": "1",
+      "learnedBy": "Angel (5) Forneus (9) Archangel Berith Naga Yamata-no-Orochi",
+      "skillCard": "Sword 1"
+    },
+    {
+      "element": "pie",
+      "name": "Holy Arrow",
+      "cost": "8% HP",
+      "effect": "√65 pwr, 35% Charm",
+      "target": "1 foe",
+      "rank": "2",
+      "learnedBy": "Archangel (13) Principality",
+      "skillCard": "Sword 1"
+    },
+    {
+      "element": "pie",
+      "name": "Arrow Rain",
+      "cost": "16% HP",
+      "effect": "√27 pwr, 1-4 hits, 85% acc",
+      "target": "All foes",
+      "rank": "3",
+      "learnedBy": "High Pixie Power Palladion White Rider",
+      "skillCard": "Sword 4"
+    },
+    {
+      "element": "pie",
+      "name": "Torrent Shot",
+      "cost": "11% HP",
+      "effect": "√30 pwr, 2-4 hits, 85% acc, 10% crit",
+      "target": "1 foe",
+      "rank": "4",
+      "learnedBy": "Hermes (25) Naga (19) Matador Power (27) Setanta Eligor Milady Orobas Cu Chulainn Shiki-Ouji",
+      "skillCard": "Sword 6"
+    },
+    {
+      "element": "pie",
+      "name": "Cruel Attack",
+      "cost": "13% HP",
+      "effect": "√200 pwr, dmg dealt x1.5 on Downed foes",
+      "target": "1 foe",
+      "rank": "5",
+      "learnedBy": "Yamata-no-Orochi (30) Palladion (30) Eligor (32) Girimekhala Naga Raja",
+      "skillCard": "Sword 10"
+    },
+    {
+      "element": "pie",
+      "name": "Poison Arrow",
+      "cost": "13% HP",
+      "effect": "√300 pwr, 50% Poison",
+      "target": "1 foe",
+      "rank": "6",
+      "learnedBy": "White Rider (47) Pazuzu Kumbhanda",
+      "skillCard": "Sword 8"
+    },
+    {
+      "element": "pie",
+      "name": "Vile Assault",
+      "cost": "15% HP",
+      "effect": "√400 pwr, dmg dealt x1.5 on Downed foes",
+      "target": "1 foe",
+      "rank": "7",
+      "learnedBy": "Hermes (60) Nemesis (51) Kaiwan (43) Hecatoncheires Mishaguji (52) Koumokuten (56) Mada (59) Bishamonten Ananta Abaddon (79)",
+      "skillCard": "Sword J"
+    },
+    {
+      "element": "pie",
+      "name": "Myriad Arrows",
+      "cost": "19% HP",
+      "effect": "√40 pwr, 2-5 hits, 88% acc",
+      "target": "All foes",
+      "rank": "7",
+      "learnedBy": "Palladion (43) Cu Chulainn (45) Rangda Astarte (60) Bishamonten (61) Kumbhanda (64) Qitian Dasheng Mara Scathach Masakado",
+      "skillCard": "Sword 8"
+    },
+    {
+      "element": "pie",
+      "name": "Primal Force",
+      "cost": "21% HP",
+      "effect": "√580 pwr, 10% crit",
+      "target": "1 foe",
+      "rank": "8",
+      "learnedBy": "Palladion (64) Bishamonten (64) Qitian Dasheng (68) Odin Mara (76) Saturnus (78) Chi You Satanael (90)",
+      "skillCard": "Sword Q"
+    },
+    {
+      "element": "pie",
+      "name": "Pralaya",
+      "cost": "23% HP",
+      "effect": "√600 pwr, 20% crit, 50% Fear",
+      "target": "All foes",
+      "rank": "99",
+      "learnedBy": "Shiva (83)",
+      "skillCard": ""
+    },
+    {
+      "element": "pie",
+      "name": "One-shot Kill",
+      "cost": "17% HP",
+      "effect": "√250 pwr, 30% crit",
+      "target": "1 foe",
+      "rank": "99",
+      "learnedBy": "Astarte",
+      "skillCard": ""
+    },
+    {
+      "element": "pie",
+      "name": "Orgia Mode",
+      "cost": "Gauge",
+      "effect": "√100 pwr, 10% crit, ignores resistances, ignores orders for a time",
+      "target": "All foes",
+      "rank": "99",
+      "learnedBy": "Palladion (T1)",
+      "skillCard": ""
+    },
+    {
+      "element": "pie",
+      "name": "Maximum Firepower",
+      "cost": "Gauge",
+      "effect": "√250 pwr, 15% crit, ignores resistances",
+      "target": "1 foe",
+      "rank": "99",
+      "learnedBy": "Palladion (T2)",
+      "skillCard": ""
+    },
+    {
+      "element": "fir",
+      "name": "Agi",
+      "cost": "3 SP",
+      "effect": "√40 pwr",
+      "target": "1 foe",
+      "rank": "2",
+      "learnedBy": "Orpheus Hermes (4) Nekomata Ara Mitama (7) Lilim Chimera (10) Berith Jack-o'-Lantern",
+      "skillCard": "Sword 2"
+    },
+    {
+      "element": "fir",
+      "name": "Maragi",
+      "cost": "8 SP",
+      "effect": "√40 pwr",
+      "target": "All foes",
+      "rank": "3",
+      "learnedBy": "Hermes (22) Nekomata (8) Inugami (12) Jack-o'-Lantern Hua Po Queen Medb Sati Baphomet",
+      "skillCard": "Sword 5"
+    },
+    {
+      "element": "fir",
+      "name": "Agilao",
+      "cost": "6 SP",
+      "effect": "√100 pwr",
+      "target": "1 foe",
+      "rank": "4",
+      "learnedBy": "Hermes (29) Jack-o'-Lantern (21) Carmen Hua Po (20) Sandman (22) Mithras (25) Lamia Orthrus Sati Flauros",
+      "skillCard": "Sword 6"
+    },
+    {
+      "element": "fir",
+      "name": "Maragion",
+      "cost": "14 SP",
+      "effect": "√100 pwr",
+      "target": "All foes",
+      "rank": "5",
+      "learnedBy": "Carmen (24) Sati (32) Eligor (35) Cerberus Incubus (40) Okuninushi Succubus (49) Throne Suzaku",
+      "skillCard": "Sword 8"
+    },
+    {
+      "element": "fir",
+      "name": "Agidyne",
+      "cost": "12 SP",
+      "effect": "√220 pwr",
+      "target": "1 foe",
+      "rank": "6",
+      "learnedBy": "Hermes (64) Black Frost (38) Hecate (44) Okuninushi (47) Rangda (51) Decarabia (55) Suzaku (57) Mada Uriel (58) Surt Seth Loki Asura",
+      "skillCard": "Sword 10"
+    },
+    {
+      "element": "fir",
+      "name": "Maragidyne",
+      "cost": "24 SP",
+      "effect": "√220 pwr",
+      "target": "All foes",
+      "rank": "7",
+      "learnedBy": "Cerberus (56) Mada (58) Bishamonten Surt (61) Seth (66) Hell Biker Houou Atavaka Abaddon (81) Saturnus",
+      "skillCard": "Sword J"
+    },
+    {
+      "element": "fir",
+      "name": "Inferno",
+      "cost": "40 SP",
+      "effect": "√600 pwr",
+      "target": "1 foe",
+      "rank": "8",
+      "learnedBy": "Surt (64) Saturnus Alilat (89) Lucifer (90)",
+      "skillCard": ""
+    },
+    {
+      "element": "fir",
+      "name": "Maralagidyne",
+      "cost": "24 SP",
+      "effect": "√220 pwr, 35% Charm",
+      "target": "All foes",
+      "rank": "99",
+      "learnedBy": "Mara",
+      "skillCard": ""
+    },
+    {
+      "element": "fir",
+      "name": "Blazing Hell",
+      "cost": "44 SP",
+      "effect": "√500 pwr",
+      "target": "All foes",
+      "rank": "99",
+      "learnedBy": "Hecate",
+      "skillCard": ""
+    },
+    {
+      "element": "fir",
+      "name": "Blaze of Life",
+      "cost": "Gauge",
+      "effect": "√450 pwr, Diarahan to self, ignores resistances",
+      "target": "1 foe",
+      "rank": "99",
+      "learnedBy": "Hermes (T2)",
+      "skillCard": ""
+    },
+    {
+      "element": "ice",
+      "name": "Bufu",
+      "cost": "4 SP",
+      "effect": "√40 pwr, 15% Freeze",
+      "target": "1 foe",
+      "rank": "2",
+      "learnedBy": "Apsaras Silky Forneus Jack Frost Valkyrie Fortuna Penthesilea Mitra",
+      "skillCard": "Sword 2"
+    },
+    {
+      "element": "ice",
+      "name": "Mabufu",
+      "cost": "10 SP",
+      "effect": "√40 pwr, 10% Freeze",
+      "target": "All foes",
+      "rank": "3",
+      "learnedBy": "Jack Frost (10) High Pixie Penthesilea Shiisaa Saki Mitama",
+      "skillCard": "Sword 5"
+    },
+    {
+      "element": "ice",
+      "name": "Bufula",
+      "cost": "8 SP",
+      "effect": "√100 pwr, 15% Freeze",
+      "target": "1 foe",
+      "rank": "4",
+      "learnedBy": "High Pixie (22) Penthesilea (21) Yamata-no-Orochi Goemon Sarasvati King Frost Black Frost Ganga (43) Quetzalcoatl",
+      "skillCard": "Sword 6"
+    },
+    {
+      "element": "ice",
+      "name": "Mabufula",
+      "cost": "16 SP",
+      "effect": "√100 pwr, 10% Freeze",
+      "target": "All foes",
+      "rank": "5",
+      "learnedBy": "Penthesilea (38) Goemon (32) King Frost (35) Seiryu Parvati Titania Belphegor Kikuri-Hime Byakko",
+      "skillCard": "Sword 8"
+    },
+    {
+      "element": "ice",
+      "name": "Bufudyne",
+      "cost": "14 SP",
+      "effect": "√220 pwr, 15% Freeze",
+      "target": "1 foe",
+      "rank": "6",
+      "learnedBy": "Penthesilea (51) Black Frost (40) Seiryu (43) Quetzalcoatl (48) Kamu Susano-o (48) Parvati (53) Titania Kikuri-Hime Loki Lakshmi Vishnu",
+      "skillCard": "Sword 10"
+    },
+    {
+      "element": "ice",
+      "name": "Mabufudyne",
+      "cost": "24 SP",
+      "effect": "√220 pwr, 10% Freeze",
+      "target": "All foes",
+      "rank": "7",
+      "learnedBy": "Penthesilea (67) Titania (55) Gabriel Byakko (67) Lilith Skadi Lakshmi (77) Scathach Alilat",
+      "skillCard": "Sword J"
+    },
+    {
+      "element": "ice",
+      "name": "Diamond Dust",
+      "cost": "46 SP",
+      "effect": "√600 pwr, 60% Freeze",
+      "target": "1 foe",
+      "rank": "8",
+      "learnedBy": "Penthesilea (73) Gabriel (68) Skadi (69) Mother Harlot (83) Satan Alilat (87) Lucifer (94)",
+      "skillCard": ""
+    },
+    {
+      "element": "ice",
+      "name": "Ice Age",
+      "cost": "48 SP",
+      "effect": "√450 pwr, 35% Freeze",
+      "target": "All foes",
+      "rank": "99",
+      "learnedBy": "Kamu Susano-o",
+      "skillCard": ""
+    },
+    {
+      "element": "ice",
+      "name": "King and I",
+      "cost": "Gauge",
+      "effect": "√180 pwr, 50% Freeze, ignores resistances",
+      "target": "All foes",
+      "rank": "99",
+      "learnedBy": "King Frost (T1) Black Frost (T1)",
+      "skillCard": ""
+    },
+    {
+      "element": "ice",
+      "name": "Blizzard Edge",
+      "cost": "Gauge",
+      "effect": "√180 pwr, 80% Freeze, ignores resistances",
+      "target": "1 foe",
+      "rank": "99",
+      "learnedBy": "Penthesilea (T1)",
+      "skillCard": ""
+    },
+    {
+      "element": "ele",
+      "name": "Zio",
+      "cost": "4 SP",
+      "effect": "√40 pwr, 15% Shock",
+      "target": "1 foe",
+      "rank": "2",
+      "learnedBy": "Pixie (4) Omoikane Lilim Tam Lin Zouchouten Polydeuces Oberon Take-Minakata Yamata-no-Orochi",
+      "skillCard": "Sword 2"
+    },
+    {
+      "element": "ele",
+      "name": "Mazio",
+      "cost": "10 SP",
+      "effect": "√40 pwr, 10% Shock",
+      "target": "All foes",
+      "rank": "3",
+      "learnedBy": "Lilim (13) Tam Lin (17) Polydeuces Oberon (17) Captain Kidd Take-Mikazuchi Queen Medb",
+      "skillCard": "Sword 5"
+    },
+    {
+      "element": "ele",
+      "name": "Zionga",
+      "cost": "8 SP",
+      "effect": "√100 pwr, 15% Shock",
+      "target": "1 foe",
+      "rank": "4",
+      "learnedBy": "Polydeuces (28) Oberon (21) Captain Kidd (21) Take-Minakata (22) Take-Mikazuchi (24) Setanta (30) Mothman (32) Loa (36) Nemesis Thoth",
+      "skillCard": "Sword 6"
+    },
+    {
+      "element": "ele",
+      "name": "Mazionga",
+      "cost": "16 SP",
+      "effect": "√100 pwr, 10% Shock",
+      "target": "All foes",
+      "rank": "5",
+      "learnedBy": "Polydeuces (42) Take-Mikazuchi (28) Thunderbird Thoth (41) Naga Raja Mishaguji Dionysus (51) Mot (60)",
+      "skillCard": "Sword 8"
+    },
+    {
+      "element": "ele",
+      "name": "Ziodyne",
+      "cost": "14 SP",
+      "effect": "√220 pwr, 15% Shock",
+      "target": "1 foe",
+      "rank": "6",
+      "learnedBy": "Polydeuces (54) Thunderbird (39) Nemesis (55) Izanagi Mishaguji (49) Dionysus Atropos (57) Gabriel Barong Thor Loki Baal Zebul (74) Mother Harlot Vishnu",
+      "skillCard": "Sword 10"
+    },
+    {
+      "element": "ele",
+      "name": "Maziodyne",
+      "cost": "24 SP",
+      "effect": "√220 pwr, 10% Shock",
+      "target": "All foes",
+      "rank": "7",
+      "learnedBy": "Polydeuces (67) Magatsu-Izanagi (54) Barong (64) Thor Lilith Michael (73) Yurlungur (72) Odin Mother Harlot (80) Shiva Alilat",
+      "skillCard": "Sword J"
+    },
+    {
+      "element": "ele",
+      "name": "Thunder Reign",
+      "cost": "46 SP",
+      "effect": "√600 pwr, 60% Shock",
+      "target": "1 foe",
+      "rank": "8",
+      "learnedBy": "Odin (75)",
+      "skillCard": ""
+    },
+    {
+      "element": "ele",
+      "name": "Wild Thunder",
+      "cost": "48 SP",
+      "effect": "√450 pwr, 35% Shock",
+      "target": "All foes",
+      "rank": "99",
+      "learnedBy": "Seiten Taisei A",
+      "skillCard": ""
+    },
+    {
+      "element": "ele",
+      "name": "Lightning Spike",
+      "cost": "Gauge",
+      "effect": "√100 pwr, 20% Shock, ignores resistances",
+      "target": "All foes",
+      "rank": "99",
+      "learnedBy": "Polydeuces (T1)",
+      "skillCard": ""
+    },
+    {
+      "element": "ele",
+      "name": "Electric Onslaught",
+      "cost": "Gauge",
+      "effect": "√200 pwr, 80% Shock, ignores resistances",
+      "target": "1 foe",
+      "rank": "99",
+      "learnedBy": "Polydeuces (T2)",
+      "skillCard": ""
+    },
+    {
+      "element": "win",
+      "name": "Garu",
+      "cost": "3 SP",
+      "effect": "√40 pwr",
+      "target": "1 foe",
+      "rank": "2",
+      "learnedBy": "Io Angel Onmoraki Nigi Mitama Fortuna",
+      "skillCard": "Sword 2"
+    },
+    {
+      "element": "win",
+      "name": "Magaru",
+      "cost": "8 SP",
+      "effect": "√40 pwr",
+      "target": "All foes",
+      "rank": "3",
+      "learnedBy": "Io (14) Onmoraki (13) Nigi Mitama (14) Fortuna (16) Zorro Narcissus Power Kushi Mitama Virtue",
+      "skillCard": "Sword 5"
+    },
+    {
+      "element": "win",
+      "name": "Garula",
+      "cost": "6 SP",
+      "effect": "√100 pwr",
+      "target": "1 foe",
+      "rank": "4",
+      "learnedBy": "Io (24) Sandman Zorro (23) Kushi Mitama Clotho",
+      "skillCard": "Sword 6"
+    },
+    {
+      "element": "win",
+      "name": "Magarula",
+      "cost": "14 SP",
+      "effect": "√100 pwr",
+      "target": "All foes",
+      "rank": "5",
+      "learnedBy": "Io (37) Zorro (27) Kushi Mitama (32) Orobas Cu Chulainn (44) Lachesis Kurama Tengu Titania (50) Koumokuten Jatayu Atropos",
+      "skillCard": "Sword 8"
+    },
+    {
+      "element": "win",
+      "name": "Garudyne",
+      "cost": "12 SP",
+      "effect": "√220 pwr",
+      "target": "1 foe",
+      "rank": "6",
+      "learnedBy": "Io (50) Mercurius (45) Quetzalcoatl Kurama Tengu (49) Ganesha Jatayu Atropos (59) Kumbhanda Seth Garuda Cybele Loki",
+      "skillCard": "Sword 10"
+    },
+    {
+      "element": "win",
+      "name": "Magarudyne",
+      "cost": "24 SP",
+      "effect": "√220 pwr",
+      "target": "All foes",
+      "rank": "7",
+      "learnedBy": "Io (66) Jatayu (61) Raphael (62) Kumbhanda (65) Garuda (67) Norn Baal Zebul Scathach Masakado",
+      "skillCard": "Sword J"
+    },
+    {
+      "element": "win",
+      "name": "Panta Rhei",
+      "cost": "40 SP",
+      "effect": "√600 pwr",
+      "target": "1 foe",
+      "rank": "8",
+      "learnedBy": "Garuda (70) Norn Baal Zebul (78) Vishnu (79) Lucifer (92)",
+      "skillCard": ""
+    },
+    {
+      "element": "win",
+      "name": "Vacuum Wave",
+      "cost": "44 SP",
+      "effect": "√500 pwr",
+      "target": "All foes",
+      "rank": "99",
+      "learnedBy": "Mercurius",
+      "skillCard": ""
+    },
+    {
+      "element": "win",
+      "name": "Cyclone Arrow",
+      "cost": "Gauge",
+      "effect": "√220 pwr, ignores resistances",
+      "target": "1 foe",
+      "rank": "99",
+      "learnedBy": "Io (T1)",
+      "skillCard": ""
+    },
+    {
+      "element": "lig",
+      "name": "Kouha",
+      "cost": "4 SP",
+      "effect": "√60 pwr",
+      "target": "1 foe",
+      "rank": "2",
+      "learnedBy": "Archangel Unicorn Principality",
+      "skillCard": "Sword 2"
+    },
+    {
+      "element": "lig",
+      "name": "Hama",
+      "cost": "6 SP",
+      "effect": "30% Instakill",
+      "target": "1 foe",
+      "rank": "3",
+      "learnedBy": "Unicorn (12) Principality Mithras (26) Power",
+      "skillCard": "Sword 3"
+    },
+    {
+      "element": "lig",
+      "name": "Makouha",
+      "cost": "10 SP",
+      "effect": "√60 pwr",
+      "target": "All foes",
+      "rank": "3",
+      "learnedBy": "Mitra Mithras",
+      "skillCard": "Sword 5"
+    },
+    {
+      "element": "lig",
+      "name": "Mahama",
+      "cost": "12 SP",
+      "effect": "30% Instakill",
+      "target": "All foes",
+      "rank": "4",
+      "learnedBy": "Principality (21) Power (26) Virtue (34) Vasuki Thoth Throne",
+      "skillCard": "Sword 5"
+    },
+    {
+      "element": "lig",
+      "name": "Kouga",
+      "cost": "8 SP",
+      "effect": "√140 pwr",
+      "target": "1 foe",
+      "rank": "4",
+      "learnedBy": "Mitra (26) Virtue Robin Hood Shiki-Ouji",
+      "skillCard": "Sword 6"
+    },
+    {
+      "element": "lig",
+      "name": "Makouga",
+      "cost": "16 SP",
+      "effect": "√140 pwr",
+      "target": "All foes",
+      "rank": "5",
+      "learnedBy": "Virtue (37) Cendrillon Nemesis (38) Anubis (41) Dominion",
+      "skillCard": "Sword 8"
+    },
+    {
+      "element": "lig",
+      "name": "Hamaon",
+      "cost": "14 SP",
+      "effect": "50% Instakill",
+      "target": "1 foe",
+      "rank": "6",
+      "learnedBy": "Anubis Dominion Daisoujou Trumpeter Melchizedek",
+      "skillCard": "Sword 6"
+    },
+    {
+      "element": "lig",
+      "name": "Kougaon",
+      "cost": "15 SP",
+      "effect": "√350 pwr",
+      "target": "1 foe",
+      "rank": "6",
+      "learnedBy": "Robin Hood (41) Nemesis Dominion (47) Throne (54) Uriel Vanadis Horus (70) Yurlungur",
+      "skillCard": "Sword 10"
+    },
+    {
+      "element": "lig",
+      "name": "Mahamaon",
+      "cost": "26 SP",
+      "effect": "50% Instakill",
+      "target": "All foes",
+      "rank": "7",
+      "learnedBy": "Nemesis (60) Vasuki (44) Throne (57) Uriel (61) Melchizedek (67) Horus Attis",
+      "skillCard": "Sword 10"
+    },
+    {
+      "element": "lig",
+      "name": "Makougaon",
+      "cost": "25 SP",
+      "effect": "√350 pwr",
+      "target": "All foes",
+      "rank": "7",
+      "learnedBy": "Nemesis (68) Vanadis (61) Trumpeter (60) Cybele Michael (72) Kohryu Yurlungur (75) Sandalphon (83) Metatron Helel",
+      "skillCard": "Sword J"
+    },
+    {
+      "element": "lig",
+      "name": "Divine Judgment",
+      "cost": "38 SP",
+      "effect": "Reduces current HP by 50%",
+      "target": "1 foe",
+      "rank": "8",
+      "learnedBy": "Gabriel (64) Michael Sandalphon Metatron",
+      "skillCard": "Sword J"
+    },
+    {
+      "element": "lig",
+      "name": "Samsara",
+      "cost": "40 SP",
+      "effect": "70% Instakill",
+      "target": "All foes",
+      "rank": "99",
+      "learnedBy": "Daisoujou (60)",
+      "skillCard": ""
+    },
+    {
+      "element": "lig",
+      "name": "Shining Arrows",
+      "cost": "24 SP",
+      "effect": "√15 pwr, 4-8 hits",
+      "target": "All foes",
+      "rank": "99",
+      "learnedBy": "Kaguya",
+      "skillCard": ""
+    },
+    {
+      "element": "lig",
+      "name": "Divine Retribution",
+      "cost": "Gauge",
+      "effect": "√230 pwr, ignores resistances",
+      "target": "1 foe",
+      "rank": "99",
+      "learnedBy": "Nemesis (T1)",
+      "skillCard": ""
+    },
+    {
+      "element": "dar",
+      "name": "Eiha",
+      "cost": "4 SP",
+      "effect": "√60 pwr",
+      "target": "1 foe",
+      "rank": "2",
+      "learnedBy": "Onmoraki (10) Gurulu Pisaca",
+      "skillCard": "Sword 2"
+    },
+    {
+      "element": "dar",
+      "name": "Mudo",
+      "cost": "6 SP",
+      "effect": "30% Instakill",
+      "target": "1 foe",
+      "rank": "3",
+      "learnedBy": "Slime (13) Pisaca",
+      "skillCard": "Sword 3"
+    },
+    {
+      "element": "dar",
+      "name": "Maeiha",
+      "cost": "10 SP",
+      "effect": "√60 pwr",
+      "target": "All foes",
+      "rank": "3",
+      "learnedBy": "Pisaca (18) Pale Rider Loa",
+      "skillCard": "Sword 5"
+    },
+    {
+      "element": "dar",
+      "name": "Mamudo",
+      "cost": "12 SP",
+      "effect": "30% Instakill",
+      "target": "All foes",
+      "rank": "4",
+      "learnedBy": "Pisaca (19) Pale Rider (24) Loa Cerberus",
+      "skillCard": "Sword 5"
+    },
+    {
+      "element": "dar",
+      "name": "Eiga",
+      "cost": "8 SP",
+      "effect": "√140 pwr",
+      "target": "1 foe",
+      "rank": "4",
+      "learnedBy": "Arsene Pale Rider (25) Baphomet Cerberus Incubus Robin Hood",
+      "skillCard": "Sword 6"
+    },
+    {
+      "element": "dar",
+      "name": "Maeiga",
+      "cost": "16 SP",
+      "effect": "√140 pwr",
+      "target": "All foes",
+      "rank": "5",
+      "learnedBy": "Arsene (27) Baphomet (33) Cerberus Black Frost Anubis Samael White Rider Succubus Rangda (54) Belphegor Chernobog",
+      "skillCard": "Sword 8"
+    },
+    {
+      "element": "dar",
+      "name": "Mudoon",
+      "cost": "14 SP",
+      "effect": "50% Instakill",
+      "target": "1 foe",
+      "rank": "6",
+      "learnedBy": "Cerberus (36) Girimekhala Anubis Samael (43) White Rider Nidhoggr Belphegor (54) Trumpeter Alice",
+      "skillCard": "Sword 6"
+    },
+    {
+      "element": "dar",
+      "name": "Eigaon",
+      "cost": "15 SP",
+      "effect": "√350 pwr",
+      "target": "1 foe",
+      "rank": "6",
+      "learnedBy": "Cerberus (46) Robin Hood (42) Succubus (51) Nebiros Chernobog (57) Pazuzu Loki A Hell Biker Baal Zebul",
+      "skillCard": "Sword 10"
+    },
+    {
+      "element": "dar",
+      "name": "Mamudoon",
+      "cost": "26 SP",
+      "effect": "50% Instakill",
+      "target": "All foes",
+      "rank": "7",
+      "learnedBy": "Cerberus (53) Girimekhala (44) Nebiros (57) Mot Mother Harlot Thanatos Beelzebub",
+      "skillCard": "Sword 10"
+    },
+    {
+      "element": "dar",
+      "name": "Maeigaon",
+      "cost": "25 SP",
+      "effect": "√350 pwr",
+      "target": "All foes",
+      "rank": "7",
+      "learnedBy": "Cerberus (67) Belphegor (59) Hell Biker (68) Alice Skadi (70) Baal Zebul (76) Thanatos Beelzebub Satan Satanael",
+      "skillCard": "Sword J"
+    },
+    {
+      "element": "dar",
+      "name": "Demonic Decree",
+      "cost": "38 SP",
+      "effect": "Reduces current HP by 50%",
+      "target": "1 foe",
+      "rank": "8",
+      "learnedBy": "Lilith (70) Beelzebub (82)",
+      "skillCard": "Sword J"
+    },
+    {
+      "element": "dar",
+      "name": "Die For Me!",
+      "cost": "40 SP",
+      "effect": "70% Instakill",
+      "target": "All foes",
+      "rank": "99",
+      "learnedBy": "Alice (69)",
+      "skillCard": ""
+    },
+    {
+      "element": "dar",
+      "name": "Magatsu Mandala",
+      "cost": "38 SP",
+      "effect": "√300 pwr, 50% Fear, Confuse",
+      "target": "All foes",
+      "rank": "99",
+      "learnedBy": "Magatsu-Izanagi",
+      "skillCard": ""
+    },
+    {
+      "element": "dar",
+      "name": "Hound of Hades",
+      "cost": "Gauge",
+      "effect": "√220 pwr, ignores resistances",
+      "target": "1 foe",
+      "rank": "99",
+      "learnedBy": "Cerberus (T1)",
+      "skillCard": ""
+    },
+    {
+      "element": "alm",
+      "name": "Foul Breath",
+      "cost": "8 SP",
+      "effect": "Raises ailment susceptibility for 3 turns",
+      "target": "1 foe",
+      "rank": "2",
+      "learnedBy": "Inugami Pisaca (17)",
+      "skillCard": "Sword 3"
+    },
+    {
+      "element": "alm",
+      "name": "Life Drain",
+      "cost": "3 SP",
+      "effect": "35 dmg dealt, HP restore",
+      "target": "1 foe",
+      "rank": "2",
+      "learnedBy": "Lilim (11) Loa Incubus",
+      "skillCard": "Sword 3"
+    },
+    {
+      "element": "alm",
+      "name": "Spirit Drain",
+      "cost": "3 SP",
+      "effect": "20 dmg dealt, SP restore",
+      "target": "1 foe",
+      "rank": "3",
+      "learnedBy": "Penthesilea (30) Leanan Sidhe (22) Incubus (39) Kaiwan Succubus Alice Mara",
+      "skillCard": "Sword 3"
+    },
+    {
+      "element": "alm",
+      "name": "Stagnant Air",
+      "cost": "12 SP",
+      "effect": "Raises ailment susceptibility for 3 turns",
+      "target": "Universal",
+      "rank": "4",
+      "learnedBy": "Lamia (30) Mothman Incubus (38) Hecate (43) Nidhoggr (49) Belphegor (55)",
+      "skillCard": "Sword 3"
+    },
+    {
+      "element": "alm",
+      "name": "Megido",
+      "cost": "20 SP",
+      "effect": "√170 pwr",
+      "target": "All foes",
+      "rank": "5",
+      "learnedBy": "Johanna (32) Mothman (36) Robin Hood (38) Thoth (44) Samael (44) Decarabia",
+      "skillCard": "Sword 5"
+    },
+    {
+      "element": "alm",
+      "name": "Virus Breath",
+      "cost": "25 SP",
+      "effect": "√200 pwr, 40% Poison",
+      "target": "All foes",
+      "rank": "5",
+      "learnedBy": "Cerberus (43) Girimekhala (40) Kaiwan Nidhoggr (48) Arahabaki (72) Abaddon",
+      "skillCard": "Sword 8"
+    },
+    {
+      "element": "alm",
+      "name": "Megidola",
+      "cost": "32 SP",
+      "effect": "√380 pwr",
+      "target": "All foes",
+      "rank": "7",
+      "learnedBy": "Magatsu-Izanagi (51) Decarabia (58) Mot (63) Lilith (66) Loki (72) Baal Zebul",
+      "skillCard": "Sword 8"
+    },
+    {
+      "element": "alm",
+      "name": "Ghastly Wail",
+      "cost": "28 SP",
+      "effect": "100% instakill when Fear",
+      "target": "All foes",
+      "rank": "7",
+      "learnedBy": "Samael (46) Magatsu-Izanagi Nebiros Mot (59) Thanatos",
+      "skillCard": "Sword 10"
+    },
+    {
+      "element": "alm",
+      "name": "Megidolaon",
+      "cost": "50 SP",
+      "effect": "√690 pwr",
+      "target": "All foes",
+      "rank": "8",
+      "learnedBy": "Loki A (66) Alice (74) Attis (77) Thanatos (84) Beelzebub (84) Satan (83) Metatron (89) Lucifer Messiah",
+      "skillCard": "Sword Q"
+    },
+    {
+      "element": "alm",
+      "name": "Morning Star",
+      "cost": "64 SP",
+      "effect": "√850 pwr",
+      "target": "All foes",
+      "rank": "9",
+      "learnedBy": "Helel (90)",
+      "skillCard": ""
+    },
+    {
+      "element": "alm",
+      "name": "Black Viper",
+      "cost": "70 SP",
+      "effect": "√1000 pwr",
+      "target": "1 foe",
+      "rank": "99",
+      "learnedBy": "Satan (89)",
+      "skillCard": ""
+    },
+    {
+      "element": "alm",
+      "name": "Sinful Shell",
+      "cost": "66 SP",
+      "effect": "√700 pwr, 50% Dark instakill",
+      "target": "All foes",
+      "rank": "99",
+      "learnedBy": "Satanael",
+      "skillCard": ""
+    },
+    {
+      "element": "alm",
+      "name": "Cosmic Flare",
+      "cost": "40 SP",
+      "effect": "√550 pwr",
+      "target": "All foes",
+      "rank": "99",
+      "learnedBy": "Anat",
+      "skillCard": ""
+    },
+    {
+      "element": "alm",
+      "name": "Rebellion Blade",
+      "cost": "80 SP",
+      "effect": "√700 pwr, dmg dealt x1.5 on Downed foes",
+      "target": "1 foe",
+      "rank": "99",
+      "learnedBy": "Loki A",
+      "skillCard": ""
+    },
+    {
+      "element": "alm",
+      "name": "Jack Brothers",
+      "cost": "Gauge",
+      "effect": "√80 pwr, 80% Down",
+      "target": "All foes",
+      "rank": "99",
+      "learnedBy": "Jack Frost (T1) Jack-o'-Lantern (T1)",
+      "skillCard": ""
+    },
+    {
+      "element": "alm",
+      "name": "Trickster",
+      "cost": "Gauge",
+      "effect": "√300 pwr, 80% ailment",
+      "target": "All foes",
+      "rank": "99",
+      "learnedBy": "Loki (T1) Susano-o (T1)",
+      "skillCard": ""
+    },
+    {
+      "element": "alm",
+      "name": "Armageddon",
+      "cost": "Gauge",
+      "effect": "9999 dmg dealt, reduces user's HP and SP to 1",
+      "target": "All foes",
+      "rank": "99",
+      "learnedBy": "Satan (T1) Helel (T1)",
+      "skillCard": ""
+    },
+    {
+      "element": "alm",
+      "name": "Blade of Execution",
+      "cost": "Gauge",
+      "effect": "√350 pwr, Debilitate",
+      "target": "1 foe",
+      "rank": "99",
+      "learnedBy": "Penthesilea (T2)",
+      "skillCard": ""
+    },
+    {
+      "element": "ail",
+      "name": "Poisma",
+      "cost": "5 SP",
+      "effect": "70% Poison",
+      "target": "1 foe",
+      "rank": "1",
+      "learnedBy": "Inugami Lamia",
+      "skillCard": "Sword 3"
+    },
+    {
+      "element": "ail",
+      "name": "Marin Karin",
+      "cost": "5 SP",
+      "effect": "60% Charm",
+      "target": "1 foe",
+      "rank": "1",
+      "learnedBy": "Nekomata (6) Lilim (9) Mokoi Penthesilea Leanan Sidhe (25) Narcissus Mishaguji",
+      "skillCard": "Sword 3"
+    },
+    {
+      "element": "ail",
+      "name": "Bewilder",
+      "cost": "5 SP",
+      "effect": "70% Distress",
+      "target": "1 foe",
+      "rank": "1",
+      "learnedBy": "Silky Chimera Naga",
+      "skillCard": "Sword 3"
+    },
+    {
+      "element": "ail",
+      "name": "Pulinpa",
+      "cost": "5 SP",
+      "effect": "60% Confuse",
+      "target": "1 foe",
+      "rank": "1",
+      "learnedBy": "Io (8) Pixie Jack Frost Legion",
+      "skillCard": "Sword 3"
+    },
+    {
+      "element": "ail",
+      "name": "Evil Touch",
+      "cost": "5 SP",
+      "effect": "60% Fear",
+      "target": "1 foe",
+      "rank": "1",
+      "learnedBy": "Onmoraki Slime Mokoi Incubus Nebiros",
+      "skillCard": "Sword 3"
+    },
+    {
+      "element": "ail",
+      "name": "Provoke",
+      "cost": "5 SP",
+      "effect": "70% Rage",
+      "target": "1 foe",
+      "rank": "1",
+      "learnedBy": "Ara Mitama Jack-o'-Lantern",
+      "skillCard": "Sword 3"
+    },
+    {
+      "element": "ail",
+      "name": "Poison Mist",
+      "cost": "10 SP",
+      "effect": "50% Poison",
+      "target": "All foes",
+      "rank": "3",
+      "learnedBy": "Io (43) Gurulu (18) Lamia (28) Vasuki Samael Chernobog (58) Pazuzu",
+      "skillCard": "Sword 8"
+    },
+    {
+      "element": "ail",
+      "name": "Sexy Dance",
+      "cost": "10 SP",
+      "effect": "45% Charm",
+      "target": "All foes",
+      "rank": "3",
+      "learnedBy": "Carmen (20) Narcissus (24) Legion (28) Yakshini Hecate Succubus Lilith Lakshmi (75) Mother Harlot",
+      "skillCard": "Sword 8"
+    },
+    {
+      "element": "ail",
+      "name": "Eerie Sound",
+      "cost": "10 SP",
+      "effect": "50% Distress",
+      "target": "All foes",
+      "rank": "3",
+      "learnedBy": "Naga (21) Penthesilea (24) Orthrus (31) Mothman Kaiwan Barong (65)",
+      "skillCard": "Sword 8"
+    },
+    {
+      "element": "ail",
+      "name": "Tentarafoo",
+      "cost": "10 SP",
+      "effect": "45% Confuse",
+      "target": "All foes",
+      "rank": "3",
+      "learnedBy": "Sandman Penthesilea (35) Mithras (27) Milady (38) Ganga Naga Raja Kurama Tengu (47) Garuda",
+      "skillCard": "Sword 8"
+    },
+    {
+      "element": "ail",
+      "name": "Evil Smile",
+      "cost": "10 SP",
+      "effect": "45% Fear",
+      "target": "All foes",
+      "rank": "3",
+      "learnedBy": "Mokoi (23) Arsene (24) Kaiwan (44) Nebiros (54) Mot Abaddon Beelzebub",
+      "skillCard": "Sword 8"
+    },
+    {
+      "element": "ail",
+      "name": "Infuriate",
+      "cost": "10 SP",
+      "effect": "50% Rage",
+      "target": "All foes",
+      "rank": "3",
+      "learnedBy": "Yatagarasu (28) Dominion Pazuzu (57)",
+      "skillCard": "Sword 8"
+    },
+    {
+      "element": "rec",
+      "name": "Dia",
+      "cost": "3 SP",
+      "effect": "√50 pwr, HP restore",
+      "target": "1 ally",
+      "rank": "2",
+      "learnedBy": "Orpheus (3) Io Pixie Silky (6) Omoikane Unicorn Polydeuces",
+      "skillCard": "Sword 1"
+    },
+    {
+      "element": "rec",
+      "name": "Patra",
+      "cost": "4 SP",
+      "effect": "Removes Distress, Confuse, Charm, Rage, Fear",
+      "target": "1 ally",
+      "rank": "2",
+      "learnedBy": "Io (5) Apsaras (5) Angel (6) Unicorn (13) Fortuna Leanan Sidhe",
+      "skillCard": "Sword 4"
+    },
+    {
+      "element": "rec",
+      "name": "Baisudi",
+      "cost": "4 SP",
+      "effect": "Removes Freeze, Shock, Poison, Down, Dizzy",
+      "target": "1 ally",
+      "rank": "2",
+      "learnedBy": "Apsaras (3) Silky (7) Archangel Nigi Mitama Hua Po Sati (30)",
+      "skillCard": "Sword 1"
+    },
+    {
+      "element": "rec",
+      "name": "Media",
+      "cost": "7 SP",
+      "effect": "√50 pwr, HP restore",
+      "target": "All allies",
+      "rank": "3",
+      "learnedBy": "Io (11) Inugami (14) Nigi Mitama Oberon High Pixie Leanan Sidhe Zorro Sati Ganga",
+      "skillCard": "Sword 4"
+    },
+    {
+      "element": "rec",
+      "name": "Recarm",
+      "cost": "12 SP",
+      "effect": "50% HP restore after reviving",
+      "target": "1 ally",
+      "rank": "3",
+      "learnedBy": "Io (27) Nigi Mitama (17) Principality (18) Zorro (24) Kushi Mitama Hanuman (37)",
+      "skillCard": "Sword 6"
+    },
+    {
+      "element": "rec",
+      "name": "Diarama",
+      "cost": "8 SP",
+      "effect": "√150 pwr, HP restore",
+      "target": "1 ally",
+      "rank": "4",
+      "learnedBy": "Io (21) Polydeuces (24) Carmen (21) Leanan Sidhe Mitra (24) Yatagarasu (26) Palladion (33) Johanna Sarasvati Saki Mitama Thoth Ganga (44) Parvati",
+      "skillCard": "Sword 6"
+    },
+    {
+      "element": "rec",
+      "name": "Me Patra",
+      "cost": "10 SP",
+      "effect": "Removes Distress, Confuse, Charm, Rage, Fear",
+      "target": "All allies",
+      "rank": "4",
+      "learnedBy": "Io (33) Leanan Sidhe (24) Queen Medb Clotho (39) Hariti",
+      "skillCard": "Sword 9"
+    },
+    {
+      "element": "rec",
+      "name": "Mabaisudi",
+      "cost": "10 SP",
+      "effect": "Removes Freeze, Shock, Poison, Down, Dizzy",
+      "target": "All allies",
+      "rank": "4",
+      "learnedBy": "Sarasvati Parvati",
+      "skillCard": "Sword 9"
+    },
+    {
+      "element": "rec",
+      "name": "Mediarama",
+      "cost": "16 SP",
+      "effect": "√150 pwr, HP restore",
+      "target": "All allies",
+      "rank": "5",
+      "learnedBy": "Io (40) Sarasvati (35) Kaguya Saki Mitama (37) Nemesis Seiryu Mercurius Lachesis (46) Hariti Parvati (50) Raphael Kikuri-Hime Houou",
+      "skillCard": "Sword 9"
+    },
+    {
+      "element": "rec",
+      "name": "Recarmdra",
+      "cost": "5 SP",
+      "effect": "100% HP restore, user's HP reduced to 1",
+      "target": "All allies",
+      "rank": "5",
+      "learnedBy": "Vasuki (39) Hecatoncheires (49) Throne Attis",
+      "skillCard": ""
+    },
+    {
+      "element": "rec",
+      "name": "Amrita Drop",
+      "cost": "14 SP",
+      "effect": "Patra + Baisudi",
+      "target": "1 ally",
+      "rank": "5",
+      "learnedBy": "Io (46) Milady Seiryu (41) Parvati (49)",
+      "skillCard": "Sword 6"
+    },
+    {
+      "element": "rec",
+      "name": "Diarahan",
+      "cost": "20 SP",
+      "effect": "100% HP restore",
+      "target": "1 ally",
+      "rank": "6",
+      "learnedBy": "Io (53) Polydeuces (58) Palladion (56) Kaguya (39) Hariti (50) Anat Suzaku Daisoujou Gabriel Cybele Lakshmi",
+      "skillCard": "Sword 10"
+    },
+    {
+      "element": "rec",
+      "name": "Samarecarm",
+      "cost": "35 SP",
+      "effect": "100% HP restore after reviving",
+      "target": "1 ally",
+      "rank": "6",
+      "learnedBy": "Io (56) Clotho (42) Nemesis (47) Dominion (44) Mercurius (44) Hariti Throne (53) Anat (55) Suzaku Kikuri-Hime (65) Horus (68) Houou Attis",
+      "skillCard": "Sword 10"
+    },
+    {
+      "element": "rec",
+      "name": "Amrita Shower",
+      "cost": "25 SP",
+      "effect": "Patra + Baisudi",
+      "target": "All allies",
+      "rank": "6",
+      "learnedBy": "Io (62) Kaguya (38) Hariti (52) Astarte (56) Jatayu (59) Mada (62) Kikuri-Hime (62) Garuda (65) Horus (71) Lakshmi",
+      "skillCard": "Sword Q"
+    },
+    {
+      "element": "rec",
+      "name": "Mediarahan",
+      "cost": "44 SP",
+      "effect": "100% HP restore",
+      "target": "All allies",
+      "rank": "7",
+      "learnedBy": "Io (70) Nemesis (64) Anat (57) Trumpeter (63) Kikuri-Hime (67) Norn (68) Cybele (68) Kohryu Atavaka (77) Sandalphon",
+      "skillCard": "Sword Q"
+    },
+    {
+      "element": "rec",
+      "name": "Salvation",
+      "cost": "60 SP",
+      "effect": "Diarahan + Amrita",
+      "target": "All allies",
+      "rank": "8",
+      "learnedBy": "Mercurius (49) Norn (72) Houou (77) Lakshmi (80) Vishnu (84) Sandalphon (84) Metatron (90) Helel Messiah",
+      "skillCard": ""
+    },
+    {
+      "element": "rec",
+      "name": "Cadenza",
+      "cost": "Gauge",
+      "effect": "50% HP restore + Sukukaja",
+      "target": "All allies",
+      "rank": "99",
+      "learnedBy": "Orpheus (T1) Apsaras (T1)",
+      "skillCard": ""
+    },
+    {
+      "element": "rec",
+      "name": "Oracle",
+      "cost": "Gauge",
+      "effect": "Grants 1 random positive effect to all allies.",
+      "target": "All allies",
+      "rank": "99",
+      "learnedBy": "Lucia (T1)",
+      "skillCard": ""
+    },
+    {
+      "element": "rec",
+      "name": "Revelation",
+      "cost": "Gauge",
+      "effect": "Grants 1 random enhanced positive effect to all allies.",
+      "target": "All allies",
+      "rank": "99",
+      "learnedBy": "Lucia (T2)",
+      "skillCard": ""
+    },
+    {
+      "element": "rec",
+      "name": "Divine Intervention",
+      "cost": "Gauge",
+      "effect": "Samarecarm + Diarahan + Tetrakarn + Makarakarn",
+      "target": "All allies",
+      "rank": "99",
+      "learnedBy": "Nemesis (T2)",
+      "skillCard": ""
+    },
+    {
+      "element": "sup",
+      "name": "Tarukaja",
+      "cost": "8 SP",
+      "effect": "Attack x1.4 for 3 turns",
+      "target": "1 ally",
+      "rank": "1",
+      "learnedBy": "Pixie (5) Forneus Captain Kidd (19) High Pixie (23) Palladion",
+      "skillCard": "Sword 3"
+    },
+    {
+      "element": "sup",
+      "name": "Rakukaja",
+      "cost": "8 SP",
+      "effect": "Defense x1.4 for 3 turns",
+      "target": "1 ally",
+      "rank": "1",
+      "learnedBy": "Hermes (9) Ara Mitama Berith Fortuna (18) Shiisaa (24) Palladion King Frost",
+      "skillCard": "Sword 3"
+    },
+    {
+      "element": "sup",
+      "name": "Sukukaja",
+      "cost": "8 SP",
+      "effect": "Hit and evasion x1.3 for 3 turns",
+      "target": "1 ally",
+      "rank": "1",
+      "learnedBy": "Angel Archangel (11) Tam Lin Polydeuces (21) Yatagarasu (25)",
+      "skillCard": "Sword 3"
+    },
+    {
+      "element": "sup",
+      "name": "Tarunda",
+      "cost": "8 SP",
+      "effect": "Attack x0.6 for 3 turns",
+      "target": "1 foe",
+      "rank": "1",
+      "learnedBy": "Orpheus (5) Onmoraki Polydeuces (15) Carmen",
+      "skillCard": "Sword 3"
+    },
+    {
+      "element": "sup",
+      "name": "Rakunda",
+      "cost": "8 SP",
+      "effect": "Defense x0.6 for 3 turns",
+      "target": "1 foe",
+      "rank": "1",
+      "learnedBy": "Nekomata Ara Mitama (8) Hua Po Penthesilea Mithras Clotho",
+      "skillCard": "Sword 3"
+    },
+    {
+      "element": "sup",
+      "name": "Sukunda",
+      "cost": "8 SP",
+      "effect": "Hit and evasion x0.7 for 3 turns",
+      "target": "1 foe",
+      "rank": "1",
+      "learnedBy": "Io (17) Apsaras (4) Chimera (12) Yatagarasu",
+      "skillCard": "Sword 3"
+    },
+    {
+      "element": "sup",
+      "name": "Rebellion",
+      "cost": "7 SP",
+      "effect": "Crit rate +7% for 3 turns",
+      "target": "1 ally",
+      "rank": "2",
+      "learnedBy": "Omoikane (8) Zouchouten (18) Neko Shogun Legion Thunderbird (37)",
+      "skillCard": "Sword 3"
+    },
+    {
+      "element": "sup",
+      "name": "Dekaja",
+      "cost": "10 SP",
+      "effect": "Removes -kaja effects",
+      "target": "All foes",
+      "rank": "3",
+      "learnedBy": "Pisaca (16) Take-Minakata Nemesis Cu Chulainn Shiki-Ouji Raphael",
+      "skillCard": "Sword 8"
+    },
+    {
+      "element": "sup",
+      "name": "Dekunda",
+      "cost": "10 SP",
+      "effect": "Removes -kunda effects",
+      "target": "All allies",
+      "rank": "3",
+      "learnedBy": "Matador (26) Palladion Johanna (30) Genbu Saki Mitama (38) Samael (42) Atropos Kumbhanda (62) Ananta",
+      "skillCard": "Sword 8"
+    },
+    {
+      "element": "sup",
+      "name": "Fire Break",
+      "cost": "12 SP",
+      "effect": "Removes Fire resistance for 3 turns",
+      "target": "All foes",
+      "rank": "3",
+      "learnedBy": "Hermes (36) Slime (15) Okuninushi (46) Seth (64)",
+      "skillCard": "Sword 4"
+    },
+    {
+      "element": "sup",
+      "name": "Ice Break",
+      "cost": "12 SP",
+      "effect": "Removes Ice resistance for 3 turns",
+      "target": "All foes",
+      "rank": "3",
+      "learnedBy": "Penthesilea (33) King Frost (36) Saki Mitama",
+      "skillCard": "Sword 4"
+    },
+    {
+      "element": "sup",
+      "name": "Wind Break",
+      "cost": "12 SP",
+      "effect": "Removes Wind resistance for 3 turns",
+      "target": "All foes",
+      "rank": "3",
+      "learnedBy": "Io (30) Kushi Mitama (29) Clotho Orobas",
+      "skillCard": "Sword 4"
+    },
+    {
+      "element": "sup",
+      "name": "Elec Break",
+      "cost": "12 SP",
+      "effect": "Removes Elec resistance for 3 turns",
+      "target": "All foes",
+      "rank": "3",
+      "learnedBy": "Polydeuces (35) Take-Mikazuchi Naga Raja (45) Barong",
+      "skillCard": "Sword 4"
+    },
+    {
+      "element": "sup",
+      "name": "Revolution",
+      "cost": "14 SP",
+      "effect": "Crit rate +15% for 3 turns",
+      "target": "Universal",
+      "rank": "4",
+      "learnedBy": "Power (30) Jikokuten (32) Eligor Cerberus Cendrillon (37) Naga Raja (44) Ganesha Vanadis Melchizedek Qitian Dasheng (70) Yurlungur (74)",
+      "skillCard": "Sword 9"
+    },
+    {
+      "element": "sup",
+      "name": "Matarukaja",
+      "cost": "24 SP",
+      "effect": "Attack x1.4 for 3 turns",
+      "target": "All allies",
+      "rank": "5",
+      "learnedBy": "Orthrus (32) Palladion (49) Black Frost Cu Chulainn Shiki-Ouji (47) Izanagi (47) Mishaguji (50) Baal Zebul (73) Futsunushi (75)",
+      "skillCard": "Sword 9"
+    },
+    {
+      "element": "sup",
+      "name": "Marakukaja",
+      "cost": "24 SP",
+      "effect": "Defense x1.4 for 3 turns",
+      "target": "All allies",
+      "rank": "5",
+      "learnedBy": "Hermes (51) Yamata-no-Orochi (29) Palladion (40) Johanna (29) King Frost (37) Okuninushi (45) Izanagi Dionysus Kikuri-Hime (63)",
+      "skillCard": "Sword 9"
+    },
+    {
+      "element": "sup",
+      "name": "Masukukaja",
+      "cost": "24 SP",
+      "effect": "Hit and evasion x1.3 for 3 turns",
+      "target": "All allies",
+      "rank": "5",
+      "learnedBy": "Polydeuces (50) Sarasvati (36) Cerberus (63) Orobas (42) Lachesis Kamu Susano-o Koumokuten Garuda",
+      "skillCard": "Sword 9"
+    },
+    {
+      "element": "sup",
+      "name": "Matarunda",
+      "cost": "24 SP",
+      "effect": "Attack x0.6 for 3 turns",
+      "target": "All foes",
+      "rank": "5",
+      "learnedBy": "Polydeuces (46) Queen Medb (33) Seiryu (39) Ose Hecate Nidhoggr Rangda",
+      "skillCard": "Sword 9"
+    },
+    {
+      "element": "sup",
+      "name": "Marakunda",
+      "cost": "24 SP",
+      "effect": "Defense x0.6 for 3 turns",
+      "target": "All foes",
+      "rank": "5",
+      "learnedBy": "Penthesilea (59) Kushi Mitama (33) Loa (37) Girimekhala Lachesis (47) Atropos Surt (62) Kali Odin",
+      "skillCard": "Sword 9"
+    },
+    {
+      "element": "sup",
+      "name": "Masukunda",
+      "cost": "24 SP",
+      "effect": "Hit and evasion x0.7 for 3 turns",
+      "target": "All foes",
+      "rank": "5",
+      "learnedBy": "Io (59) Yatagarasu (30) Clotho (38) Samael Mercurius Kurama Tengu Jatayu (56) Pazuzu (59)",
+      "skillCard": "Sword 9"
+    },
+    {
+      "element": "sup",
+      "name": "Tetrakarn",
+      "cost": "24 SP",
+      "effect": "Repels next phys attack",
+      "target": "1 ally",
+      "rank": "5",
+      "learnedBy": "Milady (40) Nemesis (42) Seiryu (40) Shiki-Ouji (46) Astarte Decarabia Seth Skadi Kohryu (75)",
+      "skillCard": "Sword 10"
+    },
+    {
+      "element": "sup",
+      "name": "Makarakarn",
+      "cost": "24 SP",
+      "effect": "Repels next non-Almighty magic attack",
+      "target": "1 ally",
+      "rank": "5",
+      "learnedBy": "Milady (41) Nemesis Anubis (43) Lachesis Dionysus Astarte Seth (63) Lilith (68) Arahabaki Kohryu (74) Alilat",
+      "skillCard": "Sword 10"
+    },
+    {
+      "element": "sup",
+      "name": "Charge",
+      "cost": "30 SP",
+      "effect": "Dmg dealt by next phys attack x2.3",
+      "target": "1 ally",
+      "rank": "6",
+      "learnedBy": "Setanta (31) Cu Chulainn (41) Seiten Taisei A (43) Ganesha (54) Siegfried Kali (66) Mara (78) Susano-o Chi You (89)",
+      "skillCard": "Sword Q"
+    },
+    {
+      "element": "sup",
+      "name": "Concentrate",
+      "cost": "30 SP",
+      "effect": "Dmg dealt by next magic attack x2.3",
+      "target": "1 ally",
+      "rank": "6",
+      "learnedBy": "Penthesilea (55) Thoth (45) Hecate (46) Titania (53) Kohryu (73) Odin (78) Saturnus Vishnu (80) Beelzebub (85) Satan (84)",
+      "skillCard": "Sword Q"
+    },
+    {
+      "element": "sup",
+      "name": "Bloody Charge",
+      "cost": "40% HP",
+      "effect": "Next phys attack x2.3 dmg and crit up",
+      "target": "1 ally",
+      "rank": "6",
+      "learnedBy": "Castor Hell Biker (66) Futsunushi",
+      "skillCard": ""
+    },
+    {
+      "element": "sup",
+      "name": "Heat Riser",
+      "cost": "36 SP",
+      "effect": "Tarukaja + Rakukaja + Sukukaja",
+      "target": "1 ally",
+      "rank": "8",
+      "learnedBy": "Nemesis (76) Magatsu-Izanagi (56) Raphael (66) Michael (75) Saturnus (80) Asura (86) Helel Satanael (93)",
+      "skillCard": ""
+    },
+    {
+      "element": "sup",
+      "name": "Debilitate",
+      "cost": "36 SP",
+      "effect": "Tarunda + Rakunda + Sukunda",
+      "target": "1 foe",
+      "rank": "8",
+      "learnedBy": "Cerberus (77) Castor (59) Trumpeter (65) Loki A (61) Mother Harlot (82) Masakado (81) Satan (86) Lucifer",
+      "skillCard": ""
+    },
+    {
+      "element": "sup",
+      "name": "Best Friends",
+      "cost": "Gauge",
+      "effect": "Charge + Concentrate",
+      "target": "1 ally",
+      "rank": "99",
+      "learnedBy": "Forneus (T1) Decarabia (T1)",
+      "skillCard": ""
+    },
+    {
+      "element": "sup",
+      "name": "Tranquility",
+      "cost": "Gauge",
+      "effect": "Concentrate",
+      "target": "All allies",
+      "rank": "99",
+      "learnedBy": "Io (T2)",
+      "skillCard": ""
+    },
+    {
+      "element": "sup",
+      "name": "Power Howling",
+      "cost": "Gauge",
+      "effect": "Charge",
+      "target": "All allies",
+      "rank": "99",
+      "learnedBy": "Cerberus (T1)",
+      "skillCard": ""
+    },
+    {
+      "element": "spe",
+      "name": "Full Analysis",
+      "cost": "35 SP",
+      "effect": "Fully reveal the affinities of 1 foe.",
+      "target": "1 foe",
+      "rank": "99",
+      "learnedBy": "Lucia",
+      "skillCard": ""
+    },
+    {
+      "element": "spe",
+      "name": "Escape Route",
+      "cost": "24 SP",
+      "effect": "Return to the entrance of Tartarus.",
+      "target": "Party",
+      "rank": "99",
+      "learnedBy": "Lucia (51)",
+      "skillCard": ""
+    },
+    {
+      "element": "spe",
+      "name": "Jamming",
+      "cost": "20 SP",
+      "effect": "Prevents detection by enemies until entering battle or changing floors.",
+      "target": "Party",
+      "rank": "99",
+      "learnedBy": "Lucia",
+      "skillCard": ""
+    },
+    {
+      "element": "spe",
+      "name": "Tartarus Search",
+      "cost": "50 SP",
+      "effect": "Fully reveals the current floor and provides a shortcut to the next floor.",
+      "target": "Party",
+      "rank": "99",
+      "learnedBy": "Lucia (64)",
+      "skillCard": ""
+    },
+    {
+      "element": "spe",
+      "name": "Sylphid Aura",
+      "cost": "24 SP",
+      "effect": "Increases party's Attack, Defense, and Accuracy/Evasion in the next battle.",
+      "target": "Party",
+      "rank": "99",
+      "learnedBy": "Lucia (26)",
+      "skillCard": ""
+    },
+    {
+      "element": "spe",
+      "name": "Shock Noise",
+      "cost": "30 SP",
+      "effect": "Inflicts Distress on all foes on the current floor.",
+      "target": "Party",
+      "rank": "99",
+      "learnedBy": "Lucia (38)",
+      "skillCard": ""
+    },
+    {
+      "element": "pas",
+      "name": "Sharp Student",
+      "cost": "Auto",
+      "effect": "Incoming crit rate x0.5",
+      "target": "Self",
+      "rank": "1",
+      "learnedBy": "Silky (9) Forneus (10) Nigi Mitama (15) Neko Shogun (18) Narcissus (25) Setanta Uriel Futsunushi (76)",
+      "skillCard": "Sword 6"
+    },
+    {
+      "element": "pas",
+      "name": "Raging Tiger",
+      "cost": "Auto",
+      "effect": "Dmg dealt x1.5 when Enraged",
+      "target": "Self",
+      "rank": "1",
+      "learnedBy": "Slime Gurulu (15) Orthrus",
+      "skillCard": ""
+    },
+    {
+      "element": "pas",
+      "name": "Dodge Slash",
+      "cost": "Auto",
+      "effect": "Slash evasion x1.15",
+      "target": "Self",
+      "rank": "2",
+      "learnedBy": "Valkyrie Rakshasa Narcissus (28)",
+      "skillCard": "Sword 4"
+    },
+    {
+      "element": "pas",
+      "name": "Dodge Strike",
+      "cost": "Auto",
+      "effect": "Strike evasion x1.15",
+      "target": "Self",
+      "rank": "2",
+      "learnedBy": "Take-Minakata (24) Queen Medb (30)",
+      "skillCard": "Sword 4"
+    },
+    {
+      "element": "pas",
+      "name": "Dodge Pierce",
+      "cost": "Auto",
+      "effect": "Pierce evasion x1.15",
+      "target": "Self",
+      "rank": "2",
+      "learnedBy": "Matador Queen Medb (31) Kurama Tengu",
+      "skillCard": "Sword 4"
+    },
+    {
+      "element": "pas",
+      "name": "Dodge Fire",
+      "cost": "Auto",
+      "effect": "Fire evasion x1.15",
+      "target": "Self",
+      "rank": "2",
+      "learnedBy": "Berith (16) Matador (25) Shiisaa (27) Baphomet",
+      "skillCard": "Sword 4"
+    },
+    {
+      "element": "pas",
+      "name": "Dodge Ice",
+      "cost": "Auto",
+      "effect": "Ice evasion x1.15",
+      "target": "Self",
+      "rank": "2",
+      "learnedBy": "Forneus (12) Jack-o'-Lantern (19)",
+      "skillCard": "Sword 4"
+    },
+    {
+      "element": "pas",
+      "name": "Dodge Wind",
+      "cost": "Auto",
+      "effect": "Wind evasion x1.15",
+      "target": "Self",
+      "rank": "2",
+      "learnedBy": "Fortuna (17) High Pixie (25)",
+      "skillCard": "Sword 4"
+    },
+    {
+      "element": "pas",
+      "name": "Dodge Elec",
+      "cost": "Auto",
+      "effect": "Elec evasion x1.15",
+      "target": "Self",
+      "rank": "2",
+      "learnedBy": "Principality (19) Mitra (27) Sarasvati (33)",
+      "skillCard": "Sword 4"
+    },
+    {
+      "element": "pas",
+      "name": "Dodge Light",
+      "cost": "Auto",
+      "effect": "Light evasion x1.15",
+      "target": "Self",
+      "rank": "2",
+      "learnedBy": "Belphegor",
+      "skillCard": "Sword 4"
+    },
+    {
+      "element": "pas",
+      "name": "Dodge Dark",
+      "cost": "Auto",
+      "effect": "Dark evasion x1.15",
+      "target": "Self",
+      "rank": "2",
+      "learnedBy": "Power (29)",
+      "skillCard": "Sword 4"
+    },
+    {
+      "element": "pas",
+      "name": "Counter",
+      "cost": "Auto",
+      "effect": "10% chance to repel phys dmg taken",
+      "target": "Self",
+      "rank": "2",
+      "learnedBy": "Hermes (16) Rakshasa (18) Mitra (23) Orthrus (28) Oni",
+      "skillCard": "Sword 3"
+    },
+    {
+      "element": "pas",
+      "name": "Dizzy Boost",
+      "cost": "Auto",
+      "effect": "Dizzy affliction rate x1.25",
+      "target": "Self",
+      "rank": "2",
+      "learnedBy": "Oni (36)",
+      "skillCard": ""
+    },
+    {
+      "element": "pas",
+      "name": "Poison Boost",
+      "cost": "Auto",
+      "effect": "Poison affliction rate x1.5",
+      "target": "Self",
+      "rank": "2",
+      "learnedBy": "Inugami (11) Gurulu (19) Lamia (27) Kumbhanda",
+      "skillCard": ""
+    },
+    {
+      "element": "pas",
+      "name": "Charm Boost",
+      "cost": "Auto",
+      "effect": "Charm affliction rate x1.5",
+      "target": "Self",
+      "rank": "2",
+      "learnedBy": "Mokoi (21) Carmen (22) Narcissus Yakshini (35)",
+      "skillCard": ""
+    },
+    {
+      "element": "pas",
+      "name": "Distress Boost",
+      "cost": "Auto",
+      "effect": "Distress affliction rate x1.5",
+      "target": "Self",
+      "rank": "2",
+      "learnedBy": "Naga (18) Mothman (33)",
+      "skillCard": ""
+    },
+    {
+      "element": "pas",
+      "name": "Confuse Boost",
+      "cost": "Auto",
+      "effect": "Confuse affliction rate x1.5",
+      "target": "Self",
+      "rank": "2",
+      "learnedBy": "Sandman (24) Legion (30) Ganga Naga Raja (46)",
+      "skillCard": ""
+    },
+    {
+      "element": "pas",
+      "name": "Fear Boost",
+      "cost": "Auto",
+      "effect": "Fear affliction rate x1.5",
+      "target": "Self",
+      "rank": "2",
+      "learnedBy": "Mokoi (19) Nebiros (55)",
+      "skillCard": ""
+    },
+    {
+      "element": "pas",
+      "name": "Rage Boost",
+      "cost": "Auto",
+      "effect": "Rage affliction rate x1.5",
+      "target": "Self",
+      "rank": "2",
+      "learnedBy": "Ara Mitama (10) Jack-o'-Lantern (17)",
+      "skillCard": ""
+    },
+    {
+      "element": "pas",
+      "name": "Freeze Boost",
+      "cost": "Auto",
+      "effect": "Freeze affliction rate x1.5",
+      "target": "Self",
+      "rank": "2",
+      "learnedBy": "Jack Frost (12) Penthesilea (47) King Frost Titania (51) Byakko Scathach (77)",
+      "skillCard": ""
+    },
+    {
+      "element": "pas",
+      "name": "Shock Boost",
+      "cost": "Auto",
+      "effect": "Shock affliction rate x1.5",
+      "target": "Self",
+      "rank": "2",
+      "learnedBy": "Polydeuces (17) Captain Kidd (20) Thunderbird",
+      "skillCard": ""
+    },
+    {
+      "element": "pas",
+      "name": "Growth 1",
+      "cost": "Auto",
+      "effect": "25% exp gained when not active",
+      "target": "Self",
+      "rank": "2",
+      "learnedBy": "Onmoraki (11) Gurulu Narcissus (27) Yatagarasu",
+      "skillCard": "Sword 3"
+    },
+    {
+      "element": "pas",
+      "name": "Resist Dizzy",
+      "cost": "Auto",
+      "effect": "Dizzy susceptibility x0.5",
+      "target": "Self",
+      "rank": "3",
+      "learnedBy": "Neko Shogun (22)",
+      "skillCard": ""
+    },
+    {
+      "element": "pas",
+      "name": "Resist Poison",
+      "cost": "Auto",
+      "effect": "Poison susceptibility x0.5",
+      "target": "Self",
+      "rank": "3",
+      "learnedBy": "Orthrus (29)",
+      "skillCard": ""
+    },
+    {
+      "element": "pas",
+      "name": "Resist Charm",
+      "cost": "Auto",
+      "effect": "Charm susceptibility x0.5",
+      "target": "Self",
+      "rank": "3",
+      "learnedBy": "Angel (8) Lamia",
+      "skillCard": ""
+    },
+    {
+      "element": "pas",
+      "name": "Resist Distress",
+      "cost": "Auto",
+      "effect": "Distress susceptibility x0.5",
+      "target": "Self",
+      "rank": "3",
+      "learnedBy": "Nekomata (5)",
+      "skillCard": ""
+    },
+    {
+      "element": "pas",
+      "name": "Resist Confuse",
+      "cost": "Auto",
+      "effect": "Confuse susceptibility x0.5",
+      "target": "Self",
+      "rank": "3",
+      "learnedBy": "Pixie (6)",
+      "skillCard": ""
+    },
+    {
+      "element": "pas",
+      "name": "Resist Fear",
+      "cost": "Auto",
+      "effect": "Fear susceptibility x0.5",
+      "target": "Self",
+      "rank": "3",
+      "learnedBy": "Pale Rider",
+      "skillCard": ""
+    },
+    {
+      "element": "pas",
+      "name": "Resist Rage",
+      "cost": "Auto",
+      "effect": "Rage susceptibility x0.5",
+      "target": "Self",
+      "rank": "3",
+      "learnedBy": "Unicorn (16)",
+      "skillCard": ""
+    },
+    {
+      "element": "pas",
+      "name": "Resist Freeze",
+      "cost": "Auto",
+      "effect": "Freeze susceptibility x0.5",
+      "target": "Self",
+      "rank": "3",
+      "learnedBy": "Apsaras (7) Hua Po (21)",
+      "skillCard": ""
+    },
+    {
+      "element": "pas",
+      "name": "Resist Shock",
+      "cost": "Auto",
+      "effect": "Shock susceptibility x0.5",
+      "target": "Self",
+      "rank": "3",
+      "learnedBy": "Omoikane (10)",
+      "skillCard": ""
+    },
+    {
+      "element": "pas",
+      "name": "Regenerate 1",
+      "cost": "Auto",
+      "effect": "2% HP restore each turn",
+      "target": "Self",
+      "rank": "3",
+      "learnedBy": "Rakshasa Neko Shogun Oni",
+      "skillCard": "Sword 4"
+    },
+    {
+      "element": "pas",
+      "name": "Invigorate 1",
+      "cost": "Auto",
+      "effect": "3 SP restore each turn",
+      "target": "Self",
+      "rank": "3",
+      "learnedBy": "Naga (22)",
+      "skillCard": "Sword 4"
+    },
+    {
+      "element": "pas",
+      "name": "Slash Boost",
+      "cost": "Auto",
+      "effect": "Slash dmg dealt x1.25",
+      "target": "Self",
+      "rank": "3",
+      "learnedBy": "Jikokuten (34)",
+      "skillCard": "Sword 5"
+    },
+    {
+      "element": "pas",
+      "name": "Strike Boost",
+      "cost": "Auto",
+      "effect": "Strike dmg dealt x1.25",
+      "target": "Self",
+      "rank": "3",
+      "learnedBy": "Dakini (41)",
+      "skillCard": "Sword 5"
+    },
+    {
+      "element": "pas",
+      "name": "Pierce Boost",
+      "cost": "Auto",
+      "effect": "Pierce dmg dealt x1.25",
+      "target": "Self",
+      "rank": "3",
+      "learnedBy": "Eligor (33) White Rider (48) Bishamonten",
+      "skillCard": "Sword 5"
+    },
+    {
+      "element": "pas",
+      "name": "Fire Boost",
+      "cost": "Auto",
+      "effect": "Fire dmg dealt x1.25",
+      "target": "Self",
+      "rank": "3",
+      "learnedBy": "Hua Po (23) Baphomet (31)",
+      "skillCard": "Sword 5"
+    },
+    {
+      "element": "pas",
+      "name": "Ice Boost",
+      "cost": "Auto",
+      "effect": "Ice dmg dealt x1.25",
+      "target": "Self",
+      "rank": "3",
+      "learnedBy": "Jack Frost (13) Penthesilea (41) Shiisaa (26)",
+      "skillCard": "Sword 5"
+    },
+    {
+      "element": "pas",
+      "name": "Wind Boost",
+      "cost": "Auto",
+      "effect": "Wind dmg dealt x1.25",
+      "target": "Self",
+      "rank": "3",
+      "learnedBy": "Fortuna (20) Orobas (40)",
+      "skillCard": "Sword 5"
+    },
+    {
+      "element": "pas",
+      "name": "Elec Boost",
+      "cost": "Auto",
+      "effect": "Elec dmg dealt x1.25",
+      "target": "Self",
+      "rank": "3",
+      "learnedBy": "Polydeuces (32) Take-Minakata (25) Mothman (34) Barong",
+      "skillCard": "Sword 5"
+    },
+    {
+      "element": "pas",
+      "name": "Light Boost",
+      "cost": "Auto",
+      "effect": "Light dmg dealt x1.25",
+      "target": "Self",
+      "rank": "3",
+      "learnedBy": "Virtue (35) Dominion (46)",
+      "skillCard": "Sword 5"
+    },
+    {
+      "element": "pas",
+      "name": "Dark Boost",
+      "cost": "Auto",
+      "effect": "Dark dmg dealt x1.25",
+      "target": "Self",
+      "rank": "3",
+      "learnedBy": "Baphomet (34) Black Frost (39)",
+      "skillCard": "Sword 5"
+    },
+    {
+      "element": "pas",
+      "name": "Auto Tarukaja",
+      "cost": "Auto",
+      "effect": "Begins battle with Tarukaja",
+      "target": "Self",
+      "rank": "3",
+      "learnedBy": "Chimera (14) Zouchouten (15) Take-Mikazuchi (26) Setanta Dakini (39) Seiten Taisei A Magatsu-Izanagi Koumokuten (54) Surt",
+      "skillCard": "Sword 7"
+    },
+    {
+      "element": "pas",
+      "name": "Auto Rakukaja",
+      "cost": "Auto",
+      "effect": "Begins battle with Rakukaja",
+      "target": "Self",
+      "rank": "3",
+      "learnedBy": "Omoikane (12) Unicorn (15) Take-Minakata Genbu",
+      "skillCard": "Sword 7"
+    },
+    {
+      "element": "pas",
+      "name": "Auto Sukukaja",
+      "cost": "Auto",
+      "effect": "Begins battle with Sukukaja",
+      "target": "Self",
+      "rank": "3",
+      "learnedBy": "Valkyrie (12) Gurulu (16) Matador (23) Jikokuten Flauros",
+      "skillCard": "Sword 7"
+    },
+    {
+      "element": "pas",
+      "name": "Auto Rebellion",
+      "cost": "Auto",
+      "effect": "Begins battle with Rebellion",
+      "target": "Self",
+      "rank": "3",
+      "learnedBy": "Seiten Taisei A (41) Siegfried",
+      "skillCard": "Sword 7"
+    },
+    {
+      "element": "pas",
+      "name": "Crit Rate Boost",
+      "cost": "Auto",
+      "effect": "Crit rate +5%",
+      "target": "Self",
+      "rank": "3",
+      "learnedBy": "Zouchouten Jikokuten Flauros (34)",
+      "skillCard": ""
+    },
+    {
+      "element": "pas",
+      "name": "Null Dizzy",
+      "cost": "Auto",
+      "effect": "Prevents Dizzy",
+      "target": "Self",
+      "rank": "4",
+      "learnedBy": "Palladion (46) Cendrillon (38) Kurama Tengu (51) Atavaka",
+      "skillCard": ""
+    },
+    {
+      "element": "pas",
+      "name": "Null Poison",
+      "cost": "Auto",
+      "effect": "Prevents Poison",
+      "target": "Self",
+      "rank": "4",
+      "learnedBy": "Virtue (33)",
+      "skillCard": ""
+    },
+    {
+      "element": "pas",
+      "name": "Null Charm",
+      "cost": "Auto",
+      "effect": "Prevents Charm",
+      "target": "Self",
+      "rank": "4",
+      "learnedBy": "Leanan Sidhe (26) Arahabaki",
+      "skillCard": ""
+    },
+    {
+      "element": "pas",
+      "name": "Null Distress",
+      "cost": "Auto",
+      "effect": "Prevents Distress",
+      "target": "Self",
+      "rank": "4",
+      "learnedBy": "Legion (27)",
+      "skillCard": ""
+    },
+    {
+      "element": "pas",
+      "name": "Null Confuse",
+      "cost": "Auto",
+      "effect": "Prevents Confuse",
+      "target": "Self",
+      "rank": "4",
+      "learnedBy": "Sandman (21) Genbu",
+      "skillCard": ""
+    },
+    {
+      "element": "pas",
+      "name": "Null Fear",
+      "cost": "Auto",
+      "effect": "Prevents Fear",
+      "target": "Self",
+      "rank": "4",
+      "learnedBy": "Pale Rider (28) White Rider (49) Mot",
+      "skillCard": ""
+    },
+    {
+      "element": "pas",
+      "name": "Null Rage",
+      "cost": "Auto",
+      "effect": "Prevents Rage",
+      "target": "Self",
+      "rank": "4",
+      "learnedBy": "Genbu (32) Ose (43)",
+      "skillCard": ""
+    },
+    {
+      "element": "pas",
+      "name": "Null Freeze",
+      "cost": "Auto",
+      "effect": "Prevents Freeze",
+      "target": "Self",
+      "rank": "4",
+      "learnedBy": "Yamata-no-Orochi (27)",
+      "skillCard": ""
+    },
+    {
+      "element": "pas",
+      "name": "Null Shock",
+      "cost": "Auto",
+      "effect": "Prevents Shock",
+      "target": "Self",
+      "rank": "4",
+      "learnedBy": "Saki Mitama (39)",
+      "skillCard": ""
+    },
+    {
+      "element": "pas",
+      "name": "Counterstrike",
+      "cost": "Auto",
+      "effect": "15% chance to repel phys dmg taken",
+      "target": "Self",
+      "rank": "4",
+      "learnedBy": "Hermes (33) Goemon (29) Oni (34) Thunderbird (36) Dakini Vasuki (42) Castor (41) Rangda",
+      "skillCard": "Sword 6"
+    },
+    {
+      "element": "pas",
+      "name": "Hama Boost",
+      "cost": "Auto",
+      "effect": "Light instakill affliction rate x1.5",
+      "target": "Self",
+      "rank": "4",
+      "learnedBy": "Vasuki (40) Dominion (43) Throne (55) Daisoujou (63) Melchizedek (69)",
+      "skillCard": "Sword 4"
+    },
+    {
+      "element": "pas",
+      "name": "Mudo Boost",
+      "cost": "Auto",
+      "effect": "Dark instakill affliction rate x1.5",
+      "target": "Self",
+      "rank": "4",
+      "learnedBy": "Loa (38) Mot (61) Alice (70) Mother Harlot (78)",
+      "skillCard": "Sword 4"
+    },
+    {
+      "element": "pas",
+      "name": "Growth 2",
+      "cost": "Auto",
+      "effect": "50% exp gained when not active",
+      "target": "Self",
+      "rank": "4",
+      "learnedBy": "Anubis (44)",
+      "skillCard": "Sword 6"
+    },
+    {
+      "element": "pas",
+      "name": "Survive Light",
+      "cost": "Auto",
+      "effect": "50% chance to endure Light instakill",
+      "target": "Self",
+      "rank": "4",
+      "learnedBy": "Slime (16) Pale Rider (26) Loa (34)",
+      "skillCard": ""
+    },
+    {
+      "element": "pas",
+      "name": "Survive Dark",
+      "cost": "Auto",
+      "effect": "50% chance to endure Dark instakill",
+      "target": "Self",
+      "rank": "4",
+      "learnedBy": "Tam Lin (18) Oberon (19) Take-Minakata (21)",
+      "skillCard": ""
+    },
+    {
+      "element": "pas",
+      "name": "Crit Rate Amp",
+      "cost": "Auto",
+      "effect": "Crit rate +15%, overwrites Crit Rate Boost",
+      "target": "Self",
+      "rank": "4",
+      "learnedBy": "Siegfried (57) Bishamonten (62) Masakado (83)",
+      "skillCard": ""
+    },
+    {
+      "element": "pas",
+      "name": "Anti-Fire Master",
+      "cost": "Auto",
+      "effect": "Begins battle with Resist Fire for 3 turns",
+      "target": "Self",
+      "rank": "4",
+      "learnedBy": "Sati (33)",
+      "skillCard": "Sword 6"
+    },
+    {
+      "element": "pas",
+      "name": "Anti-Ice Master",
+      "cost": "Auto",
+      "effect": "Begins battle with Resist Ice for 3 turns",
+      "target": "Self",
+      "rank": "4",
+      "learnedBy": "Genbu (33)",
+      "skillCard": "Sword 6"
+    },
+    {
+      "element": "pas",
+      "name": "Anti-Electric Master",
+      "cost": "Auto",
+      "effect": "Begins battle with Resist Elec for 3 turns",
+      "target": "Self",
+      "rank": "4",
+      "learnedBy": "Oni (33) Mercurius (47)",
+      "skillCard": "Sword 6"
+    },
+    {
+      "element": "pas",
+      "name": "Anti-Wind Master",
+      "cost": "Auto",
+      "effect": "Begins battle with Resist Wind for 3 turns",
+      "target": "Self",
+      "rank": "4",
+      "learnedBy": "Sarasvati (34)",
+      "skillCard": "Sword 6"
+    },
+    {
+      "element": "pas",
+      "name": "Shift Boost",
+      "cost": "Auto",
+      "effect": "Dmg dealt x1.1 when receiving Shift",
+      "target": "Self",
+      "rank": "4",
+      "learnedBy": "Hermes (44) Goemon (28) Setanta (33) Hanuman",
+      "skillCard": ""
+    },
+    {
+      "element": "pas",
+      "name": "Drain Ability",
+      "cost": "Auto",
+      "effect": "Life Drain + Spirit Drain dmg dealt x2",
+      "target": "Self",
+      "rank": "4",
+      "learnedBy": "Incubus (42) Succubus (48)",
+      "skillCard": "Sword 3"
+    },
+    {
+      "element": "pas",
+      "name": "Single-Target Boost",
+      "cost": "Auto",
+      "effect": "Single-target skill dmg dealt x1.15",
+      "target": "Self",
+      "rank": "4",
+      "learnedBy": "Yamata-no-Orochi (26) Quetzalcoatl (46) Astarte (58) Loki (73)",
+      "skillCard": "Sword 7"
+    },
+    {
+      "element": "pas",
+      "name": "Multi-Target Boost",
+      "cost": "Auto",
+      "effect": "Multi-target skill dmg dealt x1.15",
+      "target": "Self",
+      "rank": "4",
+      "learnedBy": "Queen Medb (29) Yakshini (36) Kaguya (35) Ose",
+      "skillCard": "Sword 7"
+    },
+    {
+      "element": "pas",
+      "name": "Resist Slash",
+      "cost": "Auto",
+      "effect": "Slash dmg taken x0.5",
+      "target": "Self",
+      "rank": "5",
+      "learnedBy": "Dionysus (50)",
+      "skillCard": "Sword 8"
+    },
+    {
+      "element": "pas",
+      "name": "Resist Strike",
+      "cost": "Auto",
+      "effect": "Strike dmg taken x0.5",
+      "target": "Self",
+      "rank": "5",
+      "learnedBy": "Genbu (31)",
+      "skillCard": "Sword 8"
+    },
+    {
+      "element": "pas",
+      "name": "Resist Pierce",
+      "cost": "Auto",
+      "effect": "Pierce dmg taken x0.5",
+      "target": "Self",
+      "rank": "5",
+      "learnedBy": "Legion (31)",
+      "skillCard": "Sword 8"
+    },
+    {
+      "element": "pas",
+      "name": "Resist Fire",
+      "cost": "Auto",
+      "effect": "Fire dmg taken x0.5",
+      "target": "Self",
+      "rank": "5",
+      "learnedBy": "Setanta (34)",
+      "skillCard": "Sword 8"
+    },
+    {
+      "element": "pas",
+      "name": "Resist Ice",
+      "cost": "Auto",
+      "effect": "Ice dmg taken x0.5",
+      "target": "Self",
+      "rank": "5",
+      "learnedBy": "Orobas (44)",
+      "skillCard": "Sword 8"
+    },
+    {
+      "element": "pas",
+      "name": "Resist Wind",
+      "cost": "Auto",
+      "effect": "Wind dmg taken x0.5",
+      "target": "Self",
+      "rank": "5",
+      "learnedBy": "Genbu (35)",
+      "skillCard": "Sword 8"
+    },
+    {
+      "element": "pas",
+      "name": "Resist Elec",
+      "cost": "Auto",
+      "effect": "Elec dmg taken x0.5",
+      "target": "Self",
+      "rank": "5",
+      "learnedBy": "Sandman (26)",
+      "skillCard": "Sword 8"
+    },
+    {
+      "element": "pas",
+      "name": "Resist Light",
+      "cost": "Auto",
+      "effect": "Light dmg taken x0.5",
+      "target": "Self",
+      "rank": "5",
+      "learnedBy": "Black Frost (43)",
+      "skillCard": "Sword 8"
+    },
+    {
+      "element": "pas",
+      "name": "Resist Dark",
+      "cost": "Auto",
+      "effect": "Dark dmg taken x0.5",
+      "target": "Self",
+      "rank": "5",
+      "learnedBy": "Anubis (45)",
+      "skillCard": "Sword 8"
+    },
+    {
+      "element": "pas",
+      "name": "Evade Slash",
+      "cost": "Auto",
+      "effect": "Slash evasion x1.4",
+      "target": "Self",
+      "rank": "5",
+      "learnedBy": "Hanuman (40) Izanagi (50) Ananta (74)",
+      "skillCard": "Sword 7"
+    },
+    {
+      "element": "pas",
+      "name": "Evade Strike",
+      "cost": "Auto",
+      "effect": "Strike evasion x1.4",
+      "target": "Self",
+      "rank": "5",
+      "learnedBy": "Hecatoncheires Qitian Dasheng (73)",
+      "skillCard": "Sword 7"
+    },
+    {
+      "element": "pas",
+      "name": "Evade Pierce",
+      "cost": "Auto",
+      "effect": "Pierce evasion x1.4",
+      "target": "Self",
+      "rank": "5",
+      "learnedBy": "Kaiwan (47) Jatayu (58)",
+      "skillCard": "Sword 7"
+    },
+    {
+      "element": "pas",
+      "name": "Evade Fire",
+      "cost": "Auto",
+      "effect": "Fire evasion x1.4",
+      "target": "Self",
+      "rank": "5",
+      "learnedBy": "Okuninushi (49) Byakko (66) Yurlungur",
+      "skillCard": "Sword 7"
+    },
+    {
+      "element": "pas",
+      "name": "Evade Ice",
+      "cost": "Auto",
+      "effect": "Ice evasion x1.4",
+      "target": "Self",
+      "rank": "5",
+      "learnedBy": "Polydeuces (62) Sati (35) Rangda (56)",
+      "skillCard": "Sword 7"
+    },
+    {
+      "element": "pas",
+      "name": "Evade Wind",
+      "cost": "Auto",
+      "effect": "Wind evasion x1.4",
+      "target": "Self",
+      "rank": "5",
+      "learnedBy": "Flauros (38) Shiki-Ouji (49) Gabriel (65)",
+      "skillCard": "Sword 7"
+    },
+    {
+      "element": "pas",
+      "name": "Evade Elec",
+      "cost": "Auto",
+      "effect": "Elec evasion x1.4",
+      "target": "Self",
+      "rank": "5",
+      "learnedBy": "Lachesis (49) Yurlungur",
+      "skillCard": "Sword 7"
+    },
+    {
+      "element": "pas",
+      "name": "Evade Light",
+      "cost": "Auto",
+      "effect": "Light evasion x1.4",
+      "target": "Self",
+      "rank": "5",
+      "learnedBy": "Succubus (53) Loki A (62) Hell Biker (70)",
+      "skillCard": "Sword 7"
+    },
+    {
+      "element": "pas",
+      "name": "Evade Dark",
+      "cost": "Auto",
+      "effect": "Dark evasion x1.4",
+      "target": "Self",
+      "rank": "5",
+      "learnedBy": "White Rider (51) Horus (73) Yurlungur (77)",
+      "skillCard": "Sword 7"
+    },
+    {
+      "element": "pas",
+      "name": "High Counter",
+      "cost": "Auto",
+      "effect": "20% chance to repel phys dmg taken",
+      "target": "Self",
+      "rank": "5",
+      "learnedBy": "Hermes (57) Kaguya (37) Dakini (43) Castor (51) Kamu Susano-o (49) Rangda (53) Trumpeter Kali (67) Thor (66) Susano-o (79)",
+      "skillCard": "Sword 9"
+    },
+    {
+      "element": "pas",
+      "name": "Regenerate 2",
+      "cost": "Auto",
+      "effect": "4% HP restore each turn",
+      "target": "Self",
+      "rank": "5",
+      "learnedBy": "Kushi Mitama (30) Hecatoncheires",
+      "skillCard": "Sword 7"
+    },
+    {
+      "element": "pas",
+      "name": "Invigorate 2",
+      "cost": "Auto",
+      "effect": "5 SP restore each turn",
+      "target": "Self",
+      "rank": "5",
+      "learnedBy": "Kaiwan (46) Decarabia",
+      "skillCard": "Sword 7"
+    },
+    {
+      "element": "pas",
+      "name": "Apt Pupil",
+      "cost": "Auto",
+      "effect": "Crit rate x2",
+      "target": "Self",
+      "rank": "5",
+      "learnedBy": "Archangel (15) Flauros (35) Chernobog Qitian Dasheng Futsunushi",
+      "skillCard": "Sword 6"
+    },
+    {
+      "element": "pas",
+      "name": "Life Aid",
+      "cost": "Auto",
+      "effect": "8% max HP + SP restore after battle",
+      "target": "Self",
+      "rank": "5",
+      "learnedBy": "Eligor (36) Ose (45) Hell Biker Shiva (84) Helel (92) Satanael (91)",
+      "skillCard": ""
+    },
+    {
+      "element": "pas",
+      "name": "Divine Grace",
+      "cost": "Auto",
+      "effect": "HP restore skill pwr x1.5",
+      "target": "Self",
+      "rank": "5",
+      "learnedBy": "Zorro (25) Kaguya Saki Mitama (41) Parvati (52) Houou (71)",
+      "skillCard": "Sword 7"
+    },
+    {
+      "element": "pas",
+      "name": "Endure Light",
+      "cost": "Auto",
+      "effect": "100% chance to endure Light instakill",
+      "target": "Self",
+      "rank": "5",
+      "learnedBy": "Baphomet (36) Belphegor (57) Alice (72)",
+      "skillCard": ""
+    },
+    {
+      "element": "pas",
+      "name": "Endure Dark",
+      "cost": "Auto",
+      "effect": "100% chance to endure Dark instakill",
+      "target": "Self",
+      "rank": "5",
+      "learnedBy": "Jikokuten (35) Ganga (46)",
+      "skillCard": ""
+    },
+    {
+      "element": "pas",
+      "name": "Fast Heal",
+      "cost": "Auto",
+      "effect": "Ailment recovery time x0.5",
+      "target": "Self",
+      "rank": "5",
+      "learnedBy": "Palladion (37) Milady (37) Black Frost (42) Cu Chulainn (42) Decarabia (56) Suzaku (59)",
+      "skillCard": "Sword 6"
+    },
+    {
+      "element": "pas",
+      "name": "Null Slash",
+      "cost": "Auto",
+      "effect": "Nullifies Slash dmg taken",
+      "target": "Self",
+      "rank": "6",
+      "learnedBy": "Decarabia (60)",
+      "skillCard": ""
+    },
+    {
+      "element": "pas",
+      "name": "Null Strike",
+      "cost": "Auto",
+      "effect": "Nullifies Strike dmg taken",
+      "target": "Self",
+      "rank": "6",
+      "learnedBy": "Mishaguji (54)",
+      "skillCard": ""
+    },
+    {
+      "element": "pas",
+      "name": "Null Pierce",
+      "cost": "Auto",
+      "effect": "Nullifies Pierce dmg taken",
+      "target": "Self",
+      "rank": "6",
+      "learnedBy": "Naga Raja (48) Houou (74)",
+      "skillCard": ""
+    },
+    {
+      "element": "pas",
+      "name": "Null Fire",
+      "cost": "Auto",
+      "effect": "Nullifies Fire dmg taken",
+      "target": "Self",
+      "rank": "6",
+      "learnedBy": "Shiki-Ouji (51)",
+      "skillCard": ""
+    },
+    {
+      "element": "pas",
+      "name": "Null Ice",
+      "cost": "Auto",
+      "effect": "Nullifies Ice dmg taken",
+      "target": "Self",
+      "rank": "6",
+      "learnedBy": "King Frost (39)",
+      "skillCard": ""
+    },
+    {
+      "element": "pas",
+      "name": "Null Wind",
+      "cost": "Auto",
+      "effect": "Nullifies Wind dmg taken",
+      "target": "Self",
+      "rank": "6",
+      "learnedBy": "Mada (61)",
+      "skillCard": ""
+    },
+    {
+      "element": "pas",
+      "name": "Null Elec",
+      "cost": "Auto",
+      "effect": "Nullifies Elec dmg taken",
+      "target": "Self",
+      "rank": "6",
+      "learnedBy": "Thunderbird (41)",
+      "skillCard": ""
+    },
+    {
+      "element": "pas",
+      "name": "Null Light",
+      "cost": "Auto",
+      "effect": "Nullifies Light dmg taken",
+      "target": "Self",
+      "rank": "6",
+      "learnedBy": "Nidhoggr (53)",
+      "skillCard": "Sword J"
+    },
+    {
+      "element": "pas",
+      "name": "Null Dark",
+      "cost": "Auto",
+      "effect": "Nullifies Dark dmg taken",
+      "target": "Self",
+      "rank": "6",
+      "learnedBy": "Daisoujou (65)",
+      "skillCard": "Sword J"
+    },
+    {
+      "element": "pas",
+      "name": "Resist Ailments",
+      "cost": "Auto",
+      "effect": "All ailments except Dizzy susceptibility x0.75",
+      "target": "Self",
+      "rank": "6",
+      "learnedBy": "Robin Hood (40) Quetzalcoatl (50) Nebiros (53) Trumpeter (62) Loki A Ananta (75) Satan",
+      "skillCard": "Sword J"
+    },
+    {
+      "element": "pas",
+      "name": "Regenerate 3",
+      "cost": "Auto",
+      "effect": "6% HP restore each turn",
+      "target": "Self",
+      "rank": "6",
+      "learnedBy": "Hermes (67) Castor (44) Dionysus (54) Suzaku (56) Qitian Dasheng Houou (72) Messiah (93)",
+      "skillCard": "Sword 9"
+    },
+    {
+      "element": "pas",
+      "name": "Invigorate 3",
+      "cost": "Auto",
+      "effect": "7 SP restore each turn",
+      "target": "Self",
+      "rank": "6",
+      "learnedBy": "Hariti (54) Daisoujou (61) Norn (66) Kohryu Scathach (79) Shiva Messiah (94)",
+      "skillCard": "Sword 9"
+    },
+    {
+      "element": "pas",
+      "name": "Slash Amp",
+      "cost": "Auto",
+      "effect": "Slash dmg dealt x1.5",
+      "target": "Self",
+      "rank": "6",
+      "learnedBy": "Siegfried (61) Susano-o (81)",
+      "skillCard": "Sword Q"
+    },
+    {
+      "element": "pas",
+      "name": "Strike Amp",
+      "cost": "Auto",
+      "effect": "Strike dmg dealt x1.5",
+      "target": "Self",
+      "rank": "6",
+      "learnedBy": "Mada (64) Asura (88)",
+      "skillCard": "Sword Q"
+    },
+    {
+      "element": "pas",
+      "name": "Pierce Amp",
+      "cost": "Auto",
+      "effect": "Pierce dmg dealt x1.5",
+      "target": "Self",
+      "rank": "6",
+      "learnedBy": "Bishamonten (66) Mara (80)",
+      "skillCard": "Sword Q"
+    },
+    {
+      "element": "pas",
+      "name": "Fire Amp",
+      "cost": "Auto",
+      "effect": "Fire dmg dealt x1.5",
+      "target": "Self",
+      "rank": "6",
+      "learnedBy": "Cerberus (70) Suzaku (61) Surt (66) Saturnus (77)",
+      "skillCard": "Sword Q"
+    },
+    {
+      "element": "pas",
+      "name": "Ice Amp",
+      "cost": "Auto",
+      "effect": "Ice dmg dealt x1.5",
+      "target": "Self",
+      "rank": "6",
+      "learnedBy": "Quetzalcoatl (51) Gabriel (66) Skadi (72)",
+      "skillCard": "Sword Q"
+    },
+    {
+      "element": "pas",
+      "name": "Wind Amp",
+      "cost": "Auto",
+      "effect": "Wind dmg dealt x1.5",
+      "target": "Self",
+      "rank": "6",
+      "learnedBy": "Io (74) Atropos (61) Norn",
+      "skillCard": "Sword Q"
+    },
+    {
+      "element": "pas",
+      "name": "Elec Amp",
+      "cost": "Auto",
+      "effect": "Elec dmg dealt x1.5",
+      "target": "Self",
+      "rank": "6",
+      "learnedBy": "Polydeuces (75) Thor (68) Odin (76)",
+      "skillCard": "Sword Q"
+    },
+    {
+      "element": "pas",
+      "name": "Light Amp",
+      "cost": "Auto",
+      "effect": "Light dmg dealt x1.5",
+      "target": "Self",
+      "rank": "6",
+      "learnedBy": "Nemesis (72) Cybele (71) Metatron (92)",
+      "skillCard": "Sword Q"
+    },
+    {
+      "element": "pas",
+      "name": "Dark Amp",
+      "cost": "Auto",
+      "effect": "Dark dmg dealt x1.5",
+      "target": "Self",
+      "rank": "6",
+      "learnedBy": "Cerberus (73) Thanatos (79) Beelzebub (87)",
+      "skillCard": "Sword Q"
+    },
+    {
+      "element": "pas",
+      "name": "Ailment Boost",
+      "cost": "Auto",
+      "effect": "Ailments affliction rate x1.25",
+      "target": "Self",
+      "rank": "6",
+      "learnedBy": "Penthesilea (63) Nidhoggr (51) Magatsu-Izanagi (52) Pazuzu (61) Abaddon (78)",
+      "skillCard": "Sword 5"
+    },
+    {
+      "element": "pas",
+      "name": "Auto Mataru",
+      "cost": "Auto",
+      "effect": "Begins battle with Matarukaja",
+      "target": "Self",
+      "rank": "6",
+      "learnedBy": "Seiten Taisei A (46) Atavaka (75) Scathach (81) Susano-o (78)",
+      "skillCard": "Sword J"
+    },
+    {
+      "element": "pas",
+      "name": "Auto Maraku",
+      "cost": "Auto",
+      "effect": "Begins battle with Marakukaja",
+      "target": "Self",
+      "rank": "6",
+      "learnedBy": "Hecatoncheires (53) Anat (54) Raphael (61) Cybele (69) Arahabaki (71) Ananta",
+      "skillCard": "Sword J"
+    },
+    {
+      "element": "pas",
+      "name": "Auto Masuku",
+      "cost": "Auto",
+      "effect": "Begins battle with Masukukaja",
+      "target": "Self",
+      "rank": "6",
+      "learnedBy": "Siegfried (55) Barong (67) Horus Scathach (76)",
+      "skillCard": "Sword J"
+    },
+    {
+      "element": "pas",
+      "name": "Endure",
+      "cost": "Auto",
+      "effect": "Survive with 1 HP after a mortal blow once per battle",
+      "target": "Self",
+      "rank": "6",
+      "learnedBy": "Hanuman (41) Castor Hecatoncheires (48) Ganesha (55) Mada Attis (75)",
+      "skillCard": "Sword 9"
+    },
+    {
+      "element": "pas",
+      "name": "Growth 3",
+      "cost": "Auto",
+      "effect": "100% exp gained when not active",
+      "target": "Self",
+      "rank": "6",
+      "learnedBy": "Quetzalcoatl Jatayu Daisoujou Horus Ananta (77)",
+      "skillCard": "Sword 9"
+    },
+    {
+      "element": "pas",
+      "name": "Almighty Boost",
+      "cost": "Auto",
+      "effect": "Almighty dmg dealt x1.25",
+      "target": "Self",
+      "rank": "6",
+      "learnedBy": "Helel (95) Satanael (95)",
+      "skillCard": ""
+    },
+    {
+      "element": "pas",
+      "name": "Soul Shift",
+      "cost": "Auto",
+      "effect": "5 SP restore to ally when Shifting to them",
+      "target": "Self",
+      "rank": "6",
+      "learnedBy": "Cerberus (50) Thoth (43) Izanagi (52) Byakko (64) Loki (74)",
+      "skillCard": ""
+    },
+    {
+      "element": "pas",
+      "name": "Soul Chain",
+      "cost": "Auto",
+      "effect": "5 SP restore when receiving Shift",
+      "target": "Self",
+      "rank": "6",
+      "learnedBy": "Clotho (40) Lachesis (45) Vanadis (59)",
+      "skillCard": ""
+    },
+    {
+      "element": "pas",
+      "name": "Repel Slash",
+      "cost": "Auto",
+      "effect": "Repels Slash dmg taken",
+      "target": "Self",
+      "rank": "7",
+      "learnedBy": "Girimekhala (46)",
+      "skillCard": "Sword Q"
+    },
+    {
+      "element": "pas",
+      "name": "Repel Strike",
+      "cost": "Auto",
+      "effect": "Repels Strike dmg taken",
+      "target": "Self",
+      "rank": "7",
+      "learnedBy": "Arahabaki (76)",
+      "skillCard": "Sword Q"
+    },
+    {
+      "element": "pas",
+      "name": "Repel Pierce",
+      "cost": "Auto",
+      "effect": "Repels Pierce dmg taken",
+      "target": "Self",
+      "rank": "7",
+      "learnedBy": "Ganesha (57) Alilat (91)",
+      "skillCard": "Sword Q"
+    },
+    {
+      "element": "pas",
+      "name": "Repel Fire",
+      "cost": "Auto",
+      "effect": "Repels Fire dmg taken",
+      "target": "Self",
+      "rank": "7",
+      "learnedBy": "Alilat (86)",
+      "skillCard": ""
+    },
+    {
+      "element": "pas",
+      "name": "Repel Ice",
+      "cost": "Auto",
+      "effect": "Repels Ice dmg taken",
+      "target": "Self",
+      "rank": "7",
+      "learnedBy": "Seth (68) Saturnus (82)",
+      "skillCard": ""
+    },
+    {
+      "element": "pas",
+      "name": "Repel Wind",
+      "cost": "Auto",
+      "effect": "Repels Wind dmg taken",
+      "target": "Self",
+      "rank": "7",
+      "learnedBy": "Satan (88)",
+      "skillCard": ""
+    },
+    {
+      "element": "pas",
+      "name": "Repel Elec",
+      "cost": "Auto",
+      "effect": "Repels Elec dmg taken",
+      "target": "Self",
+      "rank": "7",
+      "learnedBy": "Metatron (94)",
+      "skillCard": ""
+    },
+    {
+      "element": "pas",
+      "name": "Repel Light",
+      "cost": "Auto",
+      "effect": "Repels Light dmg taken",
+      "target": "Self",
+      "rank": "7",
+      "learnedBy": "Susano-o (84)",
+      "skillCard": ""
+    },
+    {
+      "element": "pas",
+      "name": "Repel Dark",
+      "cost": "Auto",
+      "effect": "Repels Dark dmg taken",
+      "target": "Self",
+      "rank": "7",
+      "learnedBy": "Arahabaki (70)",
+      "skillCard": ""
+    },
+    {
+      "element": "pas",
+      "name": "Angelic Grace",
+      "cost": "Auto",
+      "effect": "Fire, Ice, Wind, Elec, Light, Dark evasion x1.15",
+      "target": "Self",
+      "rank": "7",
+      "learnedBy": "Uriel (60) Raphael (64) Michael Sandalphon (81)",
+      "skillCard": "Sword J"
+    },
+    {
+      "element": "pas",
+      "name": "Vidyaraja's Blessing",
+      "cost": "Auto",
+      "effect": "Slash, Strike, Pierce evasion x1.15",
+      "target": "Self",
+      "rank": "7",
+      "learnedBy": "Cendrillon (40)",
+      "skillCard": "Sword J"
+    },
+    {
+      "element": "pas",
+      "name": "Survival Trick",
+      "cost": "Auto",
+      "effect": "100% chance to endure instakill",
+      "target": "Self",
+      "rank": "7",
+      "learnedBy": "Arsene (29) Orobas (45) Attis (74) Satanael",
+      "skillCard": "Sword 9"
+    },
+    {
+      "element": "pas",
+      "name": "Insta-Heal",
+      "cost": "Auto",
+      "effect": "Ailment recovery time reduced to 1 turn",
+      "target": "Self",
+      "rank": "7",
+      "learnedBy": "Palladion (60) Astarte (55) Kumbhanda (67)",
+      "skillCard": "Sword J"
+    },
+    {
+      "element": "pas",
+      "name": "Resist Phys",
+      "cost": "Auto",
+      "effect": "Slash, Strike, Pierce dmg taken x0.5",
+      "target": "Self",
+      "rank": "7",
+      "learnedBy": "Palladion (76) Lucifer (96)",
+      "skillCard": ""
+    },
+    {
+      "element": "pas",
+      "name": "Soul Link",
+      "cost": "Auto",
+      "effect": "8 SP restore when receiving Shift",
+      "target": "Self",
+      "rank": "7",
+      "learnedBy": "Atropos (62) Norn (70) Lakshmi (74)",
+      "skillCard": ""
+    },
+    {
+      "element": "pas",
+      "name": "Shift Amp",
+      "cost": "Auto",
+      "effect": "Dmg dealt x1.2 when receiving Shift",
+      "target": "Self",
+      "rank": "7",
+      "learnedBy": "Cu Chulainn (46) Kamu Susano-o (51) Chernobog (60) Chi You",
+      "skillCard": ""
+    },
+    {
+      "element": "pas",
+      "name": "Drain Slash",
+      "cost": "Auto",
+      "effect": "Drains Slash dmg taken",
+      "target": "Self",
+      "rank": "8",
+      "learnedBy": "Ananta (80)",
+      "skillCard": ""
+    },
+    {
+      "element": "pas",
+      "name": "Drain Strike",
+      "cost": "Auto",
+      "effect": "Drains Strike dmg taken",
+      "target": "Self",
+      "rank": "8",
+      "learnedBy": "Chi You (93)",
+      "skillCard": ""
+    },
+    {
+      "element": "pas",
+      "name": "Drain Pierce",
+      "cost": "Auto",
+      "effect": "Drains Pierce dmg taken",
+      "target": "Self",
+      "rank": "8",
+      "learnedBy": "Michael (77)",
+      "skillCard": ""
+    },
+    {
+      "element": "pas",
+      "name": "Drain Fire",
+      "cost": "Auto",
+      "effect": "Drains Fire dmg taken",
+      "target": "Self",
+      "rank": "8",
+      "learnedBy": "Hecate (48) Skadi (75)",
+      "skillCard": "Sword K"
+    },
+    {
+      "element": "pas",
+      "name": "Drain Ice",
+      "cost": "Auto",
+      "effect": "Drains Ice dmg taken",
+      "target": "Self",
+      "rank": "8",
+      "learnedBy": "Abaddon (83)",
+      "skillCard": "Sword K"
+    },
+    {
+      "element": "pas",
+      "name": "Drain Wind",
+      "cost": "Auto",
+      "effect": "Drains Wind dmg taken",
+      "target": "Self",
+      "rank": "8",
+      "learnedBy": "Lilith (72)",
+      "skillCard": "Sword K"
+    },
+    {
+      "element": "pas",
+      "name": "Drain Elec",
+      "cost": "Auto",
+      "effect": "Drains Elec dmg taken",
+      "target": "Self",
+      "rank": "8",
+      "learnedBy": "Barong (69)",
+      "skillCard": "Sword K"
+    },
+    {
+      "element": "pas",
+      "name": "Drain Light",
+      "cost": "Auto",
+      "effect": "Drains Light dmg taken",
+      "target": "Self",
+      "rank": "8",
+      "learnedBy": "Mara (82)",
+      "skillCard": ""
+    },
+    {
+      "element": "pas",
+      "name": "Drain Dark",
+      "cost": "Auto",
+      "effect": "Drains Dark dmg taken",
+      "target": "Self",
+      "rank": "8",
+      "learnedBy": "Sandalphon (87)",
+      "skillCard": ""
+    },
+    {
+      "element": "pas",
+      "name": "Unshaken Will",
+      "cost": "Auto",
+      "effect": "Prevents Confuse, Fear, Charm, Distress, Rage",
+      "target": "Self",
+      "rank": "8",
+      "learnedBy": "Futsunushi (81) Masakado (86) Asura",
+      "skillCard": ""
+    },
+    {
+      "element": "pas",
+      "name": "Enduring Soul",
+      "cost": "Auto",
+      "effect": "Survive with 100% HP after a mortal blow once per battle",
+      "target": "Self",
+      "rank": "8",
+      "learnedBy": "Palladion (68) Koumokuten (57) Anat (59) Byakko (69) Hell Biker (71) Attis (79) Thanatos (80) Shiva Messiah (92)",
+      "skillCard": "Sword K"
+    },
+    {
+      "element": "pas",
+      "name": "Ali Dance",
+      "cost": "Auto",
+      "effect": "Incoming hit rate x0.5",
+      "target": "Self",
+      "rank": "8",
+      "learnedBy": "Vanadis (64) Vishnu (82) Shiva (88)",
+      "skillCard": ""
+    },
+    {
+      "element": "pas",
+      "name": "Firm Stance",
+      "cost": "Auto",
+      "effect": "Dmg taken x0.5 but cannot dodge",
+      "target": "Self",
+      "rank": "8",
+      "learnedBy": "Castor (70) Atavaka (79) Asura (91)",
+      "skillCard": ""
+    },
+    {
+      "element": "pas",
+      "name": "Arms Master",
+      "cost": "Auto",
+      "effect": "HP costs x0.5",
+      "target": "Self",
+      "rank": "8",
+      "learnedBy": "Masakado (84) Chi You (91)",
+      "skillCard": "Sword K"
+    },
+    {
+      "element": "pas",
+      "name": "Spell Master",
+      "cost": "Auto",
+      "effect": "SP costs x0.5",
+      "target": "Self",
+      "rank": "8",
+      "learnedBy": "Cybele (73) Loki (76) Kohryu (77) Odin (80) Helel (94)",
+      "skillCard": "Sword K"
+    },
+    {
+      "element": "pas",
+      "name": "Almighty Amp",
+      "cost": "Auto",
+      "effect": "Almighty dmg dealt x1.5",
+      "target": "Self",
+      "rank": "8",
+      "learnedBy": "",
+      "skillCard": "Skill Mutation"
+    },
+    {
+      "element": "pas",
+      "name": "Victory Cry",
+      "cost": "Auto",
+      "effect": "100% max HP + SP restore after battle",
+      "target": "Self",
+      "rank": "9",
+      "learnedBy": "Orpheus Telos",
+      "skillCard": ""
+    },
+    {
+      "element": "pas",
+      "name": "Magic Ability",
+      "cost": "Auto",
+      "effect": "Non-Almighty magic dmg dealt x1.25",
+      "target": "Self",
+      "rank": "9",
+      "learnedBy": "Messiah (98)",
+      "skillCard": ""
+    },
+    {
+      "element": "pas",
+      "name": "Null Phys",
+      "cost": "Auto",
+      "effect": "Nullifies Slash, Strike, Pierce dmg taken",
+      "target": "Self",
+      "rank": "9",
+      "learnedBy": "Messiah (96)",
+      "skillCard": ""
+    },
+    {
+      "element": "pas",
+      "name": "Magic Mastery",
+      "cost": "Auto",
+      "effect": "Non-Almighty magic dmg dealt x1.5",
+      "target": "Self",
+      "rank": "99",
+      "learnedBy": "",
+      "skillCard": "Skill Mutation"
+    },
+    {
+      "element": "pas",
+      "name": "Slash Driver",
+      "cost": "Auto",
+      "effect": "Slash dmg dealt x1.75",
+      "target": "Self",
+      "rank": "99",
+      "learnedBy": "Cendrillon",
+      "skillCard": ""
+    },
+    {
+      "element": "pas",
+      "name": "Strike Driver",
+      "cost": "Auto",
+      "effect": "Strike dmg dealt x1.75",
+      "target": "Self",
+      "rank": "99",
+      "learnedBy": "Johanna",
+      "skillCard": ""
+    },
+    {
+      "element": "pas",
+      "name": "Pierce Driver",
+      "cost": "Auto",
+      "effect": "Pierce dmg dealt x1.75",
+      "target": "Self",
+      "rank": "99",
+      "learnedBy": "Milady",
+      "skillCard": ""
+    },
+    {
+      "element": "pas",
+      "name": "Fire Driver",
+      "cost": "Auto",
+      "effect": "Fire dmg dealt x1.75",
+      "target": "Self",
+      "rank": "99",
+      "learnedBy": "Carmen",
+      "skillCard": ""
+    },
+    {
+      "element": "pas",
+      "name": "Ice Driver",
+      "cost": "Auto",
+      "effect": "Ice dmg dealt x1.75",
+      "target": "Self",
+      "rank": "99",
+      "learnedBy": "Goemon",
+      "skillCard": ""
+    },
+    {
+      "element": "pas",
+      "name": "Elec Driver",
+      "cost": "Auto",
+      "effect": "Elec dmg dealt x1.75",
+      "target": "Self",
+      "rank": "99",
+      "learnedBy": "Captain Kidd",
+      "skillCard": ""
+    },
+    {
+      "element": "pas",
+      "name": "Wind Driver",
+      "cost": "Auto",
+      "effect": "Wind dmg dealt x1.75",
+      "target": "Self",
+      "rank": "99",
+      "learnedBy": "Zorro",
+      "skillCard": ""
+    },
+    {
+      "element": "pas",
+      "name": "Light Driver",
+      "cost": "Auto",
+      "effect": "Light dmg dealt x1.75",
+      "target": "Self",
+      "rank": "99",
+      "learnedBy": "Robin Hood",
+      "skillCard": ""
+    },
+    {
+      "element": "pas",
+      "name": "Dark Driver",
+      "cost": "Auto",
+      "effect": "Dark dmg dealt x1.75",
+      "target": "Self",
+      "rank": "99",
+      "learnedBy": "Arsene",
+      "skillCard": ""
+    },
+    {
+      "element": "pas",
+      "name": "Weakness Boost",
+      "cost": "Auto",
+      "effect": "Striking weakness dmg dealt x1.1",
+      "target": "Self",
+      "rank": "99",
+      "learnedBy": "",
+      "skillCard": "30% compendium completion"
+    },
+    {
+      "element": "pas",
+      "name": "Weakness Amp",
+      "cost": "Auto",
+      "effect": "Striking weakness dmg dealt x1.2",
+      "target": "Self",
+      "rank": "99",
+      "learnedBy": "",
+      "skillCard": "60% compendium completion"
+    },
+    {
+      "element": "pas",
+      "name": "Healing Master",
+      "cost": "Auto",
+      "effect": "HP recovery skill costs x0.5",
+      "target": "Self",
+      "rank": "99",
+      "learnedBy": "Io (P1)",
+      "skillCard": ""
+    },
+    {
+      "element": "pas",
+      "name": "Healing Apex",
+      "cost": "Auto",
+      "effect": "HP recovery skill costs x0.25",
+      "target": "Self",
+      "rank": "99",
+      "learnedBy": "Io (P2)",
+      "skillCard": ""
+    },
+    {
+      "element": "pas",
+      "name": "Critical Boost",
+      "cost": "Auto",
+      "effect": "Crit rate +5%, crit dmg dealt x1.2",
+      "target": "Self",
+      "rank": "99",
+      "learnedBy": "Hermes (P1)",
+      "skillCard": ""
+    },
+    {
+      "element": "pas",
+      "name": "Critical Amp",
+      "cost": "Auto",
+      "effect": "Crit rate +10%, crit dmg dealt x1.4",
+      "target": "Self",
+      "rank": "99",
+      "learnedBy": "Hermes (P2)",
+      "skillCard": ""
+    },
+    {
+      "element": "pas",
+      "name": "Buff Boost",
+      "cost": "Auto",
+      "effect": "-kaja effects on self x1.1",
+      "target": "Self",
+      "rank": "99",
+      "learnedBy": "Polydeuces (P1)",
+      "skillCard": ""
+    },
+    {
+      "element": "pas",
+      "name": "Buff Amp",
+      "cost": "Auto",
+      "effect": "-kaja effects on self x1.3",
+      "target": "Self",
+      "rank": "99",
+      "learnedBy": "Polydeuces (P2)",
+      "skillCard": ""
+    },
+    {
+      "element": "pas",
+      "name": "Ailment Burst",
+      "cost": "Auto",
+      "effect": "Ally crit rate against foes with ailments +7%",
+      "target": "Self",
+      "rank": "99",
+      "learnedBy": "Penthesilea (P1)",
+      "skillCard": ""
+    },
+    {
+      "element": "pas",
+      "name": "Ailment Surge",
+      "cost": "Auto",
+      "effect": "Ally crit rate against foes with ailments +15%",
+      "target": "Self",
+      "rank": "99",
+      "learnedBy": "Penthesilea (P2)",
+      "skillCard": ""
+    },
+    {
+      "element": "pas",
+      "name": "Weakness Buffer",
+      "cost": "Auto",
+      "effect": "All weakness dmg taken x0.9",
+      "target": "Self",
+      "rank": "99",
+      "learnedBy": "Lucia (P1)",
+      "skillCard": ""
+    },
+    {
+      "element": "pas",
+      "name": "Weakness Mitigator",
+      "cost": "Auto",
+      "effect": "All weakness dmg taken x0.85",
+      "target": "Self",
+      "rank": "99",
+      "learnedBy": "Lucia (P2)",
+      "skillCard": ""
+    },
+    {
+      "element": "pas",
+      "name": "Phys Boost",
+      "cost": "Auto",
+      "effect": "Slash, Strike, Pierce dmg dealt x1.1",
+      "target": "Self",
+      "rank": "99",
+      "learnedBy": "Palladion (P1)",
+      "skillCard": ""
+    },
+    {
+      "element": "pas",
+      "name": "Phys Amp",
+      "cost": "Auto",
+      "effect": "Slash, Strike, Pierce dmg dealt x1.2",
+      "target": "Self",
+      "rank": "99",
+      "learnedBy": "Palladion (P2)",
+      "skillCard": ""
+    },
+    {
+      "element": "pas",
+      "name": "Spirit Refresh",
+      "cost": "Auto",
+      "effect": "5 SP restore each turn",
+      "target": "Self",
+      "rank": "99",
+      "learnedBy": "Nemesis (P1)",
+      "skillCard": ""
+    },
+    {
+      "element": "pas",
+      "name": "Spirit Restore",
+      "cost": "Auto",
+      "effect": "10 SP restore each turn",
+      "target": "Self",
+      "rank": "99",
+      "learnedBy": "Nemesis (P2)",
+      "skillCard": ""
+    },
+    {
+      "element": "pas",
+      "name": "Auto Sukunda",
+      "cost": "Auto",
+      "effect": "Begins battle with Sukunda",
+      "target": "Self",
+      "rank": "99",
+      "learnedBy": "Cerberus (P1)",
+      "skillCard": ""
+    },
+    {
+      "element": "pas",
+      "name": "Auto Masukunda",
+      "cost": "Auto",
+      "effect": "Begins battle with Masukunda",
+      "target": "Self",
+      "rank": "99",
+      "learnedBy": "Cerberus (P2)",
+      "skillCard": ""
+    },
+    {
+      "element": "pas",
+      "name": "Auto Bolster",
+      "cost": "Auto",
+      "effect": "Begins battle with Tarukaja + Rakukaja",
+      "target": "Self",
+      "rank": "99",
+      "learnedBy": "Castor (P1)",
+      "skillCard": ""
+    },
+    {
+      "element": "pas",
+      "name": "Auto Heat Riser",
+      "cost": "Auto",
+      "effect": "Begins battle with Tarukaja + Rakukaja + Sukukaja",
+      "target": "Self",
+      "rank": "99",
+      "learnedBy": "Castor (P2)",
+      "skillCard": ""
+    }
+  ]
+}

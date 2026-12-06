@@ -3,20 +3,73 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Skill | Persona 3 Reload</title>
+  <meta name="theme-color" content="#031f64">
+  <title>Skills | Persona 3 Reload</title>
   <link rel="stylesheet" href="menu-page.css">
+  <link rel="stylesheet" href="skills-page.css">
 </head>
 <body>
   <video class="wallpaper-video" autoplay muted loop playsinline preload="auto" aria-hidden="true">
     <source src="../MakotoWallPaper.mp4" type="video/mp4">
   </video>
-  <main>
-    <section class="page-card" data-number="01">
-      <p class="eyebrow">Pause menu / 01</p>
-      <h1>Skill</h1>
-      <p class="description">Choose a skill to use. Review your available abilities and their effects before your next move.</p>
-      <a class="back-link" href="../index.html"><span aria-hidden="true">←</span> Back to menu</a>
+  <main class="skills-main">
+    <section class="skills-panel" aria-labelledby="skills-title">
+      <header class="skills-header">
+        <div>
+          <p class="eyebrow">Pause menu / 01</p>
+          <h1 id="skills-title">Skills</h1>
+          <p class="skills-description">Browse skill effects, costs, targets, and the Personas that learn them.</p>
+        </div>
+        <a class="back-link" href="../index.html"><span aria-hidden="true">←</span> Back to menu</a>
+      </header>
+
+      <form class="skill-filters" role="search" onsubmit="return false">
+        <label class="filter-field search-field" for="skill-search">
+          <span>Search skills</span>
+          <input id="skill-search" type="search" autocomplete="off" placeholder="Name, effect, Persona...">
+        </label>
+        <label class="filter-field" for="element-filter">
+          <span>Element</span>
+          <select id="element-filter">
+            <option value="">All elements</option>
+          </select>
+        </label>
+        <label class="filter-field" for="target-filter">
+          <span>Target</span>
+          <select id="target-filter">
+            <option value="">All targets</option>
+          </select>
+        </label>
+        <button class="reset-button" id="reset-filters" type="button">Reset</button>
+      </form>
+
+      <p class="skills-status" id="skills-status" role="status" aria-live="polite">Loading skills...</p>
+
+      <div class="skills-table-wrap">
+        <table class="skills-table">
+          <thead>
+            <tr>
+              <th scope="col"><button type="button" data-sort="element">Element</button></th>
+              <th scope="col"><button type="button" data-sort="name">Name</button></th>
+              <th scope="col"><button type="button" data-sort="cost">Cost</button></th>
+              <th scope="col"><button type="button" data-sort="effect">Effect</button></th>
+              <th scope="col"><button type="button" data-sort="target">Target</button></th>
+              <th scope="col"><button type="button" data-sort="rank">Rank</button></th>
+              <th scope="col"><button type="button" data-sort="learnedBy">Learned by</button></th>
+              <th scope="col"><button type="button" data-sort="skillCard">Skill card</button></th>
+            </tr>
+          </thead>
+          <tbody id="skills-rows"></tbody>
+        </table>
+      </div>
+
+      <footer class="skills-footer">
+        <a href="https://aqiu384.github.io/megaten-fusion-tool/p3r/skills" target="_blank" rel="noopener noreferrer">
+          Data source: Megaten Fusion Tool
+        </a>
+      </footer>
     </section>
   </main>
+  <script src="skills-page.js" defer></script>
 </body>
 </html>
