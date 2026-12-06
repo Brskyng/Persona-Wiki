@@ -5,7 +5,6 @@
   categoryHoverSound.preload = "auto";
   categoryHoverSound.volume = 0.5;
 
-  const hoverSoundNotice = document.getElementById("music-autoplay-notice");
   let soundEffectsEnabled = true;
 
   document.addEventListener("menu-sfx-toggle", (event) => {
@@ -39,12 +38,7 @@
 
     categoryHoverSound.currentTime = 0;
     categoryHoverSound.play().catch((error) => {
-      if (error.name === "NotAllowedError") {
-        if (hoverSoundNotice) {
-          hoverSoundNotice.textContent = "Clique sur la page pour activer les sons.";
-        }
-        return;
-      }
+      if (error.name === "NotAllowedError") return;
 
       console.error("Impossible de jouer le son de survol.", error);
     });
