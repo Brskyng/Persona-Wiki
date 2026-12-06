@@ -6133,7 +6133,7 @@ function zr(e, n) {
 }
 Xn(["click"]);
 var Aa = Vt(
-    '<div class="fixed bg-bg/90 size-full flex flex-col gap-32 justify-center items-center z-20"><div class="rotate-3 space-y-2"><h1 class="bg-fg text-bg px-6 py-4 rounded-md text-6xl tracking-[-0.08em]">PERSONA 3 RELOAD<br/> PAUSE MENU</h1> <h2 class="flex items-center w-full gap-2 italic text-xl font-new-rodin text-shadow-under"><span>Recreated with Svelte</span> <hr class="border border-fg grow shadow-under"/> <a href="https://deltea.space">By deltea</a></h2></div> <div class="flex flex-col gap-2 relative"><!> <!> <div class="w-[32rem] h-12 bg-red -z-1 absolute -top-2 -right-1 rounded-md"></div></div> <button class="text-6xl flex gap-4 cursor-pointer"><span class="tracking-[-0.05em]">ENTER</span> <iconify-icon></iconify-icon></button></div>',
+    '<div class="fixed bg-bg/90 size-full flex flex-col gap-32 justify-center items-center z-20"><div class="rotate-3 space-y-2"><h1 class="bg-fg text-bg px-6 py-4 rounded-md text-6xl tracking-[-0.08em]">PERSONA 3 RELOAD<br/> PAUSE MENU</h1> <h2 class="flex items-center w-full gap-2 italic text-xl font-new-rodin text-shadow-under"><span>Recreated with Svelte</span> <hr class="border border-fg grow shadow-under"/> <a href="https://deltea.space">By Brskyng</a></h2></div> <div class="flex flex-col gap-2 relative"><!> <!> <div class="w-[32rem] h-12 bg-red -z-1 absolute -top-2 -right-1 rounded-md"></div></div> <button class="text-6xl flex gap-4 cursor-pointer"><span class="tracking-[-0.05em]">ENTER</span> <iconify-icon></iconify-icon></button></div>',
     2,
   ),
   ka = Vt(
