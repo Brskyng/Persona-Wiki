@@ -3,20 +3,87 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Persona | Persona 3 Reload</title>
+  <meta name="theme-color" content="#031f64">
+  <title>Personas | Persona 3 Reload</title>
   <link rel="stylesheet" href="menu-page.css">
+  <link rel="stylesheet" href="personas-page.css">
 </head>
 <body>
   <video class="wallpaper-video" autoplay muted loop playsinline preload="auto" aria-hidden="true">
     <source src="../MakotoWallPaper.mp4" type="video/mp4">
   </video>
-  <main>
-    <section class="page-card" data-number="04">
-      <p class="eyebrow">Pause menu / 04</p>
-      <h1>Persona</h1>
-      <p class="description">Manage your Personas, compare their abilities, and choose which one to bring into battle.</p>
-      <a class="back-link" href="../index.html"><span aria-hidden="true">←</span> Back to menu</a>
+  <main class="personas-main">
+    <section class="personas-panel" aria-labelledby="personas-title">
+      <header class="personas-header">
+        <div>
+          <p class="eyebrow">Pause menu / 04</p>
+          <h1 id="personas-title">Persona Compendium</h1>
+          <p class="personas-description">Search the compendium, filter by Arcana or learned skill element, and compare levels.</p>
+        </div>
+        <a class="back-link" href="../index.html"><span aria-hidden="true">←</span> Back to menu</a>
+      </header>
+
+      <div class="personas-toolbar">
+        <label class="persona-search" for="persona-search">
+          <span>Search Personas</span>
+          <input id="persona-search" type="search" autocomplete="off" placeholder="Name or Arcana...">
+        </label>
+        <div class="persona-view-toggle" role="group" aria-label="View mode">
+          <button type="button" class="is-selected" data-view="grid" aria-pressed="true">Grid</button>
+          <button type="button" data-view="table" aria-pressed="false">Table</button>
+        </div>
+      </div>
+
+      <section class="persona-filter-group" aria-labelledby="arcana-label">
+        <h2 id="arcana-label">Arcana</h2>
+        <div class="persona-chips" id="arcana-filters"></div>
+      </section>
+
+      <div class="persona-options">
+        <section class="persona-filter-group skill-element-filter" aria-labelledby="skill-element-label">
+          <h2 id="skill-element-label">Knows a skill of element</h2>
+          <div class="persona-chips" id="skill-element-filters"></div>
+        </section>
+        <label class="persona-range" for="max-level">
+          <span>Maximum level <output id="max-level-value" for="max-level">99</output></span>
+          <input id="max-level" type="range" min="1" max="99" value="99">
+        </label>
+        <label class="persona-sort" for="persona-sort">
+          <span>Sort by</span>
+          <select id="persona-sort">
+            <option value="level">Level</option>
+            <option value="name">Name</option>
+            <option value="arcana">Arcana</option>
+          </select>
+        </label>
+        <button type="button" id="sort-direction" class="sort-direction" aria-label="Reverse sort order" title="Reverse sort order">↑</button>
+        <button type="button" id="persona-reset" class="persona-reset">Reset</button>
+      </div>
+
+      <p class="personas-status" id="personas-status" role="status" aria-live="polite">Loading Personas...</p>
+
+      <div id="persona-grid" class="persona-grid"></div>
+      <div id="persona-table-wrap" class="persona-table-wrap" hidden>
+        <table class="persona-table">
+          <thead>
+            <tr>
+              <th scope="col">Persona</th>
+              <th scope="col">Arcana</th>
+              <th scope="col">Level</th>
+              <th scope="col">Skill elements</th>
+            </tr>
+          </thead>
+          <tbody id="persona-table-body"></tbody>
+        </table>
+      </div>
+
+      <footer class="personas-footer">
+        <a href="https://www.ibunroku.com/p3r/personas" target="_blank" rel="noopener noreferrer">
+          Data and portrait source: ibunroku
+        </a>
+      </footer>
     </section>
   </main>
+  <script src="personas-page.js" defer></script>
 </body>
 </html>

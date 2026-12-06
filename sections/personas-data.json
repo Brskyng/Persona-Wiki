@@ -1,0 +1,1945 @@
+{
+  "source": "https://www.ibunroku.com/p3r/personas",
+  "personas": [
+    {
+      "name": "Orpheus",
+      "level": 1,
+      "arcana": "Fool",
+      "slug": "orpheus",
+      "image": "/images/p3r/personas/orpheus.webp",
+      "portrait": "persona-images/orpheus.webp",
+      "portraitGame": "p5r",
+      "portraitBytes": 39530
+    },
+    {
+      "name": "Apsaras",
+      "level": 2,
+      "arcana": "Priestess",
+      "slug": "apsaras",
+      "image": "/images/p3r/personas/apsaras.webp",
+      "portrait": "persona-images/apsaras.webp",
+      "portraitGame": "p5r",
+      "portraitBytes": 70862
+    },
+    {
+      "name": "Pixie",
+      "level": 2,
+      "arcana": "Lovers",
+      "slug": "pixie",
+      "image": "/images/p3r/personas/pixie.webp",
+      "portrait": "persona-images/pixie.webp",
+      "portraitGame": "p5r",
+      "portraitBytes": 51396
+    },
+    {
+      "name": "Nekomata",
+      "level": 3,
+      "arcana": "Magician",
+      "slug": "nekomata",
+      "image": "/images/p3r/personas/nekomata.webp",
+      "portrait": "persona-images/nekomata.webp",
+      "portraitGame": "p5r",
+      "portraitBytes": 90690
+    },
+    {
+      "name": "Angel",
+      "level": 4,
+      "arcana": "Justice",
+      "slug": "angel",
+      "image": "/images/p3r/personas/angel.webp",
+      "portrait": "persona-images/angel.webp",
+      "portraitGame": "p5r",
+      "portraitBytes": 61294
+    },
+    {
+      "name": "Silky",
+      "level": 5,
+      "arcana": "Lovers",
+      "slug": "silky",
+      "image": "/images/p3r/personas/silky.webp",
+      "portrait": "persona-images/silky.webp",
+      "portraitGame": "p5r",
+      "portraitBytes": 56550
+    },
+    {
+      "name": "Ara Mitama",
+      "level": 6,
+      "arcana": "Chariot",
+      "slug": "ara-mitama",
+      "image": "/images/p3r/personas/ara-mitama.webp",
+      "portrait": "persona-images/ara-mitama.webp",
+      "portraitGame": "p5r",
+      "portraitBytes": 54812
+    },
+    {
+      "name": "Forneus",
+      "level": 7,
+      "arcana": "Emperor",
+      "slug": "forneus",
+      "image": "/images/p3r/personas/forneus.webp",
+      "portrait": "persona-images/forneus.webp",
+      "portraitGame": "p5r",
+      "portraitBytes": 23846
+    },
+    {
+      "name": "Omoikane",
+      "level": 7,
+      "arcana": "Hierophant",
+      "slug": "omoikane",
+      "image": "/images/p3r/personas/omoikane.webp",
+      "portrait": "persona-images/omoikane.webp",
+      "portraitGame": "p4g",
+      "portraitBytes": 56094
+    },
+    {
+      "name": "Jack Frost",
+      "level": 8,
+      "arcana": "Magician",
+      "slug": "jack-frost",
+      "image": "/images/p3r/personas/jack-frost.webp",
+      "portrait": "persona-images/jack-frost.webp",
+      "portraitGame": "p5r",
+      "portraitBytes": 33384
+    },
+    {
+      "name": "Lilim",
+      "level": 8,
+      "arcana": "Devil",
+      "slug": "lilim",
+      "image": "/images/p3r/personas/lilim.webp",
+      "portrait": "persona-images/lilim.webp",
+      "portraitGame": "p5r",
+      "portraitBytes": 52996
+    },
+    {
+      "name": "Onmoraki",
+      "level": 8,
+      "arcana": "Hermit",
+      "slug": "onmoraki",
+      "image": "/images/p3r/personas/onmoraki.webp",
+      "portrait": "persona-images/onmoraki.webp",
+      "portraitGame": "p5r",
+      "portraitBytes": 22900
+    },
+    {
+      "name": "Chimera",
+      "level": 9,
+      "arcana": "Chariot",
+      "slug": "chimera",
+      "image": "/images/p3r/personas/chimera.webp",
+      "portrait": "persona-images/chimera.webp",
+      "portraitGame": "p5r",
+      "portraitBytes": 41942
+    },
+    {
+      "name": "Archangel",
+      "level": 10,
+      "arcana": "Justice",
+      "slug": "archangel",
+      "image": "/images/p3r/personas/archangel.webp",
+      "portrait": "persona-images/archangel.webp",
+      "portraitGame": "p5r",
+      "portraitBytes": 68734
+    },
+    {
+      "name": "Inugami",
+      "level": 10,
+      "arcana": "Hanged",
+      "slug": "inugami",
+      "image": "/images/p3r/personas/inugami.webp",
+      "portrait": "persona-images/inugami.webp",
+      "portraitGame": "p5r",
+      "portraitBytes": 30024
+    },
+    {
+      "name": "Valkyrie",
+      "level": 10,
+      "arcana": "Strength",
+      "slug": "valkyrie",
+      "image": "/images/p3r/personas/valkyrie.webp",
+      "portrait": "persona-images/valkyrie.webp",
+      "portraitGame": "p5r",
+      "portraitBytes": 53450
+    },
+    {
+      "name": "Unicorn",
+      "level": 11,
+      "arcana": "Priestess",
+      "slug": "unicorn",
+      "image": "/images/p3r/personas/unicorn.webp",
+      "portrait": "persona-images/unicorn.webp",
+      "portraitGame": "p5r",
+      "portraitBytes": 46188
+    },
+    {
+      "name": "Nigi Mitama",
+      "level": 12,
+      "arcana": "Temperance",
+      "slug": "nigi-mitama",
+      "image": "/images/p3r/personas/nigi-mitama.webp",
+      "portrait": "persona-images/nigi-mitama.webp",
+      "portraitGame": "p5r",
+      "portraitBytes": 49450
+    },
+    {
+      "name": "Slime",
+      "level": 12,
+      "arcana": "Fool",
+      "slug": "slime",
+      "image": "/images/p3r/personas/slime.webp",
+      "portrait": "persona-images/slime.webp",
+      "portraitGame": "p5r",
+      "portraitBytes": 15332
+    },
+    {
+      "name": "Berith",
+      "level": 13,
+      "arcana": "Hierophant",
+      "slug": "berith",
+      "image": "/images/p3r/personas/berith.webp",
+      "portrait": "persona-images/berith.webp",
+      "portraitGame": "p5r",
+      "portraitBytes": 48252
+    },
+    {
+      "name": "Tam Lin",
+      "level": 13,
+      "arcana": "Lovers",
+      "slug": "tam-lin",
+      "image": "/images/p3r/personas/tam-lin.webp",
+      "portrait": "persona-images/tam-lin.webp",
+      "portraitGame": "p5r",
+      "portraitBytes": 34476
+    },
+    {
+      "name": "Gurulu",
+      "level": 14,
+      "arcana": "Moon",
+      "slug": "gurulu",
+      "image": "/images/p3r/personas/gurulu.webp",
+      "portrait": "",
+      "portraitGame": "",
+      "portraitBytes": 0
+    },
+    {
+      "name": "Zouchouten",
+      "level": 14,
+      "arcana": "Chariot",
+      "slug": "zouchouten",
+      "image": "/images/p3r/personas/zouchouten.webp",
+      "portrait": "persona-images/zouchouten.webp",
+      "portraitGame": "p5r",
+      "portraitBytes": 17546
+    },
+    {
+      "name": "Fortuna",
+      "level": 15,
+      "arcana": "Fortune",
+      "slug": "fortuna",
+      "image": "/images/p5r/personas/fortuna.webp",
+      "portrait": "persona-images/fortuna.webp",
+      "portraitGame": "p5r",
+      "portraitBytes": 70154
+    },
+    {
+      "name": "Jack-o'-Lantern",
+      "level": 15,
+      "arcana": "Magician",
+      "slug": "jack-o-lantern",
+      "image": "/images/p3r/personas/jack-o-lantern.webp",
+      "portrait": "persona-images/jack-o-lantern.webp",
+      "portraitGame": "p5r",
+      "portraitBytes": 49010
+    },
+    {
+      "name": "Pisaca",
+      "level": 15,
+      "arcana": "Death",
+      "slug": "pisaca",
+      "image": "/images/p3r/personas/pisaca.webp",
+      "portrait": "persona-images/pisaca.webp",
+      "portraitGame": "p5r",
+      "portraitBytes": 54418
+    },
+    {
+      "name": "Rakshasa",
+      "level": 15,
+      "arcana": "Strength",
+      "slug": "rakshasa",
+      "image": "/images/p3r/personas/rakshasa.webp",
+      "portrait": "persona-images/rakshasa.webp",
+      "portraitGame": "p5r",
+      "portraitBytes": 77240
+    },
+    {
+      "name": "Oberon",
+      "level": 16,
+      "arcana": "Emperor",
+      "slug": "oberon",
+      "image": "/images/p3r/personas/oberon.webp",
+      "portrait": "persona-images/oberon.webp",
+      "portraitGame": "p5r",
+      "portraitBytes": 61662
+    },
+    {
+      "name": "Principality",
+      "level": 16,
+      "arcana": "Justice",
+      "slug": "principality",
+      "image": "/images/p3r/personas/principality.webp",
+      "portrait": "persona-images/principality.webp",
+      "portraitGame": "p5r",
+      "portraitBytes": 70302
+    },
+    {
+      "name": "Naga",
+      "level": 17,
+      "arcana": "Hermit",
+      "slug": "naga",
+      "image": "/images/p3r/personas/naga.webp",
+      "portrait": "persona-images/naga.webp",
+      "portraitGame": "p5r",
+      "portraitBytes": 114794
+    },
+    {
+      "name": "Neko Shogun",
+      "level": 17,
+      "arcana": "Star",
+      "slug": "neko-shogun",
+      "image": "/images/p3r/personas/neko-shogun.webp",
+      "portrait": "persona-images/neko-shogun.webp",
+      "portraitGame": "p5r",
+      "portraitBytes": 60240
+    },
+    {
+      "name": "Captain Kidd",
+      "level": 18,
+      "arcana": "Chariot",
+      "slug": "captain-kidd",
+      "image": "/images/p3r/personas/captain-kidd.webp",
+      "portrait": "",
+      "portraitGame": "",
+      "portraitBytes": 0
+    },
+    {
+      "name": "Mokoi",
+      "level": 18,
+      "arcana": "Devil",
+      "slug": "mokoi",
+      "image": "/images/p3r/personas/mokoi.webp",
+      "portrait": "persona-images/mokoi.webp",
+      "portraitGame": "p5r",
+      "portraitBytes": 46496
+    },
+    {
+      "name": "Carmen",
+      "level": 19,
+      "arcana": "Lovers",
+      "slug": "carmen",
+      "image": "/images/p3r/personas/carmen.webp",
+      "portrait": "",
+      "portraitGame": "",
+      "portraitBytes": 0
+    },
+    {
+      "name": "Hua Po",
+      "level": 19,
+      "arcana": "Magician",
+      "slug": "hua-po",
+      "image": "/images/p3r/personas/hua-po.webp",
+      "portrait": "persona-images/hua-po.webp",
+      "portraitGame": "p5r",
+      "portraitBytes": 36226
+    },
+    {
+      "name": "High Pixie",
+      "level": 20,
+      "arcana": "Priestess",
+      "slug": "high-pixie",
+      "image": "/images/p3r/personas/high-pixie.webp",
+      "portrait": "persona-images/high-pixie.webp",
+      "portraitGame": "p5r",
+      "portraitBytes": 30058
+    },
+    {
+      "name": "Sandman",
+      "level": 20,
+      "arcana": "Fortune",
+      "slug": "sandman",
+      "image": "/images/p3r/personas/sandman.webp",
+      "portrait": "persona-images/sandman.webp",
+      "portraitGame": "p5r",
+      "portraitBytes": 16150
+    },
+    {
+      "name": "Take-Minakata",
+      "level": 20,
+      "arcana": "Hanged",
+      "slug": "take-minakata",
+      "image": "/images/p3r/personas/take-minakata.webp",
+      "portrait": "persona-images/take-minakata.webp",
+      "portraitGame": "p5r",
+      "portraitBytes": 81704
+    },
+    {
+      "name": "Leanan Sidhe",
+      "level": 21,
+      "arcana": "Empress",
+      "slug": "leanan-sidhe",
+      "image": "/images/p3r/personas/leanan-sidhe.webp",
+      "portrait": "persona-images/leanan-sidhe.webp",
+      "portraitGame": "p5r",
+      "portraitBytes": 54680
+    },
+    {
+      "name": "Matador",
+      "level": 22,
+      "arcana": "Strength",
+      "slug": "matador",
+      "image": "/images/p3r/personas/matador.webp",
+      "portrait": "persona-images/matador.webp",
+      "portraitGame": "p5r",
+      "portraitBytes": 31356
+    },
+    {
+      "name": "Mitra",
+      "level": 22,
+      "arcana": "Temperance",
+      "slug": "mitra",
+      "image": "/images/p3r/personas/mitra.webp",
+      "portrait": "persona-images/mitra.webp",
+      "portraitGame": "p5r",
+      "portraitBytes": 34326
+    },
+    {
+      "name": "Zorro",
+      "level": 22,
+      "arcana": "Magician",
+      "slug": "zorro",
+      "image": "/images/p3r/personas/zorro.webp",
+      "portrait": "",
+      "portraitGame": "",
+      "portraitBytes": 0
+    },
+    {
+      "name": "Arsene",
+      "level": 23,
+      "arcana": "Fool",
+      "slug": "arsene",
+      "image": "/images/p3r/personas/arsene.webp",
+      "portrait": "persona-images/arsene.webp",
+      "portraitGame": "p5r",
+      "portraitBytes": 28676
+    },
+    {
+      "name": "Narcissus",
+      "level": 23,
+      "arcana": "Lovers",
+      "slug": "narcissus",
+      "image": "/images/p3r/personas/narcissus.webp",
+      "portrait": "persona-images/narcissus.webp",
+      "portraitGame": "p5r",
+      "portraitBytes": 62536
+    },
+    {
+      "name": "Pale Rider",
+      "level": 23,
+      "arcana": "Death",
+      "slug": "pale-rider",
+      "image": "/images/p3r/personas/pale-rider.webp",
+      "portrait": "persona-images/pale-rider.webp",
+      "portraitGame": "p5r",
+      "portraitBytes": 64570
+    },
+    {
+      "name": "Shiisaa",
+      "level": 23,
+      "arcana": "Hierophant",
+      "slug": "shiisaa",
+      "image": "/images/p3r/personas/shiisaa.webp",
+      "portrait": "persona-images/shiisaa.webp",
+      "portraitGame": "p5r",
+      "portraitBytes": 50882
+    },
+    {
+      "name": "Take-Mikazuchi",
+      "level": 23,
+      "arcana": "Emperor",
+      "slug": "take-mikazuchi",
+      "image": "/images/p3r/personas/take-mikazuchi.webp",
+      "portrait": "persona-images/take-mikazuchi.webp",
+      "portraitGame": "p4g",
+      "portraitBytes": 48454
+    },
+    {
+      "name": "Mithras",
+      "level": 24,
+      "arcana": "Chariot",
+      "slug": "mithras",
+      "image": "/images/p3r/personas/mithras.webp",
+      "portrait": "persona-images/mithras.webp",
+      "portraitGame": "p5r",
+      "portraitBytes": 60286
+    },
+    {
+      "name": "Yatagarasu",
+      "level": 24,
+      "arcana": "Sun",
+      "slug": "yatagarasu",
+      "image": "/images/p3r/personas/yatagarasu.webp",
+      "portrait": "persona-images/yatagarasu.webp",
+      "portraitGame": "p5r",
+      "portraitBytes": 25356
+    },
+    {
+      "name": "Lamia",
+      "level": 25,
+      "arcana": "Hermit",
+      "slug": "lamia",
+      "image": "/images/p3r/personas/lamia.webp",
+      "portrait": "persona-images/lamia.webp",
+      "portraitGame": "p5r",
+      "portraitBytes": 98520
+    },
+    {
+      "name": "Power",
+      "level": 25,
+      "arcana": "Justice",
+      "slug": "power",
+      "image": "/images/p3r/personas/power.webp",
+      "portrait": "persona-images/power.webp",
+      "portraitGame": "p5r",
+      "portraitBytes": 76896
+    },
+    {
+      "name": "Yamata-no-Orochi",
+      "level": 25,
+      "arcana": "Moon",
+      "slug": "yamata-no-orochi",
+      "image": "/images/p3r/personas/yamata-no-orochi.webp",
+      "portrait": "persona-images/yamata-no-orochi.webp",
+      "portraitGame": "p5r",
+      "portraitBytes": 82352
+    },
+    {
+      "name": "Legion",
+      "level": 26,
+      "arcana": "Fool",
+      "slug": "legion",
+      "image": "/images/p3r/personas/legion.webp",
+      "portrait": "persona-images/legion.webp",
+      "portraitGame": "p5r",
+      "portraitBytes": 60952
+    },
+    {
+      "name": "Goemon",
+      "level": 27,
+      "arcana": "Emperor",
+      "slug": "goemon",
+      "image": "/images/p3r/personas/goemon.webp",
+      "portrait": "",
+      "portraitGame": "",
+      "portraitBytes": 0
+    },
+    {
+      "name": "Orthrus",
+      "level": 27,
+      "arcana": "Hanged",
+      "slug": "orthrus",
+      "image": "/images/p3r/personas/orthrus.webp",
+      "portrait": "persona-images/orthrus.webp",
+      "portraitGame": "p5r",
+      "portraitBytes": 34282
+    },
+    {
+      "name": "Johanna",
+      "level": 28,
+      "arcana": "Priestess",
+      "slug": "johanna",
+      "image": "/images/p3r/personas/johanna.webp",
+      "portrait": "",
+      "portraitGame": "",
+      "portraitBytes": 0
+    },
+    {
+      "name": "Kushi Mitama",
+      "level": 28,
+      "arcana": "Fortune",
+      "slug": "kushi-mitama",
+      "image": "/images/p3r/personas/kushi-mitama.webp",
+      "portrait": "persona-images/kushi-mitama.webp",
+      "portraitGame": "p5r",
+      "portraitBytes": 23646
+    },
+    {
+      "name": "Queen Medb",
+      "level": 28,
+      "arcana": "Lovers",
+      "slug": "queen-medb",
+      "image": "/images/p3r/personas/queen-medb.webp",
+      "portrait": "",
+      "portraitGame": "",
+      "portraitBytes": 0
+    },
+    {
+      "name": "Jikokuten",
+      "level": 29,
+      "arcana": "Strength",
+      "slug": "jikokuten",
+      "image": "/images/p3r/personas/jikokuten.webp",
+      "portrait": "persona-images/jikokuten.webp",
+      "portraitGame": "p5r",
+      "portraitBytes": 19120
+    },
+    {
+      "name": "Sati",
+      "level": 29,
+      "arcana": "Magician",
+      "slug": "sati",
+      "image": "/images/p3r/personas/sati.webp",
+      "portrait": "persona-images/sati.webp",
+      "portraitGame": "p4g",
+      "portraitBytes": 34626
+    },
+    {
+      "name": "Setanta",
+      "level": 29,
+      "arcana": "Star",
+      "slug": "setanta",
+      "image": "/images/p3r/personas/setanta.webp",
+      "portrait": "persona-images/setanta.webp",
+      "portraitGame": "p5r",
+      "portraitBytes": 72398
+    },
+    {
+      "name": "Baphomet",
+      "level": 30,
+      "arcana": "Devil",
+      "slug": "baphomet",
+      "image": "/images/p3r/personas/baphomet.webp",
+      "portrait": "persona-images/baphomet.webp",
+      "portraitGame": "p5r",
+      "portraitBytes": 77870
+    },
+    {
+      "name": "Genbu",
+      "level": 30,
+      "arcana": "Temperance",
+      "slug": "genbu",
+      "image": "/images/p3r/personas/genbu.webp",
+      "portrait": "persona-images/genbu.webp",
+      "portraitGame": "p5r",
+      "portraitBytes": 27640
+    },
+    {
+      "name": "Eligor",
+      "level": 31,
+      "arcana": "Tower",
+      "slug": "eligor",
+      "image": "/images/p3r/personas/eligor.webp",
+      "portrait": "persona-images/eligor.webp",
+      "portraitGame": "p5r",
+      "portraitBytes": 63004
+    },
+    {
+      "name": "Mothman",
+      "level": 31,
+      "arcana": "Hermit",
+      "slug": "mothman",
+      "image": "/images/p3r/personas/mothman.webp",
+      "portrait": "persona-images/mothman.webp",
+      "portraitGame": "p5r",
+      "portraitBytes": 45818
+    },
+    {
+      "name": "Oni",
+      "level": 31,
+      "arcana": "Chariot",
+      "slug": "oni",
+      "image": "/images/p3r/personas/oni.webp",
+      "portrait": "persona-images/oni.webp",
+      "portraitGame": "p5r",
+      "portraitBytes": 32962
+    },
+    {
+      "name": "Sarasvati",
+      "level": 32,
+      "arcana": "Priestess",
+      "slug": "sarasvati",
+      "image": "/images/p3r/personas/sarasvati.webp",
+      "portrait": "persona-images/sarasvati.webp",
+      "portraitGame": "p5r",
+      "portraitBytes": 59916
+    },
+    {
+      "name": "Virtue",
+      "level": 32,
+      "arcana": "Justice",
+      "slug": "virtue",
+      "image": "/images/p3r/personas/virtue.webp",
+      "portrait": "persona-images/virtue.webp",
+      "portraitGame": "p4g",
+      "portraitBytes": 42984
+    },
+    {
+      "name": "Yakshini",
+      "level": 32,
+      "arcana": "Empress",
+      "slug": "yakshini",
+      "image": "/images/p3r/personas/yakshini.webp",
+      "portrait": "",
+      "portraitGame": "",
+      "portraitBytes": 0
+    },
+    {
+      "name": "Flauros",
+      "level": 33,
+      "arcana": "Hierophant",
+      "slug": "flauros",
+      "image": "/images/p3r/personas/flauros.webp",
+      "portrait": "persona-images/flauros.webp",
+      "portraitGame": "p5r",
+      "portraitBytes": 35530
+    },
+    {
+      "name": "Loa",
+      "level": 33,
+      "arcana": "Death",
+      "slug": "loa",
+      "image": "/images/p3r/personas/loa.webp",
+      "portrait": "persona-images/loa.webp",
+      "portraitGame": "p5r",
+      "portraitBytes": 41496
+    },
+    {
+      "name": "Kaguya",
+      "level": 34,
+      "arcana": "Moon",
+      "slug": "kaguya",
+      "image": "/images/p3r/personas/kaguya.webp",
+      "portrait": "persona-images/kaguya.webp",
+      "portraitGame": "p5r",
+      "portraitBytes": 14722
+    },
+    {
+      "name": "King Frost",
+      "level": 34,
+      "arcana": "Emperor",
+      "slug": "king-frost",
+      "image": "/images/p3r/personas/king-frost.webp",
+      "portrait": "persona-images/king-frost.webp",
+      "portraitGame": "p5r",
+      "portraitBytes": 56218
+    },
+    {
+      "name": "Thunderbird",
+      "level": 35,
+      "arcana": "Sun",
+      "slug": "thunderbird",
+      "image": "/images/p3r/personas/thunderbird.webp",
+      "portrait": "persona-images/thunderbird.webp",
+      "portraitGame": "p5r",
+      "portraitBytes": 60892
+    },
+    {
+      "name": "Cendrillon",
+      "level": 36,
+      "arcana": "Star",
+      "slug": "cendrillon",
+      "image": "/images/p3r/personas/cendrillon.webp",
+      "portrait": "",
+      "portraitGame": "",
+      "portraitBytes": 0
+    },
+    {
+      "name": "Hanuman",
+      "level": 36,
+      "arcana": "Strength",
+      "slug": "hanuman",
+      "image": "/images/p3r/personas/hanuman.webp",
+      "portrait": "persona-images/hanuman.webp",
+      "portraitGame": "p5r",
+      "portraitBytes": 85362
+    },
+    {
+      "name": "Milady",
+      "level": 36,
+      "arcana": "Empress",
+      "slug": "milady",
+      "image": "/images/p3r/personas/milady.webp",
+      "portrait": "",
+      "portraitGame": "",
+      "portraitBytes": 0
+    },
+    {
+      "name": "Saki Mitama",
+      "level": 36,
+      "arcana": "Lovers",
+      "slug": "saki-mitama",
+      "image": "/images/p3r/personas/saki-mitama.webp",
+      "portrait": "persona-images/saki-mitama.webp",
+      "portraitGame": "p5r",
+      "portraitBytes": 25342
+    },
+    {
+      "name": "Black Frost",
+      "level": 37,
+      "arcana": "Fool",
+      "slug": "black-frost",
+      "image": "/images/p3r/personas/black-frost.webp",
+      "portrait": "persona-images/black-frost.webp",
+      "portraitGame": "p5r",
+      "portraitBytes": 39144
+    },
+    {
+      "name": "Clotho",
+      "level": 37,
+      "arcana": "Fortune",
+      "slug": "clotho",
+      "image": "/images/p3r/personas/clotho.webp",
+      "portrait": "persona-images/clotho.webp",
+      "portraitGame": "p5r",
+      "portraitBytes": 17394
+    },
+    {
+      "name": "Incubus",
+      "level": 37,
+      "arcana": "Devil",
+      "slug": "incubus",
+      "image": "/images/p3r/personas/incubus.webp",
+      "portrait": "persona-images/incubus.webp",
+      "portraitGame": "p5r",
+      "portraitBytes": 43490
+    },
+    {
+      "name": "Robin Hood",
+      "level": 37,
+      "arcana": "Justice",
+      "slug": "robin-hood",
+      "image": "/images/p3r/personas/robin-hood.webp",
+      "portrait": "",
+      "portraitGame": "",
+      "portraitBytes": 0
+    },
+    {
+      "name": "Dakini",
+      "level": 38,
+      "arcana": "Hermit",
+      "slug": "dakini",
+      "image": "/images/p3r/personas/dakini.webp",
+      "portrait": "persona-images/dakini.webp",
+      "portraitGame": "p5r",
+      "portraitBytes": 98256
+    },
+    {
+      "name": "Seiryu",
+      "level": 38,
+      "arcana": "Temperance",
+      "slug": "seiryu",
+      "image": "/images/p3r/personas/seiryu.webp",
+      "portrait": "persona-images/seiryu.webp",
+      "portraitGame": "p5r",
+      "portraitBytes": 49900
+    },
+    {
+      "name": "Vasuki",
+      "level": 38,
+      "arcana": "Hanged",
+      "slug": "vasuki",
+      "image": "/images/p3r/personas/vasuki.webp",
+      "portrait": "persona-images/vasuki.webp",
+      "portraitGame": "p5r",
+      "portraitBytes": 77154
+    },
+    {
+      "name": "Girimekhala",
+      "level": 39,
+      "arcana": "Moon",
+      "slug": "girimekhala",
+      "image": "/images/p3r/personas/girimekhala.webp",
+      "portrait": "persona-images/girimekhala.webp",
+      "portraitGame": "p5t",
+      "portraitBytes": 39314
+    },
+    {
+      "name": "Orobas",
+      "level": 39,
+      "arcana": "Magician",
+      "slug": "orobas",
+      "image": "/images/p3r/personas/orobas.webp",
+      "portrait": "persona-images/orobas.webp",
+      "portraitGame": "p5r",
+      "portraitBytes": 43690
+    },
+    {
+      "name": "Anubis",
+      "level": 40,
+      "arcana": "Judgement",
+      "slug": "anubis",
+      "image": "/images/p3r/personas/anubis.webp",
+      "portrait": "persona-images/anubis.webp",
+      "portraitGame": "p5r",
+      "portraitBytes": 69314
+    },
+    {
+      "name": "Cu Chulainn",
+      "level": 40,
+      "arcana": "Tower",
+      "slug": "cu-chulainn",
+      "image": "/images/p3r/personas/cu-chulainn.webp",
+      "portrait": "persona-images/cu-chulainn.webp",
+      "portraitGame": "p5r",
+      "portraitBytes": 35580
+    },
+    {
+      "name": "Seiten Taisei A",
+      "level": 40,
+      "arcana": "Chariot",
+      "slug": "seiten-taisei-a",
+      "image": "/images/p3r/personas/seiten-taisei-a.webp",
+      "portrait": "",
+      "portraitGame": "",
+      "portraitBytes": 0
+    },
+    {
+      "name": "Thoth",
+      "level": 40,
+      "arcana": "Hierophant",
+      "slug": "thoth",
+      "image": "/images/p3r/personas/thoth.webp",
+      "portrait": "persona-images/thoth.webp",
+      "portraitGame": "p5r",
+      "portraitBytes": 41858
+    },
+    {
+      "name": "Ganga",
+      "level": 41,
+      "arcana": "Priestess",
+      "slug": "ganga",
+      "image": "/images/p3r/personas/ganga.webp",
+      "portrait": "persona-images/ganga.webp",
+      "portraitGame": "p4g",
+      "portraitBytes": 41282
+    },
+    {
+      "name": "Ose",
+      "level": 41,
+      "arcana": "Fool",
+      "slug": "ose",
+      "image": "/images/p3r/personas/ose.webp",
+      "portrait": "persona-images/ose.webp",
+      "portraitGame": "p5r",
+      "portraitBytes": 37324
+    },
+    {
+      "name": "Samael",
+      "level": 41,
+      "arcana": "Death",
+      "slug": "samael",
+      "image": "/images/p3r/personas/samael.webp",
+      "portrait": "persona-images/samael.webp",
+      "portraitGame": "p4g",
+      "portraitBytes": 49774
+    },
+    {
+      "name": "Dominion",
+      "level": 42,
+      "arcana": "Justice",
+      "slug": "dominion",
+      "image": "/images/p3r/personas/dominion.webp",
+      "portrait": "persona-images/dominion.webp",
+      "portraitGame": "p5r",
+      "portraitBytes": 34960
+    },
+    {
+      "name": "Hecate",
+      "level": 42,
+      "arcana": "Lovers",
+      "slug": "hecate",
+      "image": "/images/p3r/personas/hecate.webp",
+      "portrait": "",
+      "portraitGame": "",
+      "portraitBytes": 0
+    },
+    {
+      "name": "Kaiwan",
+      "level": 42,
+      "arcana": "Star",
+      "slug": "kaiwan",
+      "image": "/images/p3r/personas/kaiwan.webp",
+      "portrait": "persona-images/kaiwan.webp",
+      "portraitGame": "p5r",
+      "portraitBytes": 30522
+    },
+    {
+      "name": "Mercurius",
+      "level": 43,
+      "arcana": "Magician",
+      "slug": "mercurius",
+      "image": "/images/p3r/personas/mercurius.webp",
+      "portrait": "",
+      "portraitGame": "",
+      "portraitBytes": 0
+    },
+    {
+      "name": "Naga Raja",
+      "level": 43,
+      "arcana": "Emperor",
+      "slug": "naga-raja",
+      "image": "/images/p3r/personas/naga-raja.webp",
+      "portrait": "persona-images/naga-raja.webp",
+      "portraitGame": "p5t",
+      "portraitBytes": 50510
+    },
+    {
+      "name": "Lachesis",
+      "level": 44,
+      "arcana": "Fortune",
+      "slug": "lachesis",
+      "image": "/images/p3r/personas/lachesis.webp",
+      "portrait": "persona-images/lachesis.webp",
+      "portraitGame": "p5r",
+      "portraitBytes": 15614
+    },
+    {
+      "name": "Okuninushi",
+      "level": 44,
+      "arcana": "Temperance",
+      "slug": "okuninushi",
+      "image": "/images/p3r/personas/okuninushi.webp",
+      "portrait": "persona-images/okuninushi.webp",
+      "portraitGame": "p5r",
+      "portraitBytes": 71772
+    },
+    {
+      "name": "Quetzalcoatl",
+      "level": 45,
+      "arcana": "Sun",
+      "slug": "quetzalcoatl",
+      "image": "/images/p3r/personas/quetzalcoatl.webp",
+      "portrait": "persona-images/quetzalcoatl.webp",
+      "portraitGame": "p5r",
+      "portraitBytes": 101410
+    },
+    {
+      "name": "Shiki-Ouji",
+      "level": 45,
+      "arcana": "Chariot",
+      "slug": "shiki-ouji",
+      "image": "/images/p3r/personas/shiki-ouji.webp",
+      "portrait": "persona-images/shiki-ouji.webp",
+      "portraitGame": "p5r",
+      "portraitBytes": 95606
+    },
+    {
+      "name": "Izanagi",
+      "level": 46,
+      "arcana": "Fool",
+      "slug": "izanagi",
+      "image": "/images/p3r/personas/izanagi.webp",
+      "portrait": "persona-images/izanagi.webp",
+      "portraitGame": "p5r",
+      "portraitBytes": 130310
+    },
+    {
+      "name": "Kurama Tengu",
+      "level": 46,
+      "arcana": "Hermit",
+      "slug": "kurama-tengu",
+      "image": "/images/p3r/personas/kurama-tengu.webp",
+      "portrait": "persona-images/kurama-tengu.webp",
+      "portraitGame": "p5r",
+      "portraitBytes": 42068
+    },
+    {
+      "name": "White Rider",
+      "level": 46,
+      "arcana": "Strength",
+      "slug": "white-rider",
+      "image": "/images/p3r/personas/white-rider.webp",
+      "portrait": "persona-images/white-rider.webp",
+      "portraitGame": "p5r",
+      "portraitBytes": 30018
+    },
+    {
+      "name": "Hecatoncheires",
+      "level": 47,
+      "arcana": "Hanged",
+      "slug": "hecatoncheires",
+      "image": "/images/p3r/personas/hecatoncheires.webp",
+      "portrait": "persona-images/hecatoncheires.webp",
+      "portraitGame": "p5r",
+      "portraitBytes": 62542
+    },
+    {
+      "name": "Kamu Susano-o",
+      "level": 47,
+      "arcana": "Emperor",
+      "slug": "kamu-susano-o",
+      "image": "/images/p3r/personas/kamu-susano-o.webp",
+      "portrait": "",
+      "portraitGame": "",
+      "portraitBytes": 0
+    },
+    {
+      "name": "Nidhoggr",
+      "level": 47,
+      "arcana": "Aeon",
+      "slug": "nidhoggr",
+      "image": "/images/p3r/personas/nidhoggr.webp",
+      "portrait": "",
+      "portraitGame": "",
+      "portraitBytes": 0
+    },
+    {
+      "name": "Succubus",
+      "level": 47,
+      "arcana": "Devil",
+      "slug": "succubus",
+      "image": "/images/p3r/personas/succubus.webp",
+      "portrait": "persona-images/succubus.webp",
+      "portraitGame": "p5r",
+      "portraitBytes": 150002
+    },
+    {
+      "name": "Hariti",
+      "level": 48,
+      "arcana": "Empress",
+      "slug": "hariti",
+      "image": "/images/p3r/personas/hariti.webp",
+      "portrait": "persona-images/hariti.webp",
+      "portraitGame": "p5r",
+      "portraitBytes": 29668
+    },
+    {
+      "name": "Mishaguji",
+      "level": 48,
+      "arcana": "Hierophant",
+      "slug": "mishaguji",
+      "image": "/images/p3r/personas/mishaguji.webp",
+      "portrait": "persona-images/mishaguji.webp",
+      "portraitGame": "p5r",
+      "portraitBytes": 50296
+    },
+    {
+      "name": "Parvati",
+      "level": 48,
+      "arcana": "Priestess",
+      "slug": "parvati",
+      "image": "/images/p3r/personas/parvati.webp",
+      "portrait": "persona-images/parvati.webp",
+      "portraitGame": "p5r",
+      "portraitBytes": 51572
+    },
+    {
+      "name": "Dionysus",
+      "level": 49,
+      "arcana": "Moon",
+      "slug": "dionysus",
+      "image": "/images/p3r/personas/dionysus.webp",
+      "portrait": "persona-images/dionysus.webp",
+      "portraitGame": "p5r",
+      "portraitBytes": 57718
+    },
+    {
+      "name": "Titania",
+      "level": 49,
+      "arcana": "Lovers",
+      "slug": "titania",
+      "image": "/images/p3r/personas/titania.webp",
+      "portrait": "persona-images/titania.webp",
+      "portraitGame": "p5r",
+      "portraitBytes": 61462
+    },
+    {
+      "name": "Magatsu-Izanagi",
+      "level": 50,
+      "arcana": "Tower",
+      "slug": "magatsu-izanagi",
+      "image": "/images/p3r/personas/magatsu-izanagi.webp",
+      "portrait": "persona-images/magatsu-izanagi.webp",
+      "portraitGame": "p5r",
+      "portraitBytes": 34982
+    },
+    {
+      "name": "Rangda",
+      "level": 50,
+      "arcana": "Magician",
+      "slug": "rangda",
+      "image": "/images/p3r/personas/rangda.webp",
+      "portrait": "persona-images/rangda.webp",
+      "portraitGame": "p5r",
+      "portraitBytes": 82580
+    },
+    {
+      "name": "Ganesha",
+      "level": 51,
+      "arcana": "Star",
+      "slug": "ganesha",
+      "image": "/images/p3r/personas/ganesha.webp",
+      "portrait": "persona-images/ganesha.webp",
+      "portraitGame": "p5r",
+      "portraitBytes": 82424
+    },
+    {
+      "name": "Koumokuten",
+      "level": 52,
+      "arcana": "Chariot",
+      "slug": "koumokuten",
+      "image": "/images/p3r/personas/koumokuten.webp",
+      "portrait": "persona-images/koumokuten.webp",
+      "portraitGame": "p5r",
+      "portraitBytes": 54418
+    },
+    {
+      "name": "Nebiros",
+      "level": 52,
+      "arcana": "Hermit",
+      "slug": "nebiros",
+      "image": "/images/p3r/personas/nebiros.webp",
+      "portrait": "persona-images/nebiros.webp",
+      "portraitGame": "p5r",
+      "portraitBytes": 40358
+    },
+    {
+      "name": "Throne",
+      "level": 52,
+      "arcana": "Justice",
+      "slug": "throne",
+      "image": "/images/p3r/personas/throne.webp",
+      "portrait": "persona-images/throne.webp",
+      "portraitGame": "p5r",
+      "portraitBytes": 54814
+    },
+    {
+      "name": "Anat",
+      "level": 53,
+      "arcana": "Priestess",
+      "slug": "anat",
+      "image": "/images/p3r/personas/anat.webp",
+      "portrait": "",
+      "portraitGame": "",
+      "portraitBytes": 0
+    },
+    {
+      "name": "Belphegor",
+      "level": 53,
+      "arcana": "Emperor",
+      "slug": "belphegor",
+      "image": "/images/p3r/personas/belphegor.webp",
+      "portrait": "persona-images/belphegor.webp",
+      "portraitGame": "p5r",
+      "portraitBytes": 54154
+    },
+    {
+      "name": "Astarte",
+      "level": 54,
+      "arcana": "Empress",
+      "slug": "astarte",
+      "image": "/images/p3r/personas/astarte.webp",
+      "portrait": "",
+      "portraitGame": "",
+      "portraitBytes": 0
+    },
+    {
+      "name": "Decarabia",
+      "level": 54,
+      "arcana": "Fool",
+      "slug": "decarabia",
+      "image": "/images/p3r/personas/decarabia.webp",
+      "portrait": "persona-images/decarabia.webp",
+      "portraitGame": "p5r",
+      "portraitBytes": 28736
+    },
+    {
+      "name": "Siegfried",
+      "level": 54,
+      "arcana": "Strength",
+      "slug": "siegfried",
+      "image": "/images/p3r/personas/siegfried.webp",
+      "portrait": "persona-images/siegfried.webp",
+      "portraitGame": "p5r",
+      "portraitBytes": 42804
+    },
+    {
+      "name": "Jatayu",
+      "level": 55,
+      "arcana": "Sun",
+      "slug": "jatayu",
+      "image": "/images/p3r/personas/jatayu.webp",
+      "portrait": "persona-images/jatayu.webp",
+      "portraitGame": "p5r",
+      "portraitBytes": 25734
+    },
+    {
+      "name": "Suzaku",
+      "level": 55,
+      "arcana": "Temperance",
+      "slug": "suzaku",
+      "image": "/images/p3r/personas/suzaku.webp",
+      "portrait": "persona-images/suzaku.webp",
+      "portraitGame": "p5r",
+      "portraitBytes": 90756
+    },
+    {
+      "name": "Atropos",
+      "level": 56,
+      "arcana": "Fortune",
+      "slug": "atropos",
+      "image": "/images/p3r/personas/atropos.webp",
+      "portrait": "persona-images/atropos.webp",
+      "portraitGame": "p5r",
+      "portraitBytes": 17204
+    },
+    {
+      "name": "Chernobog",
+      "level": 56,
+      "arcana": "Moon",
+      "slug": "chernobog",
+      "image": "/images/p3r/personas/chernobog.webp",
+      "portrait": "persona-images/chernobog.webp",
+      "portraitGame": "p5r",
+      "portraitBytes": 46508
+    },
+    {
+      "name": "Pazuzu",
+      "level": 56,
+      "arcana": "Devil",
+      "slug": "pazuzu",
+      "image": "/images/p3r/personas/pazuzu.webp",
+      "portrait": "persona-images/pazuzu.webp",
+      "portraitGame": "p5r",
+      "portraitBytes": 62892
+    },
+    {
+      "name": "Mada",
+      "level": 57,
+      "arcana": "Hanged",
+      "slug": "mada",
+      "image": "/images/p3r/personas/mada.webp",
+      "portrait": "persona-images/mada.webp",
+      "portraitGame": "p5r",
+      "portraitBytes": 65128
+    },
+    {
+      "name": "Uriel",
+      "level": 57,
+      "arcana": "Aeon",
+      "slug": "uriel",
+      "image": "/images/p3r/personas/uriel.webp",
+      "portrait": "persona-images/uriel.webp",
+      "portraitGame": "p5r",
+      "portraitBytes": 43578
+    },
+    {
+      "name": "Mot",
+      "level": 58,
+      "arcana": "Death",
+      "slug": "mot",
+      "image": "/images/p3r/personas/mot.webp",
+      "portrait": "persona-images/mot.webp",
+      "portraitGame": "p5r",
+      "portraitBytes": 89852
+    },
+    {
+      "name": "Vanadis",
+      "level": 58,
+      "arcana": "Star",
+      "slug": "vanadis",
+      "image": "/images/p3r/personas/vanadis.webp",
+      "portrait": "",
+      "portraitGame": "",
+      "portraitBytes": 0
+    },
+    {
+      "name": "Daisoujou",
+      "level": 59,
+      "arcana": "Hierophant",
+      "slug": "daisoujou",
+      "image": "/images/p3r/personas/daisoujou.webp",
+      "portrait": "persona-images/daisoujou.webp",
+      "portraitGame": "p5r",
+      "portraitBytes": 29926
+    },
+    {
+      "name": "Trumpeter",
+      "level": 59,
+      "arcana": "Judgement",
+      "slug": "trumpeter",
+      "image": "/images/p3r/personas/trumpeter.webp",
+      "portrait": "persona-images/trumpeter.webp",
+      "portraitGame": "p5r",
+      "portraitBytes": 45810
+    },
+    {
+      "name": "Bishamonten",
+      "level": 60,
+      "arcana": "Tower",
+      "slug": "bishamonten",
+      "image": "/images/p3r/personas/bishamonten.webp",
+      "portrait": "persona-images/bishamonten.webp",
+      "portraitGame": "p5r",
+      "portraitBytes": 27402
+    },
+    {
+      "name": "Loki A",
+      "level": 60,
+      "arcana": "Justice",
+      "slug": "loki-a",
+      "image": "/images/p3r/personas/loki-a.webp",
+      "portrait": "",
+      "portraitGame": "",
+      "portraitBytes": 0
+    },
+    {
+      "name": "Raphael",
+      "level": 60,
+      "arcana": "Lovers",
+      "slug": "raphael",
+      "image": "/images/p3r/personas/raphael.webp",
+      "portrait": "persona-images/raphael.webp",
+      "portraitGame": "p5r",
+      "portraitBytes": 82154
+    },
+    {
+      "name": "Surt",
+      "level": 60,
+      "arcana": "Magician",
+      "slug": "surt",
+      "image": "/images/p3r/personas/surt.webp",
+      "portrait": "persona-images/surt.webp",
+      "portraitGame": "p5r",
+      "portraitBytes": 33492
+    },
+    {
+      "name": "Kikuri-Hime",
+      "level": 61,
+      "arcana": "Priestess",
+      "slug": "kikuri-hime",
+      "image": "/images/p3r/personas/kikuri-hime.webp",
+      "portrait": "persona-images/kikuri-hime.webp",
+      "portraitGame": "p5r",
+      "portraitBytes": 46770
+    },
+    {
+      "name": "Kumbhanda",
+      "level": 61,
+      "arcana": "Hermit",
+      "slug": "kumbhanda",
+      "image": "/images/p3r/personas/kumbhanda.webp",
+      "portrait": "persona-images/kumbhanda.webp",
+      "portraitGame": "p5r",
+      "portraitBytes": 52288
+    },
+    {
+      "name": "Gabriel",
+      "level": 62,
+      "arcana": "Empress",
+      "slug": "gabriel",
+      "image": "/images/p3r/personas/gabriel.webp",
+      "portrait": "persona-images/gabriel.webp",
+      "portraitGame": "p5r",
+      "portraitBytes": 96688
+    },
+    {
+      "name": "Seth",
+      "level": 62,
+      "arcana": "Moon",
+      "slug": "seth",
+      "image": "/images/p3r/personas/seth.webp",
+      "portrait": "persona-images/seth.webp",
+      "portraitGame": "p5r",
+      "portraitBytes": 55826
+    },
+    {
+      "name": "Barong",
+      "level": 63,
+      "arcana": "Emperor",
+      "slug": "barong",
+      "image": "/images/p3r/personas/barong.webp",
+      "portrait": "persona-images/barong.webp",
+      "portraitGame": "p5r",
+      "portraitBytes": 63528
+    },
+    {
+      "name": "Byakko",
+      "level": 63,
+      "arcana": "Temperance",
+      "slug": "byakko",
+      "image": "/images/p3r/personas/byakko.webp",
+      "portrait": "persona-images/byakko.webp",
+      "portraitGame": "p5r",
+      "portraitBytes": 90758
+    },
+    {
+      "name": "Kali",
+      "level": 63,
+      "arcana": "Strength",
+      "slug": "kali",
+      "image": "/images/p3r/personas/kali.webp",
+      "portrait": "persona-images/kali.webp",
+      "portraitGame": "p5r",
+      "portraitBytes": 59760
+    },
+    {
+      "name": "Garuda",
+      "level": 64,
+      "arcana": "Star",
+      "slug": "garuda",
+      "image": "/images/p3r/personas/garuda.webp",
+      "portrait": "persona-images/garuda.webp",
+      "portraitGame": "p5r",
+      "portraitBytes": 65478
+    },
+    {
+      "name": "Thor",
+      "level": 64,
+      "arcana": "Chariot",
+      "slug": "thor",
+      "image": "/images/p3r/personas/thor.webp",
+      "portrait": "persona-images/thor.webp",
+      "portraitGame": "p5r",
+      "portraitBytes": 42276
+    },
+    {
+      "name": "Hell Biker",
+      "level": 65,
+      "arcana": "Hanged",
+      "slug": "hell-biker",
+      "image": "/images/p3r/personas/hell-biker.webp",
+      "portrait": "persona-images/hell-biker.webp",
+      "portraitGame": "p5r",
+      "portraitBytes": 63974
+    },
+    {
+      "name": "Lilith",
+      "level": 65,
+      "arcana": "Devil",
+      "slug": "lilith",
+      "image": "/images/p3r/personas/lilith.webp",
+      "portrait": "persona-images/lilith.webp",
+      "portraitGame": "p5r",
+      "portraitBytes": 58518
+    },
+    {
+      "name": "Norn",
+      "level": 65,
+      "arcana": "Fortune",
+      "slug": "norn",
+      "image": "/images/p3r/personas/norn.webp",
+      "portrait": "persona-images/norn.webp",
+      "portraitGame": "p5r",
+      "portraitBytes": 53952
+    },
+    {
+      "name": "Melchizedek",
+      "level": 66,
+      "arcana": "Justice",
+      "slug": "melchizedek",
+      "image": "/images/p3r/personas/melchizedek.webp",
+      "portrait": "persona-images/melchizedek.webp",
+      "portraitGame": "p5r",
+      "portraitBytes": 73786
+    },
+    {
+      "name": "Cybele",
+      "level": 67,
+      "arcana": "Lovers",
+      "slug": "cybele",
+      "image": "/images/p3r/personas/cybele.webp",
+      "portrait": "persona-images/cybele.webp",
+      "portraitGame": "p5r",
+      "portraitBytes": 35522
+    },
+    {
+      "name": "Horus",
+      "level": 67,
+      "arcana": "Sun",
+      "slug": "horus",
+      "image": "/images/p3r/personas/horus.webp",
+      "portrait": "persona-images/horus.webp",
+      "portraitGame": "p5r",
+      "portraitBytes": 50118
+    },
+    {
+      "name": "Qitian Dasheng",
+      "level": 67,
+      "arcana": "Tower",
+      "slug": "qitian-dasheng",
+      "image": "/images/p3r/personas/qitian-dasheng.webp",
+      "portrait": "",
+      "portraitGame": "",
+      "portraitBytes": 0
+    },
+    {
+      "name": "Alice",
+      "level": 68,
+      "arcana": "Death",
+      "slug": "alice",
+      "image": "/images/p3r/personas/alice.webp",
+      "portrait": "persona-images/alice.webp",
+      "portraitGame": "p5r",
+      "portraitBytes": 99584
+    },
+    {
+      "name": "Arahabaki",
+      "level": 68,
+      "arcana": "Hermit",
+      "slug": "arahabaki",
+      "image": "/images/p3r/personas/arahabaki.webp",
+      "portrait": "persona-images/arahabaki.webp",
+      "portraitGame": "p5r",
+      "portraitBytes": 51056
+    },
+    {
+      "name": "Skadi",
+      "level": 68,
+      "arcana": "Empress",
+      "slug": "skadi",
+      "image": "/images/p3r/personas/skadi.webp",
+      "portrait": "persona-images/skadi.webp",
+      "portraitGame": "p5r",
+      "portraitBytes": 52904
+    },
+    {
+      "name": "Loki",
+      "level": 69,
+      "arcana": "Fool",
+      "slug": "loki",
+      "image": "/images/p3r/personas/loki.webp",
+      "portrait": "persona-images/loki.webp",
+      "portraitGame": "p4g",
+      "portraitBytes": 49070
+    },
+    {
+      "name": "Houou",
+      "level": 70,
+      "arcana": "Star",
+      "slug": "houou",
+      "image": "/images/p3r/personas/houou.webp",
+      "portrait": "",
+      "portraitGame": "",
+      "portraitBytes": 0
+    },
+    {
+      "name": "Michael",
+      "level": 70,
+      "arcana": "Judgement",
+      "slug": "michael",
+      "image": "/images/p3r/personas/michael.webp",
+      "portrait": "persona-images/michael.webp",
+      "portraitGame": "p5r",
+      "portraitBytes": 45240
+    },
+    {
+      "name": "Kohryu",
+      "level": 71,
+      "arcana": "Hierophant",
+      "slug": "kohryu",
+      "image": "/images/p3r/personas/kohryu.webp",
+      "portrait": "persona-images/kohryu.webp",
+      "portraitGame": "p5r",
+      "portraitBytes": 34966
+    },
+    {
+      "name": "Yurlungur",
+      "level": 71,
+      "arcana": "Temperance",
+      "slug": "yurlungur",
+      "image": "/images/p3r/personas/yurlungur.webp",
+      "portrait": "persona-images/yurlungur.webp",
+      "portraitGame": "p5r",
+      "portraitBytes": 51866
+    },
+    {
+      "name": "Atavaka",
+      "level": 72,
+      "arcana": "Strength",
+      "slug": "atavaka",
+      "image": "/images/p3r/personas/atavaka.webp",
+      "portrait": "persona-images/atavaka.webp",
+      "portraitGame": "p5r",
+      "portraitBytes": 84544
+    },
+    {
+      "name": "Baal Zebul",
+      "level": 72,
+      "arcana": "Moon",
+      "slug": "baal-zebul",
+      "image": "/images/p3r/personas/baal-zebul.webp",
+      "portrait": "persona-images/baal-zebul.webp",
+      "portraitGame": "p4g",
+      "portraitBytes": 50850
+    },
+    {
+      "name": "Ananta",
+      "level": 73,
+      "arcana": "Aeon",
+      "slug": "ananta",
+      "image": "/images/p3r/personas/ananta.webp",
+      "portrait": "persona-images/ananta.webp",
+      "portraitGame": "p5r",
+      "portraitBytes": 78234
+    },
+    {
+      "name": "Attis",
+      "level": 73,
+      "arcana": "Hanged",
+      "slug": "attis",
+      "image": "/images/p3r/personas/attis.webp",
+      "portrait": "persona-images/attis.webp",
+      "portraitGame": "p5r",
+      "portraitBytes": 72492
+    },
+    {
+      "name": "Lakshmi",
+      "level": 73,
+      "arcana": "Fortune",
+      "slug": "lakshmi",
+      "image": "/images/p3r/personas/lakshmi.webp",
+      "portrait": "persona-images/lakshmi.webp",
+      "portraitGame": "p5r",
+      "portraitBytes": 60426
+    },
+    {
+      "name": "Futsunushi",
+      "level": 74,
+      "arcana": "Magician",
+      "slug": "futsunushi",
+      "image": "/images/p3r/personas/futsunushi.webp",
+      "portrait": "persona-images/futsunushi.webp",
+      "portraitGame": "p5r",
+      "portraitBytes": 39658
+    },
+    {
+      "name": "Odin",
+      "level": 74,
+      "arcana": "Emperor",
+      "slug": "odin",
+      "image": "/images/p3r/personas/odin.webp",
+      "portrait": "persona-images/odin.webp",
+      "portraitGame": "p5r",
+      "portraitBytes": 35428
+    },
+    {
+      "name": "Mara",
+      "level": 75,
+      "arcana": "Tower",
+      "slug": "mara",
+      "image": "/images/p3r/personas/mara.webp",
+      "portrait": "persona-images/mara.webp",
+      "portraitGame": "p5r",
+      "portraitBytes": 39044
+    },
+    {
+      "name": "Scathach",
+      "level": 75,
+      "arcana": "Priestess",
+      "slug": "scathach",
+      "image": "/images/p3r/personas/scathach.webp",
+      "portrait": "persona-images/scathach.webp",
+      "portraitGame": "p5r",
+      "portraitBytes": 32538
+    },
+    {
+      "name": "Abaddon",
+      "level": 76,
+      "arcana": "Devil",
+      "slug": "abaddon",
+      "image": "/images/p3r/personas/abaddon.webp",
+      "portrait": "persona-images/abaddon.webp",
+      "portraitGame": "p5r",
+      "portraitBytes": 35804
+    },
+    {
+      "name": "Saturnus",
+      "level": 76,
+      "arcana": "Star",
+      "slug": "saturnus",
+      "image": "/images/p3r/personas/saturnus.webp",
+      "portrait": "persona-images/saturnus.webp",
+      "portraitGame": "p4g",
+      "portraitBytes": 38798
+    },
+    {
+      "name": "Mother Harlot",
+      "level": 77,
+      "arcana": "Empress",
+      "slug": "mother-harlot",
+      "image": "/images/p3r/personas/mother-harlot.webp",
+      "portrait": "persona-images/mother-harlot.webp",
+      "portraitGame": "p5r",
+      "portraitBytes": 50646
+    },
+    {
+      "name": "Susano-o",
+      "level": 77,
+      "arcana": "Fool",
+      "slug": "susano-o",
+      "image": "/images/p3r/personas/susano-o.webp",
+      "portrait": "persona-images/susano-o.webp",
+      "portraitGame": "p4g",
+      "portraitBytes": 47562
+    },
+    {
+      "name": "Thanatos",
+      "level": 78,
+      "arcana": "Death",
+      "slug": "thanatos",
+      "image": "/images/p3r/personas/thanatos.webp",
+      "portrait": "persona-images/thanatos.webp",
+      "portraitGame": "p5r",
+      "portraitBytes": 14838
+    },
+    {
+      "name": "Vishnu",
+      "level": 78,
+      "arcana": "Sun",
+      "slug": "vishnu",
+      "image": "/images/p3r/personas/vishnu.webp",
+      "portrait": "persona-images/vishnu.webp",
+      "portraitGame": "p5r",
+      "portraitBytes": 42032
+    },
+    {
+      "name": "Masakado",
+      "level": 79,
+      "arcana": "Tower",
+      "slug": "masakado",
+      "image": "/images/p3r/personas/masakado.webp",
+      "portrait": "persona-images/masakado.webp",
+      "portraitGame": "p4g",
+      "portraitBytes": 45726
+    },
+    {
+      "name": "Sandalphon",
+      "level": 80,
+      "arcana": "Moon",
+      "slug": "sandalphon",
+      "image": "/images/p3r/personas/sandalphon.webp",
+      "portrait": "persona-images/sandalphon.webp",
+      "portraitGame": "p5r",
+      "portraitBytes": 48742
+    },
+    {
+      "name": "Beelzebub",
+      "level": 81,
+      "arcana": "Devil",
+      "slug": "beelzebub",
+      "image": "/images/p3r/personas/beelzebub.webp",
+      "portrait": "persona-images/beelzebub.webp",
+      "portraitGame": "p5r",
+      "portraitBytes": 55446
+    },
+    {
+      "name": "Satan",
+      "level": 82,
+      "arcana": "Judgement",
+      "slug": "satan",
+      "image": "/images/p3r/personas/satan.webp",
+      "portrait": "persona-images/satan.webp",
+      "portraitGame": "p5r",
+      "portraitBytes": 60670
+    },
+    {
+      "name": "Shiva",
+      "level": 82,
+      "arcana": "Tower",
+      "slug": "shiva",
+      "image": "/images/p3r/personas/shiva.webp",
+      "portrait": "persona-images/shiva.webp",
+      "portraitGame": "p5r",
+      "portraitBytes": 54982
+    },
+    {
+      "name": "Alilat",
+      "level": 84,
+      "arcana": "Empress",
+      "slug": "alilat",
+      "image": "/images/p3r/personas/alilat.webp",
+      "portrait": "persona-images/alilat.webp",
+      "portraitGame": "p5r",
+      "portraitBytes": 86944
+    },
+    {
+      "name": "Asura",
+      "level": 85,
+      "arcana": "Sun",
+      "slug": "asura",
+      "image": "/images/p3r/personas/asura.webp",
+      "portrait": "persona-images/asura.webp",
+      "portraitGame": "p5r",
+      "portraitBytes": 49118
+    },
+    {
+      "name": "Chi You",
+      "level": 86,
+      "arcana": "Tower",
+      "slug": "chi-you",
+      "image": "/images/p3r/personas/chi-you.webp",
+      "portrait": "persona-images/chi-you.webp",
+      "portraitGame": "p5r",
+      "portraitBytes": 63528
+    },
+    {
+      "name": "Metatron",
+      "level": 87,
+      "arcana": "Aeon",
+      "slug": "metatron",
+      "image": "/images/p3r/personas/metatron.webp",
+      "portrait": "persona-images/metatron.webp",
+      "portraitGame": "p5r",
+      "portraitBytes": 73756
+    },
+    {
+      "name": "Helel",
+      "level": 88,
+      "arcana": "Star",
+      "slug": "helel",
+      "image": "/images/p3r/personas/helel.webp",
+      "portrait": "persona-images/helel.webp",
+      "portraitGame": "p4g",
+      "portraitBytes": 58400
+    },
+    {
+      "name": "Lucifer",
+      "level": 89,
+      "arcana": "Judgement",
+      "slug": "lucifer",
+      "image": "/images/p3r/personas/lucifer.webp",
+      "portrait": "persona-images/lucifer.webp",
+      "portraitGame": "p5r",
+      "portraitBytes": 39160
+    },
+    {
+      "name": "Satanael",
+      "level": 89,
+      "arcana": "Fool",
+      "slug": "satanael",
+      "image": "/images/p3r/personas/satanael.webp",
+      "portrait": "persona-images/satanael.webp",
+      "portraitGame": "p5r",
+      "portraitBytes": 44924
+    },
+    {
+      "name": "Messiah",
+      "level": 91,
+      "arcana": "Judgement",
+      "slug": "messiah",
+      "image": "/images/p3r/personas/messiah.webp",
+      "portrait": "persona-images/messiah.webp",
+      "portraitGame": "p5r",
+      "portraitBytes": 49152
+    },
+    {
+      "name": "Orpheus Telos",
+      "level": 91,
+      "arcana": "Fool",
+      "slug": "orpheus-telos",
+      "image": "/images/p3r/personas/orpheus-telos.webp",
+      "portrait": "",
+      "portraitGame": "",
+      "portraitBytes": 0
+    }
+  ]
+}
