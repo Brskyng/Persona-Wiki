@@ -15,6 +15,17 @@
   let musicEnabled = true;
   backgroundMusic.volume = 0.4;
 
+  try {
+    const savedPreference = localStorage.getItem("persona-wiki:music-enabled");
+    if (savedPreference === "true") musicEnabled = true;
+    if (savedPreference === "false") musicEnabled = false;
+    if (savedPreference !== null && savedPreference !== "true" && savedPreference !== "false") {
+      console.error("Préférence de musique enregistrée invalide.");
+    }
+  } catch (error) {
+    console.error("Impossible de lire la préférence de musique.", error);
+  }
+
   const musicStarted = () => {
     if (!musicEnabled) {
       backgroundMusic.pause();
