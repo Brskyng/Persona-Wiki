@@ -1,18 +1,20 @@
 /* Equip page: builds on items-page.css */
 
+.eq-grid {
+  display: grid;
+  gap: 18px;
+  margin: 0 0 18px;
+}
+
 .eq-profile {
   display: grid;
   grid-template-columns: minmax(0, 1fr) minmax(220px, 300px);
   gap: 18px;
-  margin: 0 0 18px;
+  margin: 0;
   padding: 16px 18px;
   border: 1px solid rgba(109, 241, 255, .4);
   border-left: 4px solid #6df1ff;
   background: rgba(0, 12, 57, .52);
-}
-
-.eq-profile:empty {
-  display: none;
 }
 
 .eq-profile-alias {
@@ -63,19 +65,6 @@
   margin: 0;
   color: #fff;
   font-weight: 700;
-}
-
-.eq-tag {
-  display: inline-block;
-  margin: 5px 6px 0 0;
-  padding: 2px 6px;
-  border: 1px solid #ff3d77;
-  background: #ff3d77;
-  color: #fff;
-  font-size: 9px;
-  font-weight: 900;
-  letter-spacing: .1em;
-  text-transform: uppercase;
 }
 
 .items-footer {
