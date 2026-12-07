@@ -31,7 +31,7 @@ La page d’accueil du wiki est `index.html`, à la racine. GitHub Pages publie 
 | Personas | `wiki/personas.html` | Compendium des 194 Personas avec portraits |
 | Fiche Persona | `wiki/persona-detail.html` | Fiche détaillée de chaque Persona (statistiques, affinités, compétences) |
 | Compétences | `wiki/skills.html` | Catalogue des 385 compétences de Persona 3 Reload |
-| Objets | `wiki/items.html` | En préparation |
+| Objets | `wiki/items.html` | Liste complète des objets de Persona 3 Reload (consommables, cartes de compétence, matériaux, objets clés, équipement) |
 | Équipement | `wiki/equipment.html` | En préparation |
 | Statistiques | `wiki/stats.html` | En préparation |
 | Requêtes | `wiki/requests.html` | En préparation |
@@ -45,6 +45,7 @@ La page d’accueil du wiki est `index.html`, à la racine. GitHub Pages publie 
 - **Navigation** : chaque entrée de l’accueil ouvre sa rubrique du wiki (`wiki-navigation.js`).
 - **Compendium des Personas** avec une fiche dédiée pour chacune.
 - **Catalogue des compétences** présenté dans le style du jeu.
+- **Liste des objets** par catégorie, avec recherche et tri.
 - **Musique et effets sonores** activables, avec mémorisation des choix pendant la session (`entry-persistence.js`).
 
 ## Contenu du projet
@@ -64,6 +65,7 @@ La page d’accueil du wiki est `index.html`, à la racine. GitHub Pages publie 
 | `wiki/persona-images/` | Portraits des Personas (WebP) |
 | `wiki/personas-data.json`, `wiki/persona-details-data.json` | Données du compendium et détails des fiches |
 | `wiki/skills-data.json` | Données des compétences |
+| `wiki/items-data.json` | Données des objets |
 | `wiki/wiki-page.css` | Style commun des pages du wiki |
 | `legacy-home/` | Ancienne version de la page d’accueil |
 | `README.md` | Présentation du projet |
@@ -101,8 +103,10 @@ Persona Site/
 │   ├── persona-details-data.json
 │   ├── skills.html
 │   ├── skills-data.json
+│   ├── items.html
+│   ├── items-data.json
 │   ├── wiki-page.css
-│   └── items.html, equipment.html, stats.html, requests.html,
+│   └── equipment.html, stats.html, requests.html,
 │       social-links.html, calendar.html, settings.html
 └── README.md
 ```
@@ -112,6 +116,7 @@ Persona Site/
 - **Brskyng**
 - **Malefikosse**
 - Données des compétences : [Megaten Fusion Tool](https://aqiu384.github.io/megaten-fusion-tool/p3r/skills)
+- Données des objets : [Megami Tensei Wiki](https://megamitensei.fandom.com/wiki/List_of_Persona_3_Reload_Items) (Fandom, CC BY-SA)
 
 ---
 
