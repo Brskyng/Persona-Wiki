@@ -12,30 +12,60 @@
 
 ## A propos
 
-Ce projet est un site wiki sur la franchise **Persona**, créé avec HTML, CSS et JavaScript. Il présente les jeux de la série, leurs personnages, les Personas et les éléments principaux de leur univers.
+Ce projet est un wiki sur la franchise **Persona**, créé avec HTML, CSS et JavaScript. Il présente les jeux de la série, leurs personnages, les Personas, leurs compétences et les éléments principaux de leur univers.
 
-L’interface s’inspire du style graphique de **Persona 3 Reload**.
+Pour l’ambiance, l’interface reprend le style graphique de **Persona 3 Reload** : la page d’accueil s’inspire du menu du jeu et chaque entrée mène à une rubrique du wiki.
 
-## Voir le site
+## Voir le wiki
 
-[**Ouvrir le menu Pause Persona 3 Reload**](https://brskyng.github.io/Persona-Wiki/)
+[**Ouvrir le Wiki Persona**](https://brskyng.github.io/Persona-Wiki/)
 
 ## Publication sur GitHub Pages
 
-La page d’accueil est le menu Pause Persona 3 Reload, servi depuis `index.html` à la racine. GitHub Pages publie la branche `main` depuis la racine (`/`). La version précédente du menu reste accessible dans `pause-menu/`.
+La page d’accueil du wiki est `index.html`, à la racine. GitHub Pages publie la branche `main` depuis la racine (`/`). Une ancienne version de l’accueil est conservée dans `legacy-home/`.
+
+## Rubriques du wiki
+
+| Rubrique | Page | Contenu |
+| --- | --- | --- |
+| Personas | `wiki/personas.html` | Compendium des 194 Personas avec portraits |
+| Fiche Persona | `wiki/persona-detail.html` | Fiche détaillée de chaque Persona (statistiques, affinités, compétences) |
+| Compétences | `wiki/skills.html` | Catalogue des 385 compétences de Persona 3 Reload |
+| Objets | `wiki/items.html` | En préparation |
+| Équipement | `wiki/equipment.html` | En préparation |
+| Statistiques | `wiki/stats.html` | En préparation |
+| Requêtes | `wiki/requests.html` | En préparation |
+| Social Links | `wiki/social-links.html` | En préparation |
+| Calendrier | `wiki/calendar.html` | En préparation |
+| Paramètres | `wiki/settings.html` | En préparation |
+
+## Fonctionnalités
+
+- **Page d’accueil animée** dans le style de Persona 3 Reload, avec fond vidéo (`MakotoWallPaper.mp4`).
+- **Navigation** : chaque entrée de l’accueil ouvre sa rubrique du wiki (`wiki-navigation.js`).
+- **Compendium des Personas** avec une fiche dédiée pour chacune.
+- **Catalogue des compétences** présenté dans le style du jeu.
+- **Musique et effets sonores** activables, avec mémorisation des choix pendant la session (`entry-persistence.js`).
 
 ## Contenu du projet
 
 | Element | Description |
 | --- | --- |
-| `index.html` | Menu Pause Persona 3 Reload |
-| `_app/`, `fonts/`, `background.mp4` | Ressources visuelles du menu |
+| `index.html` | Page d’accueil du wiki |
+| `_app/`, `fonts/`, `background.mp4` | Ressources visuelles de l’accueil |
+| `MakotoWallPaper.mp4`, `wallpaper.css` | Fond vidéo de l’accueil et des rubriques |
 | `sfx/navigation.wav` | Son de navigation au survol et avec les flèches |
-| `background-music.js`, `category-hover.js` | Relient les toggles du menu à la musique et aux effets sonores |
+| `background-music.js`, `category-hover.js` | Relient les toggles de l’accueil à la musique et aux effets sonores |
 | `color-your-night.mp3` | Musique de fond (bouton d’activation si l’autoplay est bloqué) |
-| `sections/persona.html` | Catalogue des 194 Personas |
-| `sections/persona-detail.html`, `sections/persona-detail-page.js` | Fiche locale dynamique pour chaque Persona |
-| `sections/personas-data.json`, `sections/persona-details-data.json` | Données du catalogue et détails des profils |
+| `entry-persistence.js`, `entry-persistence.css` | Mémorisent l’entrée sur le site et les préférences son pendant la session |
+| `wiki-navigation.js` | Relie les entrées de l’accueil aux pages de `wiki/` |
+| `branding.js` | Affiche les crédits du site |
+| `wiki/` | Pages des rubriques du wiki (voir le tableau ci-dessus) |
+| `wiki/persona-images/` | Portraits des Personas (WebP) |
+| `wiki/personas-data.json`, `wiki/persona-details-data.json` | Données du compendium et détails des fiches |
+| `wiki/skills-data.json` | Données des compétences |
+| `wiki/wiki-page.css` | Style commun des pages du wiki |
+| `legacy-home/` | Ancienne version de la page d’accueil |
 | `README.md` | Présentation du projet |
 
 ## Technologies
@@ -47,20 +77,33 @@ La page d’accueil est le menu Pause Persona 3 Reload, servi depuis `index.html
 ## Structure
 
 ```text
-Site Internet/
+Persona Site/
 ├── index.html
 ├── background.mp4
+├── MakotoWallPaper.mp4
 ├── color-your-night.mp3
 ├── background-music.js
 ├── category-hover.js
+├── entry-persistence.js
+├── wiki-navigation.js
+├── branding.js
+├── wallpaper.css
 ├── sfx/
 │   └── navigation.wav
 ├── _app/
 ├── fonts/
-├── sections/
-│   ├── persona.html
+├── legacy-home/
+├── wiki/
+│   ├── personas.html
 │   ├── persona-detail.html
-│   └── persona-details-data.json
+│   ├── persona-images/
+│   ├── personas-data.json
+│   ├── persona-details-data.json
+│   ├── skills.html
+│   ├── skills-data.json
+│   ├── wiki-page.css
+│   └── items.html, equipment.html, stats.html, requests.html,
+│       social-links.html, calendar.html, settings.html
 └── README.md
 ```
 
@@ -68,6 +111,7 @@ Site Internet/
 
 - **Brskyng**
 - **Malefikosse**
+- Données des compétences : [Megaten Fusion Tool](https://aqiu384.github.io/megaten-fusion-tool/p3r/skills)
 
 ---
 
