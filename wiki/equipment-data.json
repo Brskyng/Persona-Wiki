@@ -1,0 +1,59 @@
+{
+  "source": "https://megamitensei.fandom.com/wiki/List_of_Persona_3_Characters",
+  "characters": [
+    {
+      "id": "makoto",
+      "name": "Makoto Yuki",
+      "image": "character-images/makoto.webp",
+      "bio": "A second-year transfer student at Gekkoukan High. He holds the Wild Card, which lets him carry several Personas and swap between them, and he leads SEES in Tartarus."
+    },
+    {
+      "id": "yukari",
+      "name": "Yukari Takeba",
+      "image": "character-images/yukari.webp",
+      "bio": "A cheerful classmate and one of the first SEES members you meet. Behind her easygoing attitude, she keeps a painful family past to herself."
+    },
+    {
+      "id": "junpei",
+      "name": "Junpei Iori",
+      "image": "character-images/junpei.webp",
+      "bio": "The class clown and Makoto's closest friend. He jumps into the fight against Shadows eager to prove he can be a hero."
+    },
+    {
+      "id": "akihiko",
+      "name": "Akihiko Sanada",
+      "image": "character-images/akihiko.webp",
+      "bio": "A third-year student and captain of the boxing team. One of the founders of SEES, he is always chasing a stronger opponent."
+    },
+    {
+      "id": "mitsuru",
+      "name": "Mitsuru Kirijo",
+      "image": "character-images/mitsuru.webp",
+      "bio": "The student council president and heiress of the Kirijo Group. She led SEES before Makoto arrived and carries the weight of her family's past."
+    },
+    {
+      "id": "ken",
+      "name": "Ken Amada",
+      "image": "character-images/ken.webp",
+      "bio": "An elementary school student who acts far older than his age. He joins SEES with a quiet resolve tied to the loss of his mother."
+    },
+    {
+      "id": "koromaru",
+      "name": "Koromaru",
+      "image": "character-images/koromaru.webp",
+      "bio": "A loyal Shiba Inu who keeps watch over Naganaki Shrine. He can summon a Persona and fights alongside SEES, a knife held in his mouth."
+    },
+    {
+      "id": "aigis",
+      "name": "Aigis",
+      "image": "character-images/aigis.webp",
+      "bio": "An android built by the Kirijo Group to fight Shadows, first met on Yakushima. She insists that staying by Makoto's side is her top priority."
+    },
+    {
+      "id": "shinjiro",
+      "name": "Shinjiro Aragaki",
+      "image": "character-images/shinjiro.webp",
+      "bio": "A former SEES member who co-founded the group with Akihiko and Mitsuru. Gruff on the outside, he cares about his friends more than he admits."
+    }
+  ]
+}
