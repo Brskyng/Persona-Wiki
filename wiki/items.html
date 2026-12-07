@@ -3,19 +3,57 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#031f64">
   <title>Items | Wiki Persona</title>
   <link rel="stylesheet" href="wiki-page.css">
+  <link rel="stylesheet" href="items-page.css">
+  <script src="items-page.js" defer></script>
 </head>
 <body>
   <video class="wallpaper-video" autoplay muted loop playsinline preload="auto" aria-hidden="true">
     <source src="../MakotoWallPaper.mp4" type="video/mp4">
   </video>
-  <main>
-    <section class="page-card" data-number="02">
-      <p class="eyebrow">Wiki Persona / 02</p>
-      <h1>Items</h1>
-      <p class="description">Browse your inventory and select an item to use on a party member.</p>
-      <a class="back-link" href="../index.html"><span aria-hidden="true">←</span> Back to home</a>
+  <main class="items-main">
+    <section class="items-panel" aria-labelledby="items-title">
+      <header class="items-header">
+        <div>
+          <p class="eyebrow">Wiki Persona / 02</p>
+          <h1 id="items-title">Items</h1>
+          <p class="items-description">Every item of Persona 3 Reload: consumables, skill cards, materials, key items and equipment, with prices and locations.</p>
+        </div>
+        <a class="back-link" href="../index.html"><span aria-hidden="true">←</span> Back to home</a>
+      </header>
+
+      <div class="item-filter-group">
+        <h2 id="category-label">Category</h2>
+        <div class="item-chips" id="category-chips" role="group" aria-labelledby="category-label"></div>
+      </div>
+
+      <div class="item-filter-group">
+        <h2 id="table-label">Section</h2>
+        <div class="item-chips" id="table-chips" role="group" aria-labelledby="table-label"></div>
+      </div>
+
+      <form class="item-filters" role="search" onsubmit="return false">
+        <label class="filter-field">
+          Search
+          <input id="item-search" type="search" placeholder="Name, effect, location…" autocomplete="off">
+        </label>
+        <button class="reset-button" id="reset-filters" type="button">Reset</button>
+      </form>
+
+      <p class="items-status" id="items-status" role="status" aria-live="polite">Loading items…</p>
+
+      <div class="items-table-wrap">
+        <table class="items-table">
+          <thead><tr id="items-head"></tr></thead>
+          <tbody id="items-rows"></tbody>
+        </table>
+      </div>
+
+      <footer class="items-footer">
+        <a href="https://megamitensei.fandom.com/wiki/List_of_Persona_3_Reload_Items" target="_blank" rel="noopener noreferrer">Data: Megami Tensei Wiki (Fandom, CC BY-SA)</a>
+      </footer>
     </section>
   </main>
 </body>
