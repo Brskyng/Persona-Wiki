@@ -32,7 +32,7 @@ La page d’accueil du wiki est `index.html`, à la racine. GitHub Pages publie 
 | Fiche Persona | `wiki/persona-detail.html` | Fiche détaillée de chaque Persona (statistiques, affinités, compétences) |
 | Compétences | `wiki/skills.html` | Catalogue des 385 compétences de Persona 3 Reload |
 | Objets | `wiki/items.html` | Liste complète des objets de Persona 3 Reload (consommables, cartes de compétence, matériaux, objets clés, équipement) |
-| Équipement | `wiki/equipment.html` | Fiches des 9 membres jouables de SEES et tout leur équipement (armes, armures, chaussures, accessoires, tenues) |
+| Équipement | `wiki/equipment.html` | Fiches des 9 membres jouables de SEES (Persona, type d’arme, doubleurs) |
 | Statistiques | `wiki/stats.html` | En préparation |
 | Requêtes | `wiki/requests.html` | En préparation |
 | Social Links | `wiki/social-links.html` | Les 22 liens sociaux de Persona 3 Reload (déblocage, disponibilités, lieux, récompenses) |
@@ -46,7 +46,7 @@ La page d’accueil du wiki est `index.html`, à la racine. GitHub Pages publie 
 - **Compendium des Personas** avec une fiche dédiée pour chacune.
 - **Catalogue des compétences** présenté dans le style du jeu.
 - **Liste des objets** par catégorie, avec recherche et tri.
-- **Équipement** : fiche de chaque membre jouable de SEES (Persona, type d’arme, doubleurs) et tout l’équipement qu’il peut porter, avec recherche et tri.
+- **Équipement** : fiche de chaque membre jouable de SEES (Persona, type d’arme, doubleurs).
 - **Social Links** : conditions de déblocage, jours et lieux de disponibilité, récompenses du rang max, filtres (romance, automatiques…) et astuces.
 - **Musique et effets sonores** activables, avec mémorisation des choix pendant la session (`entry-persistence.js`).
 
@@ -68,7 +68,7 @@ La page d’accueil du wiki est `index.html`, à la racine. GitHub Pages publie 
 | `wiki/personas-data.json`, `wiki/persona-details-data.json` | Données du compendium et détails des fiches |
 | `wiki/skills-data.json` | Données des compétences |
 | `wiki/items-data.json` | Données des objets |
-| `wiki/equipment-data.json` | Fiches des membres jouables (l’équipement vient de `items-data.json`) |
+| `wiki/equipment-data.json` | Fiches des membres jouables |
 | `wiki/social-links-data.json` | Données des liens sociaux |
 | `wiki/wiki-page.css` | Style commun des pages du wiki |
 | `legacy-home/` | Ancienne version de la page d’accueil |
