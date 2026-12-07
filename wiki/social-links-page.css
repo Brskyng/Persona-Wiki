@@ -1,0 +1,101 @@
+/* Social Links page: builds on items-page.css */
+
+.sl-tips {
+  margin: 0 0 14px;
+  border: 1px solid rgba(255, 61, 119, .4);
+  background: rgba(0, 12, 57, .52);
+}
+
+.sl-tips summary {
+  padding: 12px 14px;
+  color: #ff3d77;
+  cursor: pointer;
+  font-size: 11px;
+  font-weight: 900;
+  letter-spacing: .14em;
+  text-transform: uppercase;
+}
+
+.sl-tips summary:hover,
+.sl-tips summary:focus-visible {
+  color: #fff;
+  outline: none;
+}
+
+.sl-tips ul {
+  display: grid;
+  gap: 6px;
+  margin: 0;
+  padding: 0 18px 14px 32px;
+  color: rgba(255, 255, 255, .86);
+  font-size: 13px;
+  line-height: 1.5;
+}
+
+.sl-tips li::marker {
+  color: #6df1ff;
+}
+
+.sl-table {
+  min-width: 1180px;
+}
+
+.sl-table td:first-child {
+  min-width: 56px;
+  color: #6df1ff;
+  font-weight: 900;
+  text-align: center;
+}
+
+.sl-table td.sl-arcana {
+  min-width: 110px;
+  color: #fff;
+  font-weight: 800;
+}
+
+.sl-table td.sl-person {
+  min-width: 170px;
+  color: #fff;
+  font-weight: 800;
+}
+
+.sl-table td.sl-start {
+  white-space: nowrap;
+}
+
+.sl-note {
+  display: block;
+  margin-top: 6px;
+  color: rgba(255, 255, 255, .62);
+  font-size: 12px;
+}
+
+.sl-tag {
+  display: inline-block;
+  margin: 5px 6px 0 0;
+  padding: 2px 6px;
+  border: 1px solid #6df1ff;
+  color: #6df1ff;
+  font-size: 9px;
+  font-weight: 900;
+  letter-spacing: .1em;
+  text-transform: uppercase;
+}
+
+.sl-tag.is-romance {
+  border-color: #ff3d77;
+  background: #ff3d77;
+  color: #fff;
+}
+
+.sl-reward-ultimate {
+  display: block;
+  color: #fff;
+  font-weight: 800;
+}
+
+.sl-reward-memento {
+  display: block;
+  color: rgba(255, 255, 255, .68);
+  font-size: 12px;
+}
