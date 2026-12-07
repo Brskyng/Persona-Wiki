@@ -1540,7 +1540,7 @@ function Rn(t, n) {
   var e = Qt();
   te("12qhfyh", (i) => {
     Xt(() => {
-      Yt.title = "Persona 3 Reload Pause Menu";
+      Yt.title = "Wiki Persona";
     });
   });
   var o = Kt(e);

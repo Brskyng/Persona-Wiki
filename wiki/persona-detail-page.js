@@ -268,7 +268,7 @@
 
   function renderProfile(persona, profile, personasBySlug) {
     nameHeading.textContent = profile.name;
-    document.title = `${profile.name} | Persona 3 Reload`;
+    document.title = `${profile.name} | Wiki Persona`;
     content.replaceChildren(renderHero(persona, profile));
 
     const sections = [
