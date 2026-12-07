@@ -1,0 +1,169 @@
+{
+  "source": "https://megamitensei.fandom.com/wiki/Social_Link",
+  "game": "Persona 3 Reload",
+  "links": [
+    {
+      "number": 0, "numeral": "0", "arcana": "Fool", "person": "SEES",
+      "start": "Apr 18", "requirement": "Automatic, after the first Full Moon boss.", "type": "automatic",
+      "availability": "Story events only", "location": "—",
+      "memento": "", "ultimate": "Susano-o", "romance": false,
+      "note": "Ranks up through the story. Maxes on Dec 31, then becomes the Judgement link."
+    },
+    {
+      "number": 1, "numeral": "I", "arcana": "Magician", "person": "Kenji Tomochika",
+      "start": "Apr 22", "requirement": "Automatic.", "type": "automatic",
+      "availability": "Tue, Thu, Fri · Daytime", "location": "Classroom 2F, Gekkoukan High",
+      "memento": "Handmade Choker", "ultimate": "Futsunushi", "romance": false,
+      "note": "Rank 3 is needed for the Moon and Sun links."
+    },
+    {
+      "number": 2, "numeral": "II", "arcana": "Priestess", "person": "Fuuka Yamagishi",
+      "start": "Jun 19", "requirement": "Max Courage (Badass) and Fortune rank 1.", "type": "requirement",
+      "availability": "Mon, Fri, Sat · Daytime", "location": "Outside the 2F restroom, Gekkoukan High",
+      "memento": "Fuuka's Headphones", "ultimate": "Scathach", "romance": true,
+      "note": "Christmas gift: Fuuka's Cookie."
+    },
+    {
+      "number": 3, "numeral": "III", "arcana": "Empress", "person": "Mitsuru Kirijo",
+      "start": "Nov 21", "requirement": "Max Academics (Genius), after the Kyoto trip.", "type": "requirement",
+      "availability": "Tue, Wed, Thu, Sat · Daytime", "location": "Near the Faculty Office, 1F, Gekkoukan High",
+      "memento": "Motorcycle Key", "ultimate": "Alilat", "romance": true,
+      "note": "Can still be ranked in the week before final exams. Christmas gift: Champagne."
+    },
+    {
+      "number": 4, "numeral": "IV", "arcana": "Emperor", "person": "Hidetoshi Odagiri",
+      "start": "Apr 27", "requirement": "Join the Student Council (Mitsuru signs you up).", "type": "free",
+      "availability": "Mon, Wed, Fri · Daytime", "location": "Student Council Room, Gekkoukan High",
+      "memento": "Cheap Lighter", "ultimate": "Odin", "romance": false,
+      "note": "Also available on Tuesdays and Thursdays after Jan 25."
+    },
+    {
+      "number": 5, "numeral": "V", "arcana": "Hierophant", "person": "Bunkichi & Mitsuko Kitamura",
+      "start": "Apr 25", "requirement": "Bring them a Persimmon Leaf from the tree in the school's 1F corridor.", "type": "free",
+      "availability": "Tue – Sun · Daytime", "location": "Bookworms Used Books, Iwatodai Strip Mall",
+      "memento": "Persimmon Fruit", "ultimate": "Kohryu", "romance": false,
+      "note": "Rank 3 is needed for the Temperance link."
+    },
+    {
+      "number": 6, "numeral": "VI", "arcana": "Lovers", "person": "Yukari Takeba",
+      "start": "Jul 25", "requirement": "Max Charm (Charismatic), after the Yakushima trip.", "type": "requirement",
+      "availability": "Mon, Wed, Thu, Sat · Daytime", "location": "Classroom 2F, Gekkoukan High",
+      "memento": "Yukari's Strap", "ultimate": "Cybele", "romance": true,
+      "note": "Christmas gift: Chocolate Cake."
+    },
+    {
+      "number": 7, "numeral": "VII", "arcana": "Chariot", "person": "Kazushi Miyamoto",
+      "start": "Apr 23", "requirement": "Join the Track Team.", "type": "free",
+      "availability": "Mon, Tue, Thu, Fri · Daytime", "location": "Classroom 1F, Gekkoukan High",
+      "memento": "Sports Tape", "ultimate": "Thor", "romance": false,
+      "note": "Starts automatically on May 28 if you haven't joined yet. Leads to the Strength link."
+    },
+    {
+      "number": 8, "numeral": "VIII", "arcana": "Justice", "person": "Chihiro Fushimi",
+      "start": "May 7", "requirement": "Emperor link started, then talk to her on four different days.", "type": "requirement",
+      "availability": "Tue, Thu, Sat · Daytime", "location": "Near the Student Council Room, Gekkoukan High",
+      "memento": "Manga", "ultimate": "Melchizedek", "romance": true,
+      "note": "Christmas gift: Handmade Keychain."
+    },
+    {
+      "number": 9, "numeral": "IX", "arcana": "Hermit", "person": "Maya (Isako Toriumi)",
+      "start": "Apr 29", "requirement": "Get the online game from Junpei after the dorm's power comes back.", "type": "free",
+      "availability": "Sun & some holidays · Daytime", "location": "Laptop in your dorm room (online game)",
+      "memento": "Screenshot Data", "ultimate": "Arahabaki", "romance": false,
+      "note": "In Reload a session only uses the daytime slot. Rank 4 is needed for the Devil link."
+    },
+    {
+      "number": 10, "numeral": "X", "arcana": "Fortune", "person": "Keisuke Hiraga",
+      "start": "Jun 17", "requirement": "Join the Art Club.", "type": "free",
+      "availability": "Tue, Wed, Thu · Daytime", "location": "Outside the Art Club, Gekkoukan High",
+      "memento": "Award Letter", "ultimate": "Lakshmi", "romance": false,
+      "note": "Rank 1 is needed for the Priestess link."
+    },
+    {
+      "number": 11, "numeral": "XI", "arcana": "Strength", "person": "Yuko Nishiwaki",
+      "start": "Apr 24", "requirement": "Chariot rank 1, then offer to walk her home.", "type": "requirement",
+      "availability": "Wed, Sat · Daytime", "location": "Outside Classroom 2F, Gekkoukan High",
+      "memento": "Kids' Letter", "ultimate": "Atavaka", "romance": true,
+      "note": "Rank 4 leads to the Tower link. Christmas gift: Medicated Patch."
+    },
+    {
+      "number": 12, "numeral": "XII", "arcana": "Hanged Man", "person": "Maiko Oohashi",
+      "start": "May 6", "requirement": "Give her a Mad Bull (¥120) and Weird Takoyaki (¥400); the link starts on a later visit.", "type": "requirement",
+      "availability": "Mon, Wed, Sat · Daytime", "location": "Playground, Naganaki Shrine",
+      "memento": "Bead Ring", "ultimate": "Attis", "romance": false,
+      "note": "Mad Bull is sold in the dorm or at Iwatodai Station; the takoyaki at Octopia. Rank 3 introduces Akinari (Sun)."
+    },
+    {
+      "number": 13, "numeral": "XIII", "arcana": "Death", "person": "Pharos",
+      "start": "Jun 12", "requirement": "Automatic.", "type": "automatic",
+      "availability": "Story events only", "location": "—",
+      "memento": "", "ultimate": "Thanatos", "romance": false,
+      "note": "Ranks up through the story and maxes on Nov 4."
+    },
+    {
+      "number": 14, "numeral": "XIV", "arcana": "Temperance", "person": "Bebe (André Laurent Jean Geraux)",
+      "start": "May 29", "requirement": "Academics rank 2 and Hierophant rank 3; read the note on the Home Ec door.", "type": "requirement",
+      "availability": "Tue, Wed, Fri · Daytime", "location": "Home Economics Room / outside Classroom 2F",
+      "memento": "Money Pouch", "ultimate": "Yurlungur", "romance": false,
+      "note": "Not available on holidays or during exams."
+    },
+    {
+      "number": 15, "numeral": "XV", "arcana": "Devil", "person": "President Tanaka",
+      "start": "Jun 23", "requirement": "Charm rank 4, Hermit rank 4, and ¥40,000 over three days.", "type": "requirement",
+      "availability": "Tue, Sat · Evening", "location": "Paulownia Mall",
+      "memento": "Thank-you Letter", "ultimate": "Beelzebub", "romance": false,
+      "note": "Ranks up whatever you answer, and needs no matching Persona."
+    },
+    {
+      "number": 16, "numeral": "XVI", "arcana": "Tower", "person": "Mutatsu",
+      "start": "May 28", "requirement": "Strength rank 4 and Courage rank 2.", "type": "requirement",
+      "availability": "Thu, Fri, Sat, Sun · Evening", "location": "Club Escapade, Paulownia Mall",
+      "memento": "Reserve Tag", "ultimate": "Chi You", "romance": false,
+      "note": "Yuko tells you about the monk once her link reaches rank 4."
+    },
+    {
+      "number": 17, "numeral": "XVII", "arcana": "Star", "person": "Mamoru Hayase",
+      "start": "Aug 3", "requirement": "Courage rank 4 (Tough).", "type": "requirement",
+      "availability": "Wed, Fri, Sun · Daytime", "location": "Bench across from the bookstore, Iwatodai Strip Mall",
+      "memento": "Car Key", "ultimate": "Helel", "romance": false,
+      "note": ""
+    },
+    {
+      "number": 18, "numeral": "XVIII", "arcana": "Moon", "person": "Nozomi Suemitsu",
+      "start": "May 29", "requirement": "Magician rank 3 and Charm rank 4; Kenji tells you about him.", "type": "requirement",
+      "availability": "Mon – Sat · Daytime", "location": "Paulownia Mall",
+      "memento": "Gourmet License", "ultimate": "Sandalphon", "romance": false,
+      "note": "Also available during school holidays."
+    },
+    {
+      "number": 19, "numeral": "XIX", "arcana": "Sun", "person": "Akinari Kamiki",
+      "start": "Aug 9", "requirement": "Academics rank 4 and Hanged Man rank 3; find his pen with Koromaru's help.", "type": "requirement",
+      "availability": "Sun · Daytime", "location": "Naganaki Shrine",
+      "memento": "Worn Notebook", "ultimate": "Asura", "romance": false,
+      "note": "Koromaru brings you the pen after he joins SEES on Aug 8."
+    },
+    {
+      "number": 20, "numeral": "XX", "arcana": "Judgement", "person": "Nyx Annihilation Team",
+      "start": "Dec 31", "requirement": "Automatic, once the Fool link is maxed.", "type": "automatic",
+      "availability": "Story events only", "location": "Tartarus (final block)",
+      "memento": "", "ultimate": "Messiah", "romance": false,
+      "note": "Ranks up while climbing the last block of Tartarus and can be maxed in a day."
+    },
+    {
+      "number": 21, "numeral": "—", "arcana": "Aeon", "person": "Aigis",
+      "start": "Jan 8", "requirement": "None, after winter break.", "type": "free",
+      "availability": "Mon – Sat · Daytime", "location": "Classroom 2F, Gekkoukan High",
+      "memento": "Charred Screw", "ultimate": "Metatron", "romance": true,
+      "note": "Cannot be ranked on days off from school."
+    }
+  ],
+  "tips": [
+    "Carry a Persona of the same Arcana to earn about 1.5× more points with that link.",
+    "Ranking first in your class gives a 1.5× bonus with your classmates; making the top 10 gives 1.2×.",
+    "Max Charm gives an extra 1.5× bonus.",
+    "In Reload, links never break. Some can reverse if you neglect them, and you can always fix them.",
+    "Romance options can be kept platonic, so you can max every link without picking a partner.",
+    "From Nov 11, the Dating Site Note helps you see who is free to hang out.",
+    "On Christmas Eve, your partner gives you a gift: Fuuka's Cookie, Champagne (Mitsuru), Chocolate Cake (Yukari), Handmade Keychain (Chihiro) or Medicated Patch (Yuko)."
+  ]
+}

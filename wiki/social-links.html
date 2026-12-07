@@ -3,19 +3,58 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#031f64">
   <title>Social Links | Wiki Persona</title>
   <link rel="stylesheet" href="wiki-page.css">
+  <link rel="stylesheet" href="items-page.css">
+  <link rel="stylesheet" href="social-links-page.css">
+  <script src="social-links-page.js" defer></script>
 </head>
 <body>
   <video class="wallpaper-video" autoplay muted loop playsinline preload="auto" aria-hidden="true">
     <source src="../MakotoWallPaper.mp4" type="video/mp4">
   </video>
-  <main>
-    <section class="page-card" data-number="07">
-      <p class="eyebrow">Wiki Persona / 07</p>
-      <h1>Social Link</h1>
-      <p class="description">See the people you've met and follow the bonds you've built throughout the year.</p>
-      <a class="back-link" href="../index.html"><span aria-hidden="true">←</span> Back to home</a>
+  <main class="items-main">
+    <section class="items-panel" aria-labelledby="sl-title">
+      <header class="items-header">
+        <div>
+          <p class="eyebrow">Wiki Persona / 07</p>
+          <h1 id="sl-title">Social Link</h1>
+          <p class="items-description">See the people you've met and follow the bonds you've built throughout the year. All 22 Social Links of Persona 3 Reload, with how to unlock them, when and where to find each person, and their max-rank rewards.</p>
+        </div>
+        <a class="back-link" href="../index.html"><span aria-hidden="true">←</span> Back to home</a>
+      </header>
+
+      <div class="item-filter-group">
+        <h2 id="type-label">Show</h2>
+        <div class="item-chips" id="type-chips" role="group" aria-labelledby="type-label"></div>
+      </div>
+
+      <form class="item-filters" role="search" onsubmit="return false">
+        <label class="filter-field">
+          Search
+          <input id="sl-search" type="search" placeholder="Name, arcana, location…" autocomplete="off">
+        </label>
+        <button class="reset-button" id="reset-filters" type="button">Reset</button>
+      </form>
+
+      <details class="sl-tips">
+        <summary>Tips for ranking up faster</summary>
+        <ul id="sl-tips-list"></ul>
+      </details>
+
+      <p class="items-status" id="sl-status" role="status" aria-live="polite">Loading social links…</p>
+
+      <div class="items-table-wrap">
+        <table class="items-table sl-table">
+          <thead><tr id="sl-head"></tr></thead>
+          <tbody id="sl-rows"></tbody>
+        </table>
+      </div>
+
+      <footer class="items-footer">
+        <a href="https://megamitensei.fandom.com/wiki/Social_Link" target="_blank" rel="noopener noreferrer">Data: Megami Tensei Wiki (Fandom, CC BY-SA)</a>
+      </footer>
     </section>
   </main>
 </body>

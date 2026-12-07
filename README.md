@@ -35,7 +35,7 @@ La page d’accueil du wiki est `index.html`, à la racine. GitHub Pages publie 
 | Équipement | `wiki/equipment.html` | En préparation |
 | Statistiques | `wiki/stats.html` | En préparation |
 | Requêtes | `wiki/requests.html` | En préparation |
-| Social Links | `wiki/social-links.html` | En préparation |
+| Social Links | `wiki/social-links.html` | Les 22 liens sociaux de Persona 3 Reload (déblocage, disponibilités, lieux, récompenses) |
 | Calendrier | `wiki/calendar.html` | En préparation |
 | Paramètres | `wiki/settings.html` | En préparation |
 
@@ -46,6 +46,7 @@ La page d’accueil du wiki est `index.html`, à la racine. GitHub Pages publie 
 - **Compendium des Personas** avec une fiche dédiée pour chacune.
 - **Catalogue des compétences** présenté dans le style du jeu.
 - **Liste des objets** par catégorie, avec recherche et tri.
+- **Social Links** : conditions de déblocage, jours et lieux de disponibilité, récompenses du rang max, filtres (romance, automatiques…) et astuces.
 - **Musique et effets sonores** activables, avec mémorisation des choix pendant la session (`entry-persistence.js`).
 
 ## Contenu du projet
@@ -66,6 +67,7 @@ La page d’accueil du wiki est `index.html`, à la racine. GitHub Pages publie 
 | `wiki/personas-data.json`, `wiki/persona-details-data.json` | Données du compendium et détails des fiches |
 | `wiki/skills-data.json` | Données des compétences |
 | `wiki/items-data.json` | Données des objets |
+| `wiki/social-links-data.json` | Données des liens sociaux |
 | `wiki/wiki-page.css` | Style commun des pages du wiki |
 | `legacy-home/` | Ancienne version de la page d’accueil |
 | `README.md` | Présentation du projet |
@@ -105,9 +107,13 @@ Persona Site/
 │   ├── skills-data.json
 │   ├── items.html
 │   ├── items-data.json
+│   ├── social-links.html
+│   ├── social-links-data.json
+│   ├── social-links-page.css
+│   ├── social-links-page.js
 │   ├── wiki-page.css
 │   └── equipment.html, stats.html, requests.html,
-│       social-links.html, calendar.html, settings.html
+│       calendar.html, settings.html
 └── README.md
 ```
 
@@ -117,6 +123,7 @@ Persona Site/
 - **Malefikosse**
 - Données des compétences : [Megaten Fusion Tool](https://aqiu384.github.io/megaten-fusion-tool/p3r/skills)
 - Données des objets : [Megami Tensei Wiki](https://megamitensei.fandom.com/wiki/List_of_Persona_3_Reload_Items) (Fandom, CC BY-SA)
+- Données des liens sociaux : [Megami Tensei Wiki](https://megamitensei.fandom.com/wiki/Social_Link) (Fandom, CC BY-SA)
 
 ---
 
