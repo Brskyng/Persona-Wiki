@@ -83,6 +83,13 @@
   document.addEventListener("pointerdown", handlePointerDown, true);
   document.addEventListener("keydown", handleKeyDown, true);
 
+  // Clics et touches faits dans une page du wiki (calque <iframe>, voir wiki-navigation.js).
+  window.addEventListener("message", (event) => {
+    if (event.data?.type !== "persona-wiki:gesture") return;
+    if (!(event.source && event.source.parent === window)) return;
+    startBackgroundMusic();
+  });
+
   if (!backgroundMusic.paused) {
     musicStarted();
   } else {

@@ -61,7 +61,8 @@ La page d’accueil du wiki est `index.html`, à la racine. GitHub Pages publie 
 | `background-music.js`, `category-hover.js` | Relient les toggles de l’accueil à la musique et aux effets sonores |
 | `color-your-night.mp3` | Musique de fond (bouton d’activation si l’autoplay est bloqué) |
 | `entry-persistence.js`, `entry-persistence.css` | Mémorisent l’entrée sur le site et les préférences son pendant la session |
-| `wiki-navigation.js` | Relie les entrées de l’accueil aux pages de `wiki/` |
+| `wiki-navigation.js` | Ouvre les pages de `wiki/` dans un calque au-dessus de l’accueil, pour que la musique continue sans coupure |
+| `wiki/wiki-shell.js` | Relie chaque page du wiki à l’accueil (retour, titre, lien direct `index.html?wiki=…`) |
 | `branding.js` | Affiche les crédits du site |
 | `wiki/` | Pages des rubriques du wiki (voir le tableau ci-dessus) |
 | `wiki/persona-images/` | Portraits des Personas (WebP) |
@@ -119,6 +120,7 @@ Persona Site/
 │   ├── equipment-page.js
 │   ├── character-images/
 │   ├── wiki-page.css
+│   ├── wiki-shell.js
 │   └── stats.html, requests.html,
 │       calendar.html, settings.html
 └── README.md
