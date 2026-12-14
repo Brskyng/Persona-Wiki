@@ -1,19 +1,43 @@
-/* Stats page: builds on items-page.css */
+/* Stats page: builds on wiki-page.css + items-page.css */
+
+/* ---- Tips drawer ------------------------------------------------------- */
 
 .st-tips {
-  margin: 0 0 18px;
-  border: 1px solid rgba(255, 61, 119, .4);
-  background: rgba(0, 12, 57, .52);
+  margin: 0 0 20px;
+  border-left: 3px solid var(--p3-pink);
+  background: linear-gradient(90deg, rgba(253, 119, 217, .16), rgba(2, 14, 54, .55) 60%);
 }
 
 .st-tips summary {
-  padding: 12px 14px;
-  color: #ff3d77;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 11px 14px;
+  color: var(--p3-pink);
   cursor: pointer;
-  font-size: 11px;
-  font-weight: 900;
+  font-family: var(--font-label);
+  font-size: 12px;
   letter-spacing: .14em;
+  list-style: none;
   text-transform: uppercase;
+}
+
+.st-tips summary::-webkit-details-marker {
+  display: none;
+}
+
+.st-tips summary::before {
+  content: "";
+  width: 0;
+  height: 0;
+  border-top: 5px solid transparent;
+  border-bottom: 5px solid transparent;
+  border-left: 8px solid currentColor;
+  transition: transform .15s ease;
+}
+
+.st-tips[open] summary::before {
+  transform: rotate(90deg);
 }
 
 .st-tips summary:hover,
@@ -26,103 +50,153 @@
   display: grid;
   gap: 6px;
   margin: 0;
-  padding: 0 18px 14px 32px;
-  color: rgba(255, 255, 255, .86);
+  padding: 0 18px 14px 34px;
+  color: var(--p3-text-soft);
   font-size: 13px;
-  line-height: 1.5;
+  line-height: 1.55;
 }
 
 .st-tips li::marker {
-  color: #6df1ff;
+  color: var(--p3-pink);
 }
 
 .st-tips strong {
   color: #fff;
+  font-family: var(--font-label);
+  font-weight: normal;
 }
+
+/* ---- Stat sections ----------------------------------------------------- */
 
 .st-sections {
   display: grid;
-  gap: 34px;
+  gap: 40px;
 }
 
 .st-stat {
-  --st-accent: #6df1ff;
-  padding-left: 18px;
-  border-left: 4px solid var(--st-accent);
+  --st-accent: var(--p3-cyan);
+  position: relative;
+  padding: 4px 0 0 20px;
+  border-left: 3px solid var(--st-accent);
 }
 
 .st-stat.is-charm {
-  --st-accent: #ff3d77;
+  --st-accent: var(--p3-pink);
 }
 
 .st-stat.is-courage {
-  --st-accent: #ffd23f;
+  --st-accent: var(--p3-gold);
 }
 
-.st-stat[hidden] {
-  display: none;
+/* Diamond cap on the accent rail, like the P3R menu cursor */
+.st-stat::before {
+  content: "";
+  position: absolute;
+  top: -6px;
+  left: -8px;
+  width: 13px;
+  height: 13px;
+  background: var(--st-accent);
+  transform: rotate(45deg);
 }
 
 .st-stat-head h2 {
+  position: relative;
+  display: inline-block;
   margin: 0;
   color: #fff;
-  font-size: clamp(28px, 3.4vw, 42px);
-  font-weight: 900;
-  letter-spacing: -.02em;
+  font-family: var(--font-title);
+  font-size: clamp(30px, 3.6vw, 46px);
+  font-style: italic;
+  font-weight: normal;
+  letter-spacing: -.01em;
   line-height: 1;
+  text-shadow: 3px 3px 0 var(--p3-blue);
   text-transform: uppercase;
 }
 
+.st-stat-head h2::after {
+  content: "";
+  display: block;
+  width: 70%;
+  height: 3px;
+  margin-top: 8px;
+  background: linear-gradient(90deg, var(--st-accent), transparent);
+  transform: skewX(-30deg);
+  transform-origin: left;
+}
+
 .st-stat-head p {
-  margin: 8px 0 16px;
-  color: rgba(255, 255, 255, .72);
+  margin: 10px 0 18px;
+  color: var(--p3-text-soft);
   font-size: 14px;
 }
 
+/* ---- "Best ways" box --------------------------------------------------- */
+
 .st-best {
-  margin-bottom: 18px;
+  position: relative;
+  margin-bottom: 20px;
   padding: 14px 18px 16px;
-  border: 1px solid var(--st-accent);
-  background: linear-gradient(135deg, rgba(255, 255, 255, .08), rgba(0, 12, 57, .5));
+  border-left: 3px solid var(--st-accent);
+  background: linear-gradient(90deg, rgba(1, 95, 204, .34), rgba(2, 14, 54, .55));
+  box-shadow: 5px 5px 0 rgba(2, 14, 54, .7);
 }
 
 .st-best h3,
 .st-subtitle {
+  display: flex;
+  align-items: center;
+  gap: 8px;
   margin: 0 0 10px;
   color: var(--st-accent);
-  font-size: 11px;
-  font-weight: 900;
+  font-family: var(--font-label);
+  font-size: 12px;
+  font-weight: normal;
   letter-spacing: .14em;
   text-transform: uppercase;
 }
 
+.st-best h3::before,
+.st-subtitle::before {
+  content: "";
+  width: 7px;
+  height: 7px;
+  background: currentColor;
+  transform: rotate(45deg);
+}
+
 .st-subtitle {
-  margin-top: 18px;
+  margin-top: 20px;
 }
 
 .st-best ol {
   display: grid;
   gap: 8px;
   margin: 0;
-  padding-left: 22px;
-  color: rgba(255, 255, 255, .86);
+  padding-left: 24px;
+  color: var(--p3-text-soft);
   font-size: 13px;
   line-height: 1.5;
 }
 
 .st-best li::marker {
   color: var(--st-accent);
-  font-weight: 900;
+  font-family: var(--font-digit);
 }
 
 .st-best li strong {
   color: #fff;
+  font-family: var(--font-label);
+  font-weight: normal;
 }
 
 .st-best li span {
   display: block;
-  color: rgba(255, 255, 255, .7);
+  color: var(--p3-text-dim);
 }
+
+/* ---- Tables ------------------------------------------------------------ */
 
 .st-wrap {
   flex: none;
@@ -136,46 +210,69 @@
 .st-ranks td:first-child {
   min-width: 56px;
   color: var(--st-accent);
+  font-family: var(--font-digit);
+  font-size: 15px;
   text-align: center;
+  text-shadow: var(--p3-glow);
 }
 
 .st-ranks td:nth-child(2) {
   color: #fff;
-  font-weight: 800;
+  font-family: var(--font-title);
+  font-style: italic;
+  text-transform: uppercase;
 }
 
 .st-methods td:nth-child(4) {
   min-width: 280px;
 }
 
+/* ---- Slanted tags ------------------------------------------------------ */
+
 .st-tag {
+  position: relative;
+  isolation: isolate;
   display: inline-block;
-  margin: 5px 0 0 6px;
-  padding: 2px 6px;
-  border: 1px solid #6df1ff;
-  color: #6df1ff;
+  margin: 5px 0 0 8px;
+  padding: 2px 8px;
+  color: var(--p3-cyan);
+  font-family: var(--font-label);
   font-size: 9px;
-  font-weight: 900;
-  letter-spacing: .1em;
+  letter-spacing: .12em;
   text-transform: uppercase;
   vertical-align: middle;
 }
 
+.st-tag::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  z-index: -1;
+  border: 1px solid currentColor;
+  background: rgba(2, 14, 54, .6);
+  transform: skewX(-14deg);
+}
+
 .st-tag.is-best {
+  color: var(--p3-navy);
+}
+
+.st-tag.is-best::before {
   border-color: var(--st-accent);
   background: var(--st-accent);
-  color: #031f64;
 }
 
 .st-disclaimer {
-  margin: 22px 0 0;
-  color: rgba(255, 255, 255, .55);
+  margin: 26px 0 0;
+  padding-left: 12px;
+  border-left: 2px solid var(--p3-line);
+  color: var(--p3-text-dim);
   font-size: 12px;
 }
 
 @media (max-width: 760px) {
   .st-stat {
-    padding-left: 12px;
+    padding-left: 13px;
   }
 
   .st-wrap {

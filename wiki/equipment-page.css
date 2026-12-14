@@ -3,24 +3,27 @@
 .eq-grid {
   display: grid;
   grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
-  gap: 18px;
+  gap: 18px 20px;
   margin: 0 0 18px;
+  padding: 0 8px 8px 0;
 }
 
+/* Party member card — portrait on a slanted cyan backdrop, name plate below. */
 .eq-profile {
+  position: relative;
   display: flex;
   flex-direction: column;
   margin: 0;
   overflow: hidden;
-  border: 1px solid rgba(109, 241, 255, .4);
-  border-left: 4px solid #6df1ff;
-  background: rgba(0, 12, 57, .52);
-  transition: border-color .2s ease, transform .2s ease;
+  border-left: 3px solid var(--p3-cyan);
+  background: linear-gradient(180deg, var(--p3-row) 0%, rgba(2, 14, 54, 0.88) 100%);
+  transition: box-shadow 160ms ease, border-color 160ms ease;
 }
 
-.eq-profile:hover {
-  border-color: #6df1ff;
-  transform: translateY(-2px);
+.eq-profile:hover,
+.eq-profile:focus-within {
+  border-left-color: #fff;
+  box-shadow: 6px 6px 0 var(--p3-cyan);
 }
 
 .eq-profile-image {
@@ -31,27 +34,51 @@
   box-sizing: border-box;
   object-fit: contain;
   object-position: center bottom;
-  border-bottom: 1px solid rgba(109, 241, 255, .4);
-  background: linear-gradient(180deg, rgba(109, 241, 255, .18), rgba(0, 12, 57, .6));
+  background:
+    linear-gradient(115deg, transparent 0 46%, rgba(22, 207, 251, 0.28) 46% 58%, transparent 58%),
+    linear-gradient(115deg, transparent 0 62%, rgba(255, 255, 255, 0.1) 62% 66%, transparent 66%),
+    linear-gradient(180deg, var(--p3-blue) 0%, var(--p3-navy) 70%, var(--p3-deep) 100%);
+  border-bottom: 2px solid var(--p3-cyan);
+  transition: filter 160ms ease;
+}
+
+.eq-profile:hover .eq-profile-image {
+  filter: drop-shadow(0 0 14px rgba(22, 207, 251, 0.45));
 }
 
 .eq-profile-text {
+  position: relative;
   padding: 14px 16px 16px;
 }
 
 .eq-profile h2 {
-  margin: 0 0 8px;
-  color: #fff;
+  display: inline-block;
+  position: relative;
+  isolation: isolate;
+  margin: -32px 0 10px -6px;
+  padding: 4px 18px 4px 12px;
+  color: var(--p3-navy);
+  font-family: var(--font-title);
   font-size: clamp(20px, 2.4vw, 26px);
   font-style: italic;
-  font-weight: 900;
-  letter-spacing: -.01em;
+  font-weight: 400;
+  letter-spacing: 0.01em;
   text-transform: uppercase;
+}
+
+.eq-profile h2::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  z-index: -1;
+  background: #fff;
+  box-shadow: 4px 4px 0 var(--p3-cyan);
+  transform: skewX(-14deg);
 }
 
 .eq-profile-bio {
   margin: 0;
-  color: rgba(255, 255, 255, .86);
+  color: var(--p3-text-soft);
   font-size: 14px;
   line-height: 1.55;
 }
@@ -62,11 +89,8 @@
 }
 
 @media (prefers-reduced-motion: reduce) {
-  .eq-profile {
+  .eq-profile,
+  .eq-profile-image {
     transition: none;
-  }
-
-  .eq-profile:hover {
-    transform: none;
   }
 }
