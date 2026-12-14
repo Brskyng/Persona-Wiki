@@ -3,20 +3,145 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#031f64">
   <title>System | Wiki Persona</title>
   <link rel="stylesheet" href="wiki-page.css">
   <script src="wiki-shell.js"></script>
+  <link rel="stylesheet" href="items-page.css">
+  <link rel="stylesheet" href="settings-page.css">
 </head>
 <body>
   <video class="wallpaper-video" autoplay muted loop playsinline preload="auto" aria-hidden="true">
     <source src="../MakotoWallPaper.mp4" type="video/mp4">
   </video>
-  <main>
-    <section class="page-card" data-number="09">
-      <p class="eyebrow">Wiki Persona / 09</p>
-      <h1>System</h1>
-      <p class="description">Open the system options to adjust your game settings and manage your session.</p>
-      <a class="back-link" href="../index.html"><span aria-hidden="true">←</span> Back to home</a>
+  <main class="items-main">
+    <section class="items-panel" aria-labelledby="sys-title">
+      <header class="items-header">
+        <div>
+          <p class="eyebrow">Wiki Persona / 09</p>
+          <h1 id="sys-title">System</h1>
+          <p class="items-description">Credits and sources: who made Wiki Persona, and where every piece of data, image and sound on the site comes from.</p>
+        </div>
+        <a class="back-link" href="../index.html"><span aria-hidden="true">←</span> Back to home</a>
+      </header>
+
+      <section class="sys-block" aria-labelledby="credits-title">
+        <h2 id="credits-title" class="sys-heading">Credits</h2>
+        <div class="sys-cards">
+          <article class="sys-card">
+            <p class="sys-role">Team</p>
+            <h3>Brskyng</h3>
+            <p>Wiki Persona creator.</p>
+            <a href="https://github.com/Brskyng/Persona-Wiki" target="_blank" rel="noopener noreferrer">GitHub repository</a>
+          </article>
+          <article class="sys-card">
+            <p class="sys-role">Team</p>
+            <h3>Malefikosse</h3>
+            <p>Wiki Persona creator.</p>
+          </article>
+          <article class="sys-card">
+            <p class="sys-role">Home menu</p>
+            <h3>deltea</h3>
+            <p>The animated home screen is adapted from deltea's recreation of the Persona 3 Reload pause menu.</p>
+            <a href="https://deltea.space" target="_blank" rel="noopener noreferrer">deltea.space</a>
+          </article>
+        </div>
+      </section>
+
+      <section class="sys-block" aria-labelledby="sources-title">
+        <h2 id="sources-title" class="sys-heading">Sources</h2>
+        <ul class="sys-sources">
+          <li>
+            <span class="sys-page">Personas</span>
+            <div>
+              <p>Compendium list, levels, arcanas, stats, affinities and skills of the Persona detail pages.</p>
+              <a href="https://www.ibunroku.com/p3r/personas" target="_blank" rel="noopener noreferrer">ibunroku: Persona 3 Reload Personas</a>
+            </div>
+          </li>
+          <li>
+            <span class="sys-page">Persona portraits</span>
+            <div>
+              <p>Portraits come from four places:</p>
+              <ul class="sys-sub">
+                <li>164 renders from Persona 5 Tactica, via <a href="https://www.ibunroku.com/p5t/personas" target="_blank" rel="noopener noreferrer">ibunroku: Persona 5 Tactica Personas</a>.</li>
+                <li>22 renders from Persona 3 Reload, via <a href="https://www.ibunroku.com/p3r/personas" target="_blank" rel="noopener noreferrer">ibunroku: Persona 3 Reload Personas</a>.</li>
+                <li>5 renders from Persona 5: The Phantom X: Captain Kidd, Queen Medb, Mercurius, Houou and Mara.</li>
+                <li>3 images supplied by the team: Baal Zebul, Hecate and Mishaguji.</li>
+              </ul>
+            </div>
+          </li>
+          <li>
+            <span class="sys-page">Skills</span>
+            <div>
+              <p>All 385 skills: element, cost, effect and the Personas that learn them.</p>
+              <a href="https://aqiu384.github.io/megaten-fusion-tool/p3r/skills" target="_blank" rel="noopener noreferrer">Megaten Fusion Tool by aqiu384</a>
+            </div>
+          </li>
+          <li>
+            <span class="sys-page">Items</span>
+            <div>
+              <p>Consumables, skill cards, materials, key items and equipment.</p>
+              <a href="https://megamitensei.fandom.com/wiki/List_of_Persona_3_Reload_Items" target="_blank" rel="noopener noreferrer">Megami Tensei Wiki: List of Persona 3 Reload Items</a>
+            </div>
+          </li>
+          <li>
+            <span class="sys-page">Equip</span>
+            <div>
+              <p>Profiles and images of the playable SEES members.</p>
+              <a href="https://megamitensei.fandom.com/wiki/List_of_Persona_3_Characters" target="_blank" rel="noopener noreferrer">Megami Tensei Wiki: List of Persona 3 Characters</a>
+            </div>
+          </li>
+          <li>
+            <span class="sys-page">Stats</span>
+            <div>
+              <p>Academics, Charm and Courage ranks and the ways to raise them.</p>
+              <a href="https://megamitensei.fandom.com/wiki/Social_Stats" target="_blank" rel="noopener noreferrer">Megami Tensei Wiki: Social Stats</a>
+            </div>
+          </li>
+          <li>
+            <span class="sys-page">Quests</span>
+            <div>
+              <p>Elizabeth's 101 requests, their rewards, deadlines and walkthroughs.</p>
+              <a href="https://megamitensei.fandom.com/wiki/Elizabeth%27s_Requests" target="_blank" rel="noopener noreferrer">Megami Tensei Wiki: Elizabeth's Requests</a>
+            </div>
+          </li>
+          <li>
+            <span class="sys-page">Social Links</span>
+            <div>
+              <p>Unlock conditions, availability, locations and rewards of the 22 Social Links.</p>
+              <a href="https://megamitensei.fandom.com/wiki/Social_Link" target="_blank" rel="noopener noreferrer">Megami Tensei Wiki: Social Link</a>
+            </div>
+          </li>
+          <li>
+            <span class="sys-page">Calendar</span>
+            <div>
+              <p>Story events, full moons, school days, holidays and Linked Episodes from April 2009 to March 2010.</p>
+              <a href="https://megamitensei.fandom.com/wiki/Calendar/Persona_3" target="_blank" rel="noopener noreferrer">Megami Tensei Wiki: Calendar (Persona 3)</a>
+            </div>
+          </li>
+        </ul>
+        <p class="sys-note">Text from the Megami Tensei Wiki is available under the <a href="https://creativecommons.org/licenses/by-sa/3.0/" target="_blank" rel="noopener noreferrer">CC BY-SA 3.0</a> licence. Data from it was summarised and reworded for this site.</p>
+      </section>
+
+      <section class="sys-block" aria-labelledby="assets-title">
+        <h2 id="assets-title" class="sys-heading">Game assets</h2>
+        <ul class="sys-sources">
+          <li>
+            <span class="sys-page">Music</span>
+            <div><p>"Color Your Night" from the Persona 3 Reload soundtrack (ATLUS Sound Team).</p></div>
+          </li>
+          <li>
+            <span class="sys-page">Visuals</span>
+            <div><p>Home screen and wiki background videos, menu sound effect and transition art, all based on Persona 3 Reload.</p></div>
+          </li>
+          <li>
+            <span class="sys-page">Fonts</span>
+            <div><p>Rodin, NewRodin and Skip by Fontworks, the typefaces used in the Persona 3 Reload interface.</p></div>
+          </li>
+        </ul>
+      </section>
+
+      <p class="sys-disclaimer">Persona, Persona 3 Reload, Persona 5 Tactica, Persona 5: The Phantom X and all related names, characters, artwork and music are trademarks and copyrights of ATLUS and SEGA. Wiki Persona is an unofficial, non-commercial fan project made for a school assignment. It is not affiliated with or endorsed by ATLUS or SEGA.</p>
     </section>
   </main>
 </body>

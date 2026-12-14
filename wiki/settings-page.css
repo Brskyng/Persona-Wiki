@@ -1,0 +1,133 @@
+.sys-block {
+  margin: 0 0 30px;
+}
+
+.sys-heading {
+  display: inline-block;
+  margin: 0 0 14px;
+  padding: 4px 18px 4px 12px;
+  background: #6df1ff;
+  color: #031f64;
+  font-size: 20px;
+  letter-spacing: .04em;
+  text-transform: uppercase;
+  clip-path: polygon(0 0, 100% 0, calc(100% - 12px) 100%, 0 100%);
+}
+
+.sys-cards {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+  gap: 14px;
+}
+
+.sys-card {
+  position: relative;
+  padding: 16px 18px 18px;
+  border: 1px solid rgba(109, 241, 255, .32);
+  border-left: 4px solid #ff3d77;
+  background: rgba(0, 12, 57, .55);
+}
+
+.sys-role {
+  margin: 0 0 4px;
+  color: #ff3d77;
+  font-size: 12px;
+  letter-spacing: .1em;
+  text-transform: uppercase;
+}
+
+.sys-card h3 {
+  margin: 0 0 8px;
+  color: #fff;
+  font-size: 26px;
+}
+
+.sys-card p:not(.sys-role) {
+  margin: 0 0 10px;
+  color: rgba(255, 255, 255, .82);
+  line-height: 1.5;
+}
+
+.sys-block a,
+.sys-disclaimer a {
+  color: #6df1ff;
+  text-decoration: none;
+  overflow-wrap: anywhere;
+}
+
+.sys-block a:hover,
+.sys-block a:focus-visible {
+  color: #fff;
+  text-decoration: underline;
+}
+
+.sys-sources {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+  border-top: 1px solid rgba(255, 255, 255, .16);
+}
+
+.sys-sources > li {
+  display: grid;
+  grid-template-columns: 180px 1fr;
+  gap: 18px;
+  padding: 14px 4px;
+  border-bottom: 1px solid rgba(255, 255, 255, .16);
+}
+
+.sys-sources > li:hover {
+  background: rgba(109, 241, 255, .05);
+}
+
+.sys-page {
+  align-self: start;
+  color: #6df1ff;
+  font-size: 17px;
+  letter-spacing: .03em;
+  text-transform: uppercase;
+}
+
+.sys-sources p {
+  margin: 0 0 6px;
+  color: rgba(255, 255, 255, .84);
+  line-height: 1.5;
+}
+
+.sys-sources p:last-child {
+  margin-bottom: 0;
+}
+
+.sys-sub {
+  margin: 4px 0 0;
+  padding-left: 18px;
+  color: rgba(255, 255, 255, .84);
+  line-height: 1.6;
+}
+
+.sys-sub li::marker {
+  color: #ff3d77;
+}
+
+.sys-note {
+  margin: 12px 0 0;
+  color: rgba(255, 255, 255, .66);
+  font-size: 13px;
+  line-height: 1.5;
+}
+
+.sys-disclaimer {
+  margin: auto 0 0;
+  padding: 14px 16px;
+  border: 1px dashed rgba(255, 255, 255, .3);
+  color: rgba(255, 255, 255, .7);
+  font-size: 13px;
+  line-height: 1.55;
+}
+
+@media (max-width: 760px) {
+  .sys-sources > li {
+    grid-template-columns: 1fr;
+    gap: 6px;
+  }
+}
