@@ -8,8 +8,8 @@
       "slug": "orpheus",
       "image": "/images/p3r/personas/orpheus.webp",
       "portrait": "persona-images/orpheus.webp",
-      "portraitGame": "p5r",
-      "portraitBytes": 39530
+      "portraitGame": "p5t",
+      "portraitBytes": 57572
     },
     {
       "name": "Apsaras",
@@ -18,8 +18,8 @@
       "slug": "apsaras",
       "image": "/images/p3r/personas/apsaras.webp",
       "portrait": "persona-images/apsaras.webp",
-      "portraitGame": "p5r",
-      "portraitBytes": 70862
+      "portraitGame": "p5t",
+      "portraitBytes": 65332
     },
     {
       "name": "Pixie",
@@ -28,8 +28,8 @@
       "slug": "pixie",
       "image": "/images/p3r/personas/pixie.webp",
       "portrait": "persona-images/pixie.webp",
-      "portraitGame": "p5r",
-      "portraitBytes": 51396
+      "portraitGame": "p5t",
+      "portraitBytes": 33736
     },
     {
       "name": "Nekomata",
@@ -38,8 +38,8 @@
       "slug": "nekomata",
       "image": "/images/p3r/personas/nekomata.webp",
       "portrait": "persona-images/nekomata.webp",
-      "portraitGame": "p5r",
-      "portraitBytes": 90690
+      "portraitGame": "p5t",
+      "portraitBytes": 35776
     },
     {
       "name": "Angel",
@@ -48,8 +48,8 @@
       "slug": "angel",
       "image": "/images/p3r/personas/angel.webp",
       "portrait": "persona-images/angel.webp",
-      "portraitGame": "p5r",
-      "portraitBytes": 61294
+      "portraitGame": "p5t",
+      "portraitBytes": 38342
     },
     {
       "name": "Silky",
@@ -58,8 +58,8 @@
       "slug": "silky",
       "image": "/images/p3r/personas/silky.webp",
       "portrait": "persona-images/silky.webp",
-      "portraitGame": "p5r",
-      "portraitBytes": 56550
+      "portraitGame": "p5t",
+      "portraitBytes": 47270
     },
     {
       "name": "Ara Mitama",
@@ -68,8 +68,8 @@
       "slug": "ara-mitama",
       "image": "/images/p3r/personas/ara-mitama.webp",
       "portrait": "persona-images/ara-mitama.webp",
-      "portraitGame": "p5r",
-      "portraitBytes": 54812
+      "portraitGame": "p5t",
+      "portraitBytes": 26452
     },
     {
       "name": "Forneus",
@@ -78,8 +78,8 @@
       "slug": "forneus",
       "image": "/images/p3r/personas/forneus.webp",
       "portrait": "persona-images/forneus.webp",
-      "portraitGame": "p5r",
-      "portraitBytes": 23846
+      "portraitGame": "p5t",
+      "portraitBytes": 19696
     },
     {
       "name": "Omoikane",
@@ -88,8 +88,8 @@
       "slug": "omoikane",
       "image": "/images/p3r/personas/omoikane.webp",
       "portrait": "persona-images/omoikane.webp",
-      "portraitGame": "p4g",
-      "portraitBytes": 56094
+      "portraitGame": "p3r",
+      "portraitBytes": 38342
     },
     {
       "name": "Jack Frost",
@@ -98,8 +98,8 @@
       "slug": "jack-frost",
       "image": "/images/p3r/personas/jack-frost.webp",
       "portrait": "persona-images/jack-frost.webp",
-      "portraitGame": "p5r",
-      "portraitBytes": 33384
+      "portraitGame": "p5t",
+      "portraitBytes": 30180
     },
     {
       "name": "Lilim",
@@ -108,8 +108,8 @@
       "slug": "lilim",
       "image": "/images/p3r/personas/lilim.webp",
       "portrait": "persona-images/lilim.webp",
-      "portraitGame": "p5r",
-      "portraitBytes": 52996
+      "portraitGame": "p5t",
+      "portraitBytes": 47636
     },
     {
       "name": "Onmoraki",
@@ -118,8 +118,8 @@
       "slug": "onmoraki",
       "image": "/images/p3r/personas/onmoraki.webp",
       "portrait": "persona-images/onmoraki.webp",
-      "portraitGame": "p5r",
-      "portraitBytes": 22900
+      "portraitGame": "p5t",
+      "portraitBytes": 26916
     },
     {
       "name": "Chimera",
@@ -128,8 +128,8 @@
       "slug": "chimera",
       "image": "/images/p3r/personas/chimera.webp",
       "portrait": "persona-images/chimera.webp",
-      "portraitGame": "p5r",
-      "portraitBytes": 41942
+      "portraitGame": "p5t",
+      "portraitBytes": 60678
     },
     {
       "name": "Archangel",
@@ -138,8 +138,8 @@
       "slug": "archangel",
       "image": "/images/p3r/personas/archangel.webp",
       "portrait": "persona-images/archangel.webp",
-      "portraitGame": "p5r",
-      "portraitBytes": 68734
+      "portraitGame": "p5t",
+      "portraitBytes": 58588
     },
     {
       "name": "Inugami",
@@ -148,8 +148,8 @@
       "slug": "inugami",
       "image": "/images/p3r/personas/inugami.webp",
       "portrait": "persona-images/inugami.webp",
-      "portraitGame": "p5r",
-      "portraitBytes": 30024
+      "portraitGame": "p5t",
+      "portraitBytes": 28310
     },
     {
       "name": "Valkyrie",
@@ -158,8 +158,8 @@
       "slug": "valkyrie",
       "image": "/images/p3r/personas/valkyrie.webp",
       "portrait": "persona-images/valkyrie.webp",
-      "portraitGame": "p5r",
-      "portraitBytes": 53450
+      "portraitGame": "p5t",
+      "portraitBytes": 54022
     },
     {
       "name": "Unicorn",
@@ -168,8 +168,8 @@
       "slug": "unicorn",
       "image": "/images/p3r/personas/unicorn.webp",
       "portrait": "persona-images/unicorn.webp",
-      "portraitGame": "p5r",
-      "portraitBytes": 46188
+      "portraitGame": "p5t",
+      "portraitBytes": 33256
     },
     {
       "name": "Nigi Mitama",
@@ -178,8 +178,8 @@
       "slug": "nigi-mitama",
       "image": "/images/p3r/personas/nigi-mitama.webp",
       "portrait": "persona-images/nigi-mitama.webp",
-      "portraitGame": "p5r",
-      "portraitBytes": 49450
+      "portraitGame": "p5t",
+      "portraitBytes": 25920
     },
     {
       "name": "Slime",
@@ -188,8 +188,8 @@
       "slug": "slime",
       "image": "/images/p3r/personas/slime.webp",
       "portrait": "persona-images/slime.webp",
-      "portraitGame": "p5r",
-      "portraitBytes": 15332
+      "portraitGame": "p5t",
+      "portraitBytes": 25652
     },
     {
       "name": "Berith",
@@ -198,8 +198,8 @@
       "slug": "berith",
       "image": "/images/p3r/personas/berith.webp",
       "portrait": "persona-images/berith.webp",
-      "portraitGame": "p5r",
-      "portraitBytes": 48252
+      "portraitGame": "p5t",
+      "portraitBytes": 34054
     },
     {
       "name": "Tam Lin",
@@ -208,8 +208,8 @@
       "slug": "tam-lin",
       "image": "/images/p3r/personas/tam-lin.webp",
       "portrait": "persona-images/tam-lin.webp",
-      "portraitGame": "p5r",
-      "portraitBytes": 34476
+      "portraitGame": "p5t",
+      "portraitBytes": 50378
     },
     {
       "name": "Gurulu",
@@ -217,9 +217,9 @@
       "arcana": "Moon",
       "slug": "gurulu",
       "image": "/images/p3r/personas/gurulu.webp",
-      "portrait": "",
-      "portraitGame": "",
-      "portraitBytes": 0
+      "portrait": "persona-images/gurulu.webp",
+      "portraitGame": "p3r",
+      "portraitBytes": 31250
     },
     {
       "name": "Zouchouten",
@@ -228,8 +228,8 @@
       "slug": "zouchouten",
       "image": "/images/p3r/personas/zouchouten.webp",
       "portrait": "persona-images/zouchouten.webp",
-      "portraitGame": "p5r",
-      "portraitBytes": 17546
+      "portraitGame": "p5t",
+      "portraitBytes": 63228
     },
     {
       "name": "Fortuna",
@@ -238,8 +238,8 @@
       "slug": "fortuna",
       "image": "/images/p5r/personas/fortuna.webp",
       "portrait": "persona-images/fortuna.webp",
-      "portraitGame": "p5r",
-      "portraitBytes": 70154
+      "portraitGame": "p5t",
+      "portraitBytes": 61660
     },
     {
       "name": "Jack-o'-Lantern",
@@ -248,8 +248,8 @@
       "slug": "jack-o-lantern",
       "image": "/images/p3r/personas/jack-o-lantern.webp",
       "portrait": "persona-images/jack-o-lantern.webp",
-      "portraitGame": "p5r",
-      "portraitBytes": 49010
+      "portraitGame": "p5t",
+      "portraitBytes": 35688
     },
     {
       "name": "Pisaca",
@@ -258,8 +258,8 @@
       "slug": "pisaca",
       "image": "/images/p3r/personas/pisaca.webp",
       "portrait": "persona-images/pisaca.webp",
-      "portraitGame": "p5r",
-      "portraitBytes": 54418
+      "portraitGame": "p5t",
+      "portraitBytes": 65942
     },
     {
       "name": "Rakshasa",
@@ -268,8 +268,8 @@
       "slug": "rakshasa",
       "image": "/images/p3r/personas/rakshasa.webp",
       "portrait": "persona-images/rakshasa.webp",
-      "portraitGame": "p5r",
-      "portraitBytes": 77240
+      "portraitGame": "p5t",
+      "portraitBytes": 64280
     },
     {
       "name": "Oberon",
@@ -278,8 +278,8 @@
       "slug": "oberon",
       "image": "/images/p3r/personas/oberon.webp",
       "portrait": "persona-images/oberon.webp",
-      "portraitGame": "p5r",
-      "portraitBytes": 61662
+      "portraitGame": "p5t",
+      "portraitBytes": 43304
     },
     {
       "name": "Principality",
@@ -288,8 +288,8 @@
       "slug": "principality",
       "image": "/images/p3r/personas/principality.webp",
       "portrait": "persona-images/principality.webp",
-      "portraitGame": "p5r",
-      "portraitBytes": 70302
+      "portraitGame": "p5t",
+      "portraitBytes": 58954
     },
     {
       "name": "Naga",
@@ -298,8 +298,8 @@
       "slug": "naga",
       "image": "/images/p3r/personas/naga.webp",
       "portrait": "persona-images/naga.webp",
-      "portraitGame": "p5r",
-      "portraitBytes": 114794
+      "portraitGame": "p5t",
+      "portraitBytes": 41694
     },
     {
       "name": "Neko Shogun",
@@ -308,8 +308,8 @@
       "slug": "neko-shogun",
       "image": "/images/p3r/personas/neko-shogun.webp",
       "portrait": "persona-images/neko-shogun.webp",
-      "portraitGame": "p5r",
-      "portraitBytes": 60240
+      "portraitGame": "p5t",
+      "portraitBytes": 56774
     },
     {
       "name": "Captain Kidd",
@@ -317,9 +317,9 @@
       "arcana": "Chariot",
       "slug": "captain-kidd",
       "image": "/images/p3r/personas/captain-kidd.webp",
-      "portrait": "",
-      "portraitGame": "",
-      "portraitBytes": 0
+      "portrait": "persona-images/captain-kidd.webp",
+      "portraitGame": "p5x",
+      "portraitBytes": 149754
     },
     {
       "name": "Mokoi",
@@ -328,8 +328,8 @@
       "slug": "mokoi",
       "image": "/images/p3r/personas/mokoi.webp",
       "portrait": "persona-images/mokoi.webp",
-      "portraitGame": "p5r",
-      "portraitBytes": 46496
+      "portraitGame": "p5t",
+      "portraitBytes": 38966
     },
     {
       "name": "Carmen",
@@ -337,9 +337,9 @@
       "arcana": "Lovers",
       "slug": "carmen",
       "image": "/images/p3r/personas/carmen.webp",
-      "portrait": "",
-      "portraitGame": "",
-      "portraitBytes": 0
+      "portrait": "persona-images/carmen.webp",
+      "portraitGame": "p5t",
+      "portraitBytes": 135322
     },
     {
       "name": "Hua Po",
@@ -348,8 +348,8 @@
       "slug": "hua-po",
       "image": "/images/p3r/personas/hua-po.webp",
       "portrait": "persona-images/hua-po.webp",
-      "portraitGame": "p5r",
-      "portraitBytes": 36226
+      "portraitGame": "p5t",
+      "portraitBytes": 44912
     },
     {
       "name": "High Pixie",
@@ -358,8 +358,8 @@
       "slug": "high-pixie",
       "image": "/images/p3r/personas/high-pixie.webp",
       "portrait": "persona-images/high-pixie.webp",
-      "portraitGame": "p5r",
-      "portraitBytes": 30058
+      "portraitGame": "p5t",
+      "portraitBytes": 46258
     },
     {
       "name": "Sandman",
@@ -368,8 +368,8 @@
       "slug": "sandman",
       "image": "/images/p3r/personas/sandman.webp",
       "portrait": "persona-images/sandman.webp",
-      "portraitGame": "p5r",
-      "portraitBytes": 16150
+      "portraitGame": "p5t",
+      "portraitBytes": 38322
     },
     {
       "name": "Take-Minakata",
@@ -378,8 +378,8 @@
       "slug": "take-minakata",
       "image": "/images/p3r/personas/take-minakata.webp",
       "portrait": "persona-images/take-minakata.webp",
-      "portraitGame": "p5r",
-      "portraitBytes": 81704
+      "portraitGame": "p5t",
+      "portraitBytes": 47682
     },
     {
       "name": "Leanan Sidhe",
@@ -388,8 +388,8 @@
       "slug": "leanan-sidhe",
       "image": "/images/p3r/personas/leanan-sidhe.webp",
       "portrait": "persona-images/leanan-sidhe.webp",
-      "portraitGame": "p5r",
-      "portraitBytes": 54680
+      "portraitGame": "p5t",
+      "portraitBytes": 53798
     },
     {
       "name": "Matador",
@@ -398,8 +398,8 @@
       "slug": "matador",
       "image": "/images/p3r/personas/matador.webp",
       "portrait": "persona-images/matador.webp",
-      "portraitGame": "p5r",
-      "portraitBytes": 31356
+      "portraitGame": "p5t",
+      "portraitBytes": 43428
     },
     {
       "name": "Mitra",
@@ -408,8 +408,8 @@
       "slug": "mitra",
       "image": "/images/p3r/personas/mitra.webp",
       "portrait": "persona-images/mitra.webp",
-      "portraitGame": "p5r",
-      "portraitBytes": 34326
+      "portraitGame": "p5t",
+      "portraitBytes": 41892
     },
     {
       "name": "Zorro",
@@ -417,9 +417,9 @@
       "arcana": "Magician",
       "slug": "zorro",
       "image": "/images/p3r/personas/zorro.webp",
-      "portrait": "",
-      "portraitGame": "",
-      "portraitBytes": 0
+      "portrait": "persona-images/zorro.webp",
+      "portraitGame": "p5t",
+      "portraitBytes": 42888
     },
     {
       "name": "Arsene",
@@ -428,8 +428,8 @@
       "slug": "arsene",
       "image": "/images/p3r/personas/arsene.webp",
       "portrait": "persona-images/arsene.webp",
-      "portraitGame": "p5r",
-      "portraitBytes": 28676
+      "portraitGame": "p5t",
+      "portraitBytes": 57470
     },
     {
       "name": "Narcissus",
@@ -438,8 +438,8 @@
       "slug": "narcissus",
       "image": "/images/p3r/personas/narcissus.webp",
       "portrait": "persona-images/narcissus.webp",
-      "portraitGame": "p5r",
-      "portraitBytes": 62536
+      "portraitGame": "p5t",
+      "portraitBytes": 114486
     },
     {
       "name": "Pale Rider",
@@ -448,8 +448,8 @@
       "slug": "pale-rider",
       "image": "/images/p3r/personas/pale-rider.webp",
       "portrait": "persona-images/pale-rider.webp",
-      "portraitGame": "p5r",
-      "portraitBytes": 64570
+      "portraitGame": "p5t",
+      "portraitBytes": 40868
     },
     {
       "name": "Shiisaa",
@@ -458,8 +458,8 @@
       "slug": "shiisaa",
       "image": "/images/p3r/personas/shiisaa.webp",
       "portrait": "persona-images/shiisaa.webp",
-      "portraitGame": "p5r",
-      "portraitBytes": 50882
+      "portraitGame": "p5t",
+      "portraitBytes": 44834
     },
     {
       "name": "Take-Mikazuchi",
@@ -468,8 +468,8 @@
       "slug": "take-mikazuchi",
       "image": "/images/p3r/personas/take-mikazuchi.webp",
       "portrait": "persona-images/take-mikazuchi.webp",
-      "portraitGame": "p4g",
-      "portraitBytes": 48454
+      "portraitGame": "p3r",
+      "portraitBytes": 24276
     },
     {
       "name": "Mithras",
@@ -478,8 +478,8 @@
       "slug": "mithras",
       "image": "/images/p3r/personas/mithras.webp",
       "portrait": "persona-images/mithras.webp",
-      "portraitGame": "p5r",
-      "portraitBytes": 60286
+      "portraitGame": "p5t",
+      "portraitBytes": 45088
     },
     {
       "name": "Yatagarasu",
@@ -488,8 +488,8 @@
       "slug": "yatagarasu",
       "image": "/images/p3r/personas/yatagarasu.webp",
       "portrait": "persona-images/yatagarasu.webp",
-      "portraitGame": "p5r",
-      "portraitBytes": 25356
+      "portraitGame": "p5t",
+      "portraitBytes": 18900
     },
     {
       "name": "Lamia",
@@ -498,8 +498,8 @@
       "slug": "lamia",
       "image": "/images/p3r/personas/lamia.webp",
       "portrait": "persona-images/lamia.webp",
-      "portraitGame": "p5r",
-      "portraitBytes": 98520
+      "portraitGame": "p5t",
+      "portraitBytes": 35476
     },
     {
       "name": "Power",
@@ -508,8 +508,8 @@
       "slug": "power",
       "image": "/images/p3r/personas/power.webp",
       "portrait": "persona-images/power.webp",
-      "portraitGame": "p5r",
-      "portraitBytes": 76896
+      "portraitGame": "p5t",
+      "portraitBytes": 51556
     },
     {
       "name": "Yamata-no-Orochi",
@@ -518,8 +518,8 @@
       "slug": "yamata-no-orochi",
       "image": "/images/p3r/personas/yamata-no-orochi.webp",
       "portrait": "persona-images/yamata-no-orochi.webp",
-      "portraitGame": "p5r",
-      "portraitBytes": 82352
+      "portraitGame": "p5t",
+      "portraitBytes": 34528
     },
     {
       "name": "Legion",
@@ -528,8 +528,8 @@
       "slug": "legion",
       "image": "/images/p3r/personas/legion.webp",
       "portrait": "persona-images/legion.webp",
-      "portraitGame": "p5r",
-      "portraitBytes": 60952
+      "portraitGame": "p3r",
+      "portraitBytes": 30568
     },
     {
       "name": "Goemon",
@@ -537,9 +537,9 @@
       "arcana": "Emperor",
       "slug": "goemon",
       "image": "/images/p3r/personas/goemon.webp",
-      "portrait": "",
-      "portraitGame": "",
-      "portraitBytes": 0
+      "portrait": "persona-images/goemon.webp",
+      "portraitGame": "p5t",
+      "portraitBytes": 49024
     },
     {
       "name": "Orthrus",
@@ -548,8 +548,8 @@
       "slug": "orthrus",
       "image": "/images/p3r/personas/orthrus.webp",
       "portrait": "persona-images/orthrus.webp",
-      "portraitGame": "p5r",
-      "portraitBytes": 34282
+      "portraitGame": "p5t",
+      "portraitBytes": 31008
     },
     {
       "name": "Johanna",
@@ -557,9 +557,9 @@
       "arcana": "Priestess",
       "slug": "johanna",
       "image": "/images/p3r/personas/johanna.webp",
-      "portrait": "",
-      "portraitGame": "",
-      "portraitBytes": 0
+      "portrait": "persona-images/johanna.webp",
+      "portraitGame": "p5t",
+      "portraitBytes": 43410
     },
     {
       "name": "Kushi Mitama",
@@ -568,8 +568,8 @@
       "slug": "kushi-mitama",
       "image": "/images/p3r/personas/kushi-mitama.webp",
       "portrait": "persona-images/kushi-mitama.webp",
-      "portraitGame": "p5r",
-      "portraitBytes": 23646
+      "portraitGame": "p5t",
+      "portraitBytes": 14920
     },
     {
       "name": "Queen Medb",
@@ -577,9 +577,9 @@
       "arcana": "Lovers",
       "slug": "queen-medb",
       "image": "/images/p3r/personas/queen-medb.webp",
-      "portrait": "",
-      "portraitGame": "",
-      "portraitBytes": 0
+      "portrait": "persona-images/queen-medb.webp",
+      "portraitGame": "p5x",
+      "portraitBytes": 104216
     },
     {
       "name": "Jikokuten",
@@ -588,8 +588,8 @@
       "slug": "jikokuten",
       "image": "/images/p3r/personas/jikokuten.webp",
       "portrait": "persona-images/jikokuten.webp",
-      "portraitGame": "p5r",
-      "portraitBytes": 19120
+      "portraitGame": "p5t",
+      "portraitBytes": 61182
     },
     {
       "name": "Sati",
@@ -598,8 +598,8 @@
       "slug": "sati",
       "image": "/images/p3r/personas/sati.webp",
       "portrait": "persona-images/sati.webp",
-      "portraitGame": "p4g",
-      "portraitBytes": 34626
+      "portraitGame": "p3r",
+      "portraitBytes": 27898
     },
     {
       "name": "Setanta",
@@ -608,8 +608,8 @@
       "slug": "setanta",
       "image": "/images/p3r/personas/setanta.webp",
       "portrait": "persona-images/setanta.webp",
-      "portraitGame": "p5r",
-      "portraitBytes": 72398
+      "portraitGame": "p5t",
+      "portraitBytes": 31106
     },
     {
       "name": "Baphomet",
@@ -618,8 +618,8 @@
       "slug": "baphomet",
       "image": "/images/p3r/personas/baphomet.webp",
       "portrait": "persona-images/baphomet.webp",
-      "portraitGame": "p5r",
-      "portraitBytes": 77870
+      "portraitGame": "p5t",
+      "portraitBytes": 40060
     },
     {
       "name": "Genbu",
@@ -628,8 +628,8 @@
       "slug": "genbu",
       "image": "/images/p3r/personas/genbu.webp",
       "portrait": "persona-images/genbu.webp",
-      "portraitGame": "p5r",
-      "portraitBytes": 27640
+      "portraitGame": "p5t",
+      "portraitBytes": 41280
     },
     {
       "name": "Eligor",
@@ -638,8 +638,8 @@
       "slug": "eligor",
       "image": "/images/p3r/personas/eligor.webp",
       "portrait": "persona-images/eligor.webp",
-      "portraitGame": "p5r",
-      "portraitBytes": 63004
+      "portraitGame": "p5t",
+      "portraitBytes": 38820
     },
     {
       "name": "Mothman",
@@ -648,8 +648,8 @@
       "slug": "mothman",
       "image": "/images/p3r/personas/mothman.webp",
       "portrait": "persona-images/mothman.webp",
-      "portraitGame": "p5r",
-      "portraitBytes": 45818
+      "portraitGame": "p5t",
+      "portraitBytes": 40882
     },
     {
       "name": "Oni",
@@ -658,8 +658,8 @@
       "slug": "oni",
       "image": "/images/p3r/personas/oni.webp",
       "portrait": "persona-images/oni.webp",
-      "portraitGame": "p5r",
-      "portraitBytes": 32962
+      "portraitGame": "p5t",
+      "portraitBytes": 24032
     },
     {
       "name": "Sarasvati",
@@ -668,8 +668,8 @@
       "slug": "sarasvati",
       "image": "/images/p3r/personas/sarasvati.webp",
       "portrait": "persona-images/sarasvati.webp",
-      "portraitGame": "p5r",
-      "portraitBytes": 59916
+      "portraitGame": "p5t",
+      "portraitBytes": 60300
     },
     {
       "name": "Virtue",
@@ -678,8 +678,8 @@
       "slug": "virtue",
       "image": "/images/p3r/personas/virtue.webp",
       "portrait": "persona-images/virtue.webp",
-      "portraitGame": "p4g",
-      "portraitBytes": 42984
+      "portraitGame": "p3r",
+      "portraitBytes": 33450
     },
     {
       "name": "Yakshini",
@@ -687,9 +687,9 @@
       "arcana": "Empress",
       "slug": "yakshini",
       "image": "/images/p3r/personas/yakshini.webp",
-      "portrait": "",
-      "portraitGame": "",
-      "portraitBytes": 0
+      "portrait": "persona-images/yakshini.webp",
+      "portraitGame": "p5t",
+      "portraitBytes": 33964
     },
     {
       "name": "Flauros",
@@ -698,8 +698,8 @@
       "slug": "flauros",
       "image": "/images/p3r/personas/flauros.webp",
       "portrait": "persona-images/flauros.webp",
-      "portraitGame": "p5r",
-      "portraitBytes": 35530
+      "portraitGame": "p5t",
+      "portraitBytes": 69408
     },
     {
       "name": "Loa",
@@ -708,8 +708,8 @@
       "slug": "loa",
       "image": "/images/p3r/personas/loa.webp",
       "portrait": "persona-images/loa.webp",
-      "portraitGame": "p5r",
-      "portraitBytes": 41496
+      "portraitGame": "p5t",
+      "portraitBytes": 45786
     },
     {
       "name": "Kaguya",
@@ -718,8 +718,8 @@
       "slug": "kaguya",
       "image": "/images/p3r/personas/kaguya.webp",
       "portrait": "persona-images/kaguya.webp",
-      "portraitGame": "p5r",
-      "portraitBytes": 14722
+      "portraitGame": "p5t",
+      "portraitBytes": 33432
     },
     {
       "name": "King Frost",
@@ -728,8 +728,8 @@
       "slug": "king-frost",
       "image": "/images/p3r/personas/king-frost.webp",
       "portrait": "persona-images/king-frost.webp",
-      "portraitGame": "p5r",
-      "portraitBytes": 56218
+      "portraitGame": "p5t",
+      "portraitBytes": 41002
     },
     {
       "name": "Thunderbird",
@@ -738,8 +738,8 @@
       "slug": "thunderbird",
       "image": "/images/p3r/personas/thunderbird.webp",
       "portrait": "persona-images/thunderbird.webp",
-      "portraitGame": "p5r",
-      "portraitBytes": 60892
+      "portraitGame": "p5t",
+      "portraitBytes": 43398
     },
     {
       "name": "Cendrillon",
@@ -747,9 +747,9 @@
       "arcana": "Star",
       "slug": "cendrillon",
       "image": "/images/p3r/personas/cendrillon.webp",
-      "portrait": "",
-      "portraitGame": "",
-      "portraitBytes": 0
+      "portrait": "persona-images/cendrillon.webp",
+      "portraitGame": "p5t",
+      "portraitBytes": 72064
     },
     {
       "name": "Hanuman",
@@ -758,8 +758,8 @@
       "slug": "hanuman",
       "image": "/images/p3r/personas/hanuman.webp",
       "portrait": "persona-images/hanuman.webp",
-      "portraitGame": "p5r",
-      "portraitBytes": 85362
+      "portraitGame": "p5t",
+      "portraitBytes": 50324
     },
     {
       "name": "Milady",
@@ -767,9 +767,9 @@
       "arcana": "Empress",
       "slug": "milady",
       "image": "/images/p3r/personas/milady.webp",
-      "portrait": "",
-      "portraitGame": "",
-      "portraitBytes": 0
+      "portrait": "persona-images/milady.webp",
+      "portraitGame": "p5t",
+      "portraitBytes": 55096
     },
     {
       "name": "Saki Mitama",
@@ -778,8 +778,8 @@
       "slug": "saki-mitama",
       "image": "/images/p3r/personas/saki-mitama.webp",
       "portrait": "persona-images/saki-mitama.webp",
-      "portraitGame": "p5r",
-      "portraitBytes": 25342
+      "portraitGame": "p5t",
+      "portraitBytes": 15816
     },
     {
       "name": "Black Frost",
@@ -788,8 +788,8 @@
       "slug": "black-frost",
       "image": "/images/p3r/personas/black-frost.webp",
       "portrait": "persona-images/black-frost.webp",
-      "portraitGame": "p5r",
-      "portraitBytes": 39144
+      "portraitGame": "p5t",
+      "portraitBytes": 32290
     },
     {
       "name": "Clotho",
@@ -798,8 +798,8 @@
       "slug": "clotho",
       "image": "/images/p3r/personas/clotho.webp",
       "portrait": "persona-images/clotho.webp",
-      "portraitGame": "p5r",
-      "portraitBytes": 17394
+      "portraitGame": "p5t",
+      "portraitBytes": 43852
     },
     {
       "name": "Incubus",
@@ -808,8 +808,8 @@
       "slug": "incubus",
       "image": "/images/p3r/personas/incubus.webp",
       "portrait": "persona-images/incubus.webp",
-      "portraitGame": "p5r",
-      "portraitBytes": 43490
+      "portraitGame": "p5t",
+      "portraitBytes": 37160
     },
     {
       "name": "Robin Hood",
@@ -817,9 +817,9 @@
       "arcana": "Justice",
       "slug": "robin-hood",
       "image": "/images/p3r/personas/robin-hood.webp",
-      "portrait": "",
-      "portraitGame": "",
-      "portraitBytes": 0
+      "portrait": "persona-images/robin-hood.webp",
+      "portraitGame": "p5t",
+      "portraitBytes": 97188
     },
     {
       "name": "Dakini",
@@ -828,8 +828,8 @@
       "slug": "dakini",
       "image": "/images/p3r/personas/dakini.webp",
       "portrait": "persona-images/dakini.webp",
-      "portraitGame": "p5r",
-      "portraitBytes": 98256
+      "portraitGame": "p5t",
+      "portraitBytes": 59702
     },
     {
       "name": "Seiryu",
@@ -838,8 +838,8 @@
       "slug": "seiryu",
       "image": "/images/p3r/personas/seiryu.webp",
       "portrait": "persona-images/seiryu.webp",
-      "portraitGame": "p5r",
-      "portraitBytes": 49900
+      "portraitGame": "p5t",
+      "portraitBytes": 46640
     },
     {
       "name": "Vasuki",
@@ -848,8 +848,8 @@
       "slug": "vasuki",
       "image": "/images/p3r/personas/vasuki.webp",
       "portrait": "persona-images/vasuki.webp",
-      "portraitGame": "p5r",
-      "portraitBytes": 77154
+      "portraitGame": "p5t",
+      "portraitBytes": 72828
     },
     {
       "name": "Girimekhala",
@@ -868,8 +868,8 @@
       "slug": "orobas",
       "image": "/images/p3r/personas/orobas.webp",
       "portrait": "persona-images/orobas.webp",
-      "portraitGame": "p5r",
-      "portraitBytes": 43690
+      "portraitGame": "p5t",
+      "portraitBytes": 40480
     },
     {
       "name": "Anubis",
@@ -878,8 +878,8 @@
       "slug": "anubis",
       "image": "/images/p3r/personas/anubis.webp",
       "portrait": "persona-images/anubis.webp",
-      "portraitGame": "p5r",
-      "portraitBytes": 69314
+      "portraitGame": "p5t",
+      "portraitBytes": 32342
     },
     {
       "name": "Cu Chulainn",
@@ -888,8 +888,8 @@
       "slug": "cu-chulainn",
       "image": "/images/p3r/personas/cu-chulainn.webp",
       "portrait": "persona-images/cu-chulainn.webp",
-      "portraitGame": "p5r",
-      "portraitBytes": 35580
+      "portraitGame": "p5t",
+      "portraitBytes": 44390
     },
     {
       "name": "Seiten Taisei A",
@@ -897,9 +897,9 @@
       "arcana": "Chariot",
       "slug": "seiten-taisei-a",
       "image": "/images/p3r/personas/seiten-taisei-a.webp",
-      "portrait": "",
-      "portraitGame": "",
-      "portraitBytes": 0
+      "portrait": "persona-images/seiten-taisei-a.webp",
+      "portraitGame": "p3r",
+      "portraitBytes": 45608
     },
     {
       "name": "Thoth",
@@ -908,8 +908,8 @@
       "slug": "thoth",
       "image": "/images/p3r/personas/thoth.webp",
       "portrait": "persona-images/thoth.webp",
-      "portraitGame": "p5r",
-      "portraitBytes": 41858
+      "portraitGame": "p5t",
+      "portraitBytes": 47982
     },
     {
       "name": "Ganga",
@@ -918,8 +918,8 @@
       "slug": "ganga",
       "image": "/images/p3r/personas/ganga.webp",
       "portrait": "persona-images/ganga.webp",
-      "portraitGame": "p4g",
-      "portraitBytes": 41282
+      "portraitGame": "p3r",
+      "portraitBytes": 47814
     },
     {
       "name": "Ose",
@@ -928,8 +928,8 @@
       "slug": "ose",
       "image": "/images/p3r/personas/ose.webp",
       "portrait": "persona-images/ose.webp",
-      "portraitGame": "p5r",
-      "portraitBytes": 37324
+      "portraitGame": "p5t",
+      "portraitBytes": 34298
     },
     {
       "name": "Samael",
@@ -938,8 +938,8 @@
       "slug": "samael",
       "image": "/images/p3r/personas/samael.webp",
       "portrait": "persona-images/samael.webp",
-      "portraitGame": "p4g",
-      "portraitBytes": 49774
+      "portraitGame": "p3r",
+      "portraitBytes": 41750
     },
     {
       "name": "Dominion",
@@ -948,8 +948,8 @@
       "slug": "dominion",
       "image": "/images/p3r/personas/dominion.webp",
       "portrait": "persona-images/dominion.webp",
-      "portraitGame": "p5r",
-      "portraitBytes": 34960
+      "portraitGame": "p5t",
+      "portraitBytes": 42586
     },
     {
       "name": "Hecate",
@@ -957,9 +957,9 @@
       "arcana": "Lovers",
       "slug": "hecate",
       "image": "/images/p3r/personas/hecate.webp",
-      "portrait": "",
-      "portraitGame": "",
-      "portraitBytes": 0
+      "portrait": "persona-images/hecate.webp",
+      "portraitGame": "user",
+      "portraitBytes": 59238
     },
     {
       "name": "Kaiwan",
@@ -968,8 +968,8 @@
       "slug": "kaiwan",
       "image": "/images/p3r/personas/kaiwan.webp",
       "portrait": "persona-images/kaiwan.webp",
-      "portraitGame": "p5r",
-      "portraitBytes": 30522
+      "portraitGame": "p5t",
+      "portraitBytes": 35042
     },
     {
       "name": "Mercurius",
@@ -977,9 +977,9 @@
       "arcana": "Magician",
       "slug": "mercurius",
       "image": "/images/p3r/personas/mercurius.webp",
-      "portrait": "",
-      "portraitGame": "",
-      "portraitBytes": 0
+      "portrait": "persona-images/mercurius.webp",
+      "portraitGame": "p5x",
+      "portraitBytes": 109552
     },
     {
       "name": "Naga Raja",
@@ -998,8 +998,8 @@
       "slug": "lachesis",
       "image": "/images/p3r/personas/lachesis.webp",
       "portrait": "persona-images/lachesis.webp",
-      "portraitGame": "p5r",
-      "portraitBytes": 15614
+      "portraitGame": "p5t",
+      "portraitBytes": 34256
     },
     {
       "name": "Okuninushi",
@@ -1008,8 +1008,8 @@
       "slug": "okuninushi",
       "image": "/images/p3r/personas/okuninushi.webp",
       "portrait": "persona-images/okuninushi.webp",
-      "portraitGame": "p5r",
-      "portraitBytes": 71772
+      "portraitGame": "p5t",
+      "portraitBytes": 53730
     },
     {
       "name": "Quetzalcoatl",
@@ -1018,8 +1018,8 @@
       "slug": "quetzalcoatl",
       "image": "/images/p3r/personas/quetzalcoatl.webp",
       "portrait": "persona-images/quetzalcoatl.webp",
-      "portraitGame": "p5r",
-      "portraitBytes": 101410
+      "portraitGame": "p5t",
+      "portraitBytes": 39766
     },
     {
       "name": "Shiki-Ouji",
@@ -1028,8 +1028,8 @@
       "slug": "shiki-ouji",
       "image": "/images/p3r/personas/shiki-ouji.webp",
       "portrait": "persona-images/shiki-ouji.webp",
-      "portraitGame": "p5r",
-      "portraitBytes": 95606
+      "portraitGame": "p5t",
+      "portraitBytes": 79330
     },
     {
       "name": "Izanagi",
@@ -1038,8 +1038,8 @@
       "slug": "izanagi",
       "image": "/images/p3r/personas/izanagi.webp",
       "portrait": "persona-images/izanagi.webp",
-      "portraitGame": "p5r",
-      "portraitBytes": 130310
+      "portraitGame": "p5t",
+      "portraitBytes": 19422
     },
     {
       "name": "Kurama Tengu",
@@ -1048,8 +1048,8 @@
       "slug": "kurama-tengu",
       "image": "/images/p3r/personas/kurama-tengu.webp",
       "portrait": "persona-images/kurama-tengu.webp",
-      "portraitGame": "p5r",
-      "portraitBytes": 42068
+      "portraitGame": "p5t",
+      "portraitBytes": 38668
     },
     {
       "name": "White Rider",
@@ -1058,8 +1058,8 @@
       "slug": "white-rider",
       "image": "/images/p3r/personas/white-rider.webp",
       "portrait": "persona-images/white-rider.webp",
-      "portraitGame": "p5r",
-      "portraitBytes": 30018
+      "portraitGame": "p5t",
+      "portraitBytes": 73330
     },
     {
       "name": "Hecatoncheires",
@@ -1068,8 +1068,8 @@
       "slug": "hecatoncheires",
       "image": "/images/p3r/personas/hecatoncheires.webp",
       "portrait": "persona-images/hecatoncheires.webp",
-      "portraitGame": "p5r",
-      "portraitBytes": 62542
+      "portraitGame": "p5t",
+      "portraitBytes": 47570
     },
     {
       "name": "Kamu Susano-o",
@@ -1077,9 +1077,9 @@
       "arcana": "Emperor",
       "slug": "kamu-susano-o",
       "image": "/images/p3r/personas/kamu-susano-o.webp",
-      "portrait": "",
-      "portraitGame": "",
-      "portraitBytes": 0
+      "portrait": "persona-images/kamu-susano-o.webp",
+      "portraitGame": "p3r",
+      "portraitBytes": 52174
     },
     {
       "name": "Nidhoggr",
@@ -1087,9 +1087,9 @@
       "arcana": "Aeon",
       "slug": "nidhoggr",
       "image": "/images/p3r/personas/nidhoggr.webp",
-      "portrait": "",
-      "portraitGame": "",
-      "portraitBytes": 0
+      "portrait": "persona-images/nidhoggr.webp",
+      "portraitGame": "p3r",
+      "portraitBytes": 39834
     },
     {
       "name": "Succubus",
@@ -1098,8 +1098,8 @@
       "slug": "succubus",
       "image": "/images/p3r/personas/succubus.webp",
       "portrait": "persona-images/succubus.webp",
-      "portraitGame": "p5r",
-      "portraitBytes": 150002
+      "portraitGame": "p5t",
+      "portraitBytes": 18262
     },
     {
       "name": "Hariti",
@@ -1108,8 +1108,8 @@
       "slug": "hariti",
       "image": "/images/p3r/personas/hariti.webp",
       "portrait": "persona-images/hariti.webp",
-      "portraitGame": "p5r",
-      "portraitBytes": 29668
+      "portraitGame": "p5t",
+      "portraitBytes": 42816
     },
     {
       "name": "Mishaguji",
@@ -1118,8 +1118,8 @@
       "slug": "mishaguji",
       "image": "/images/p3r/personas/mishaguji.webp",
       "portrait": "persona-images/mishaguji.webp",
-      "portraitGame": "p5r",
-      "portraitBytes": 50296
+      "portraitGame": "user",
+      "portraitBytes": 32082
     },
     {
       "name": "Parvati",
@@ -1128,8 +1128,8 @@
       "slug": "parvati",
       "image": "/images/p3r/personas/parvati.webp",
       "portrait": "persona-images/parvati.webp",
-      "portraitGame": "p5r",
-      "portraitBytes": 51572
+      "portraitGame": "p5t",
+      "portraitBytes": 63516
     },
     {
       "name": "Dionysus",
@@ -1138,8 +1138,8 @@
       "slug": "dionysus",
       "image": "/images/p3r/personas/dionysus.webp",
       "portrait": "persona-images/dionysus.webp",
-      "portraitGame": "p5r",
-      "portraitBytes": 57718
+      "portraitGame": "p5t",
+      "portraitBytes": 48202
     },
     {
       "name": "Titania",
@@ -1148,8 +1148,8 @@
       "slug": "titania",
       "image": "/images/p3r/personas/titania.webp",
       "portrait": "persona-images/titania.webp",
-      "portraitGame": "p5r",
-      "portraitBytes": 61462
+      "portraitGame": "p5t",
+      "portraitBytes": 53962
     },
     {
       "name": "Magatsu-Izanagi",
@@ -1158,8 +1158,8 @@
       "slug": "magatsu-izanagi",
       "image": "/images/p3r/personas/magatsu-izanagi.webp",
       "portrait": "persona-images/magatsu-izanagi.webp",
-      "portraitGame": "p5r",
-      "portraitBytes": 34982
+      "portraitGame": "p5t",
+      "portraitBytes": 25930
     },
     {
       "name": "Rangda",
@@ -1168,8 +1168,8 @@
       "slug": "rangda",
       "image": "/images/p3r/personas/rangda.webp",
       "portrait": "persona-images/rangda.webp",
-      "portraitGame": "p5r",
-      "portraitBytes": 82580
+      "portraitGame": "p5t",
+      "portraitBytes": 58100
     },
     {
       "name": "Ganesha",
@@ -1178,8 +1178,8 @@
       "slug": "ganesha",
       "image": "/images/p3r/personas/ganesha.webp",
       "portrait": "persona-images/ganesha.webp",
-      "portraitGame": "p5r",
-      "portraitBytes": 82424
+      "portraitGame": "p5t",
+      "portraitBytes": 51656
     },
     {
       "name": "Koumokuten",
@@ -1188,8 +1188,8 @@
       "slug": "koumokuten",
       "image": "/images/p3r/personas/koumokuten.webp",
       "portrait": "persona-images/koumokuten.webp",
-      "portraitGame": "p5r",
-      "portraitBytes": 54418
+      "portraitGame": "p5t",
+      "portraitBytes": 31546
     },
     {
       "name": "Nebiros",
@@ -1198,8 +1198,8 @@
       "slug": "nebiros",
       "image": "/images/p3r/personas/nebiros.webp",
       "portrait": "persona-images/nebiros.webp",
-      "portraitGame": "p5r",
-      "portraitBytes": 40358
+      "portraitGame": "p5t",
+      "portraitBytes": 49022
     },
     {
       "name": "Throne",
@@ -1208,8 +1208,8 @@
       "slug": "throne",
       "image": "/images/p3r/personas/throne.webp",
       "portrait": "persona-images/throne.webp",
-      "portraitGame": "p5r",
-      "portraitBytes": 54814
+      "portraitGame": "p5t",
+      "portraitBytes": 57568
     },
     {
       "name": "Anat",
@@ -1217,9 +1217,9 @@
       "arcana": "Priestess",
       "slug": "anat",
       "image": "/images/p3r/personas/anat.webp",
-      "portrait": "",
-      "portraitGame": "",
-      "portraitBytes": 0
+      "portrait": "persona-images/anat.webp",
+      "portraitGame": "p3r",
+      "portraitBytes": 36418
     },
     {
       "name": "Belphegor",
@@ -1228,8 +1228,8 @@
       "slug": "belphegor",
       "image": "/images/p3r/personas/belphegor.webp",
       "portrait": "persona-images/belphegor.webp",
-      "portraitGame": "p5r",
-      "portraitBytes": 54154
+      "portraitGame": "p5t",
+      "portraitBytes": 46536
     },
     {
       "name": "Astarte",
@@ -1237,9 +1237,9 @@
       "arcana": "Empress",
       "slug": "astarte",
       "image": "/images/p3r/personas/astarte.webp",
-      "portrait": "",
-      "portraitGame": "",
-      "portraitBytes": 0
+      "portrait": "persona-images/astarte.webp",
+      "portraitGame": "p3r",
+      "portraitBytes": 39236
     },
     {
       "name": "Decarabia",
@@ -1248,8 +1248,8 @@
       "slug": "decarabia",
       "image": "/images/p3r/personas/decarabia.webp",
       "portrait": "persona-images/decarabia.webp",
-      "portraitGame": "p5r",
-      "portraitBytes": 28736
+      "portraitGame": "p5t",
+      "portraitBytes": 25582
     },
     {
       "name": "Siegfried",
@@ -1258,8 +1258,8 @@
       "slug": "siegfried",
       "image": "/images/p3r/personas/siegfried.webp",
       "portrait": "persona-images/siegfried.webp",
-      "portraitGame": "p5r",
-      "portraitBytes": 42804
+      "portraitGame": "p5t",
+      "portraitBytes": 50794
     },
     {
       "name": "Jatayu",
@@ -1268,8 +1268,8 @@
       "slug": "jatayu",
       "image": "/images/p3r/personas/jatayu.webp",
       "portrait": "persona-images/jatayu.webp",
-      "portraitGame": "p5r",
-      "portraitBytes": 25734
+      "portraitGame": "p5t",
+      "portraitBytes": 26810
     },
     {
       "name": "Suzaku",
@@ -1278,8 +1278,8 @@
       "slug": "suzaku",
       "image": "/images/p3r/personas/suzaku.webp",
       "portrait": "persona-images/suzaku.webp",
-      "portraitGame": "p5r",
-      "portraitBytes": 90756
+      "portraitGame": "p5t",
+      "portraitBytes": 63782
     },
     {
       "name": "Atropos",
@@ -1288,8 +1288,8 @@
       "slug": "atropos",
       "image": "/images/p3r/personas/atropos.webp",
       "portrait": "persona-images/atropos.webp",
-      "portraitGame": "p5r",
-      "portraitBytes": 17204
+      "portraitGame": "p5t",
+      "portraitBytes": 30032
     },
     {
       "name": "Chernobog",
@@ -1298,8 +1298,8 @@
       "slug": "chernobog",
       "image": "/images/p3r/personas/chernobog.webp",
       "portrait": "persona-images/chernobog.webp",
-      "portraitGame": "p5r",
-      "portraitBytes": 46508
+      "portraitGame": "p5t",
+      "portraitBytes": 54484
     },
     {
       "name": "Pazuzu",
@@ -1308,8 +1308,8 @@
       "slug": "pazuzu",
       "image": "/images/p3r/personas/pazuzu.webp",
       "portrait": "persona-images/pazuzu.webp",
-      "portraitGame": "p5r",
-      "portraitBytes": 62892
+      "portraitGame": "p5t",
+      "portraitBytes": 51722
     },
     {
       "name": "Mada",
@@ -1318,8 +1318,8 @@
       "slug": "mada",
       "image": "/images/p3r/personas/mada.webp",
       "portrait": "persona-images/mada.webp",
-      "portraitGame": "p5r",
-      "portraitBytes": 65128
+      "portraitGame": "p5t",
+      "portraitBytes": 72960
     },
     {
       "name": "Uriel",
@@ -1328,8 +1328,8 @@
       "slug": "uriel",
       "image": "/images/p3r/personas/uriel.webp",
       "portrait": "persona-images/uriel.webp",
-      "portraitGame": "p5r",
-      "portraitBytes": 43578
+      "portraitGame": "p5t",
+      "portraitBytes": 29560
     },
     {
       "name": "Mot",
@@ -1338,8 +1338,8 @@
       "slug": "mot",
       "image": "/images/p3r/personas/mot.webp",
       "portrait": "persona-images/mot.webp",
-      "portraitGame": "p5r",
-      "portraitBytes": 89852
+      "portraitGame": "p5t",
+      "portraitBytes": 60798
     },
     {
       "name": "Vanadis",
@@ -1347,9 +1347,9 @@
       "arcana": "Star",
       "slug": "vanadis",
       "image": "/images/p3r/personas/vanadis.webp",
-      "portrait": "",
-      "portraitGame": "",
-      "portraitBytes": 0
+      "portrait": "persona-images/vanadis.webp",
+      "portraitGame": "p3r",
+      "portraitBytes": 36654
     },
     {
       "name": "Daisoujou",
@@ -1358,8 +1358,8 @@
       "slug": "daisoujou",
       "image": "/images/p3r/personas/daisoujou.webp",
       "portrait": "persona-images/daisoujou.webp",
-      "portraitGame": "p5r",
-      "portraitBytes": 29926
+      "portraitGame": "p5t",
+      "portraitBytes": 27548
     },
     {
       "name": "Trumpeter",
@@ -1368,8 +1368,8 @@
       "slug": "trumpeter",
       "image": "/images/p3r/personas/trumpeter.webp",
       "portrait": "persona-images/trumpeter.webp",
-      "portraitGame": "p5r",
-      "portraitBytes": 45810
+      "portraitGame": "p5t",
+      "portraitBytes": 41830
     },
     {
       "name": "Bishamonten",
@@ -1378,8 +1378,8 @@
       "slug": "bishamonten",
       "image": "/images/p3r/personas/bishamonten.webp",
       "portrait": "persona-images/bishamonten.webp",
-      "portraitGame": "p5r",
-      "portraitBytes": 27402
+      "portraitGame": "p5t",
+      "portraitBytes": 45772
     },
     {
       "name": "Loki A",
@@ -1387,9 +1387,9 @@
       "arcana": "Justice",
       "slug": "loki-a",
       "image": "/images/p3r/personas/loki-a.webp",
-      "portrait": "",
-      "portraitGame": "",
-      "portraitBytes": 0
+      "portrait": "persona-images/loki-a.webp",
+      "portraitGame": "p3r",
+      "portraitBytes": 30004
     },
     {
       "name": "Raphael",
@@ -1398,8 +1398,8 @@
       "slug": "raphael",
       "image": "/images/p3r/personas/raphael.webp",
       "portrait": "persona-images/raphael.webp",
-      "portraitGame": "p5r",
-      "portraitBytes": 82154
+      "portraitGame": "p5t",
+      "portraitBytes": 43078
     },
     {
       "name": "Surt",
@@ -1408,8 +1408,8 @@
       "slug": "surt",
       "image": "/images/p3r/personas/surt.webp",
       "portrait": "persona-images/surt.webp",
-      "portraitGame": "p5r",
-      "portraitBytes": 33492
+      "portraitGame": "p5t",
+      "portraitBytes": 50432
     },
     {
       "name": "Kikuri-Hime",
@@ -1418,8 +1418,8 @@
       "slug": "kikuri-hime",
       "image": "/images/p3r/personas/kikuri-hime.webp",
       "portrait": "persona-images/kikuri-hime.webp",
-      "portraitGame": "p5r",
-      "portraitBytes": 46770
+      "portraitGame": "p5t",
+      "portraitBytes": 42008
     },
     {
       "name": "Kumbhanda",
@@ -1428,8 +1428,8 @@
       "slug": "kumbhanda",
       "image": "/images/p3r/personas/kumbhanda.webp",
       "portrait": "persona-images/kumbhanda.webp",
-      "portraitGame": "p5r",
-      "portraitBytes": 52288
+      "portraitGame": "p5t",
+      "portraitBytes": 44308
     },
     {
       "name": "Gabriel",
@@ -1438,8 +1438,8 @@
       "slug": "gabriel",
       "image": "/images/p3r/personas/gabriel.webp",
       "portrait": "persona-images/gabriel.webp",
-      "portraitGame": "p5r",
-      "portraitBytes": 96688
+      "portraitGame": "p5t",
+      "portraitBytes": 49030
     },
     {
       "name": "Seth",
@@ -1448,8 +1448,8 @@
       "slug": "seth",
       "image": "/images/p3r/personas/seth.webp",
       "portrait": "persona-images/seth.webp",
-      "portraitGame": "p5r",
-      "portraitBytes": 55826
+      "portraitGame": "p5t",
+      "portraitBytes": 32968
     },
     {
       "name": "Barong",
@@ -1458,8 +1458,8 @@
       "slug": "barong",
       "image": "/images/p3r/personas/barong.webp",
       "portrait": "persona-images/barong.webp",
-      "portraitGame": "p5r",
-      "portraitBytes": 63528
+      "portraitGame": "p5t",
+      "portraitBytes": 67830
     },
     {
       "name": "Byakko",
@@ -1468,8 +1468,8 @@
       "slug": "byakko",
       "image": "/images/p3r/personas/byakko.webp",
       "portrait": "persona-images/byakko.webp",
-      "portraitGame": "p5r",
-      "portraitBytes": 90758
+      "portraitGame": "p5t",
+      "portraitBytes": 36690
     },
     {
       "name": "Kali",
@@ -1478,8 +1478,8 @@
       "slug": "kali",
       "image": "/images/p3r/personas/kali.webp",
       "portrait": "persona-images/kali.webp",
-      "portraitGame": "p5r",
-      "portraitBytes": 59760
+      "portraitGame": "p5t",
+      "portraitBytes": 38846
     },
     {
       "name": "Garuda",
@@ -1488,8 +1488,8 @@
       "slug": "garuda",
       "image": "/images/p3r/personas/garuda.webp",
       "portrait": "persona-images/garuda.webp",
-      "portraitGame": "p5r",
-      "portraitBytes": 65478
+      "portraitGame": "p5t",
+      "portraitBytes": 23648
     },
     {
       "name": "Thor",
@@ -1498,8 +1498,8 @@
       "slug": "thor",
       "image": "/images/p3r/personas/thor.webp",
       "portrait": "persona-images/thor.webp",
-      "portraitGame": "p5r",
-      "portraitBytes": 42276
+      "portraitGame": "p5t",
+      "portraitBytes": 34186
     },
     {
       "name": "Hell Biker",
@@ -1508,8 +1508,8 @@
       "slug": "hell-biker",
       "image": "/images/p3r/personas/hell-biker.webp",
       "portrait": "persona-images/hell-biker.webp",
-      "portraitGame": "p5r",
-      "portraitBytes": 63974
+      "portraitGame": "p5t",
+      "portraitBytes": 53418
     },
     {
       "name": "Lilith",
@@ -1518,8 +1518,8 @@
       "slug": "lilith",
       "image": "/images/p3r/personas/lilith.webp",
       "portrait": "persona-images/lilith.webp",
-      "portraitGame": "p5r",
-      "portraitBytes": 58518
+      "portraitGame": "p5t",
+      "portraitBytes": 58948
     },
     {
       "name": "Norn",
@@ -1528,8 +1528,8 @@
       "slug": "norn",
       "image": "/images/p3r/personas/norn.webp",
       "portrait": "persona-images/norn.webp",
-      "portraitGame": "p5r",
-      "portraitBytes": 53952
+      "portraitGame": "p5t",
+      "portraitBytes": 41128
     },
     {
       "name": "Melchizedek",
@@ -1538,8 +1538,8 @@
       "slug": "melchizedek",
       "image": "/images/p3r/personas/melchizedek.webp",
       "portrait": "persona-images/melchizedek.webp",
-      "portraitGame": "p5r",
-      "portraitBytes": 73786
+      "portraitGame": "p5t",
+      "portraitBytes": 60562
     },
     {
       "name": "Cybele",
@@ -1548,8 +1548,8 @@
       "slug": "cybele",
       "image": "/images/p3r/personas/cybele.webp",
       "portrait": "persona-images/cybele.webp",
-      "portraitGame": "p5r",
-      "portraitBytes": 35522
+      "portraitGame": "p5t",
+      "portraitBytes": 42556
     },
     {
       "name": "Horus",
@@ -1558,8 +1558,8 @@
       "slug": "horus",
       "image": "/images/p3r/personas/horus.webp",
       "portrait": "persona-images/horus.webp",
-      "portraitGame": "p5r",
-      "portraitBytes": 50118
+      "portraitGame": "p5t",
+      "portraitBytes": 98156
     },
     {
       "name": "Qitian Dasheng",
@@ -1567,9 +1567,9 @@
       "arcana": "Tower",
       "slug": "qitian-dasheng",
       "image": "/images/p3r/personas/qitian-dasheng.webp",
-      "portrait": "",
-      "portraitGame": "",
-      "portraitBytes": 0
+      "portrait": "persona-images/qitian-dasheng.webp",
+      "portraitGame": "p3r",
+      "portraitBytes": 30860
     },
     {
       "name": "Alice",
@@ -1578,8 +1578,8 @@
       "slug": "alice",
       "image": "/images/p3r/personas/alice.webp",
       "portrait": "persona-images/alice.webp",
-      "portraitGame": "p5r",
-      "portraitBytes": 99584
+      "portraitGame": "p5t",
+      "portraitBytes": 30896
     },
     {
       "name": "Arahabaki",
@@ -1588,8 +1588,8 @@
       "slug": "arahabaki",
       "image": "/images/p3r/personas/arahabaki.webp",
       "portrait": "persona-images/arahabaki.webp",
-      "portraitGame": "p5r",
-      "portraitBytes": 51056
+      "portraitGame": "p5t",
+      "portraitBytes": 49440
     },
     {
       "name": "Skadi",
@@ -1598,8 +1598,8 @@
       "slug": "skadi",
       "image": "/images/p3r/personas/skadi.webp",
       "portrait": "persona-images/skadi.webp",
-      "portraitGame": "p5r",
-      "portraitBytes": 52904
+      "portraitGame": "p5t",
+      "portraitBytes": 32996
     },
     {
       "name": "Loki",
@@ -1608,8 +1608,8 @@
       "slug": "loki",
       "image": "/images/p3r/personas/loki.webp",
       "portrait": "persona-images/loki.webp",
-      "portraitGame": "p4g",
-      "portraitBytes": 49070
+      "portraitGame": "p3r",
+      "portraitBytes": 24304
     },
     {
       "name": "Houou",
@@ -1617,9 +1617,9 @@
       "arcana": "Star",
       "slug": "houou",
       "image": "/images/p3r/personas/houou.webp",
-      "portrait": "",
-      "portraitGame": "",
-      "portraitBytes": 0
+      "portrait": "persona-images/houou.webp",
+      "portraitGame": "p5x",
+      "portraitBytes": 162432
     },
     {
       "name": "Michael",
@@ -1628,8 +1628,8 @@
       "slug": "michael",
       "image": "/images/p3r/personas/michael.webp",
       "portrait": "persona-images/michael.webp",
-      "portraitGame": "p5r",
-      "portraitBytes": 45240
+      "portraitGame": "p5t",
+      "portraitBytes": 49986
     },
     {
       "name": "Kohryu",
@@ -1638,8 +1638,8 @@
       "slug": "kohryu",
       "image": "/images/p3r/personas/kohryu.webp",
       "portrait": "persona-images/kohryu.webp",
-      "portraitGame": "p5r",
-      "portraitBytes": 34966
+      "portraitGame": "p5t",
+      "portraitBytes": 60300
     },
     {
       "name": "Yurlungur",
@@ -1648,8 +1648,8 @@
       "slug": "yurlungur",
       "image": "/images/p3r/personas/yurlungur.webp",
       "portrait": "persona-images/yurlungur.webp",
-      "portraitGame": "p5r",
-      "portraitBytes": 51866
+      "portraitGame": "p5t",
+      "portraitBytes": 23876
     },
     {
       "name": "Atavaka",
@@ -1658,8 +1658,8 @@
       "slug": "atavaka",
       "image": "/images/p3r/personas/atavaka.webp",
       "portrait": "persona-images/atavaka.webp",
-      "portraitGame": "p5r",
-      "portraitBytes": 84544
+      "portraitGame": "p5t",
+      "portraitBytes": 81148
     },
     {
       "name": "Baal Zebul",
@@ -1668,8 +1668,8 @@
       "slug": "baal-zebul",
       "image": "/images/p3r/personas/baal-zebul.webp",
       "portrait": "persona-images/baal-zebul.webp",
-      "portraitGame": "p4g",
-      "portraitBytes": 50850
+      "portraitGame": "user",
+      "portraitBytes": 153800
     },
     {
       "name": "Ananta",
@@ -1678,8 +1678,8 @@
       "slug": "ananta",
       "image": "/images/p3r/personas/ananta.webp",
       "portrait": "persona-images/ananta.webp",
-      "portraitGame": "p5r",
-      "portraitBytes": 78234
+      "portraitGame": "p5t",
+      "portraitBytes": 61688
     },
     {
       "name": "Attis",
@@ -1688,8 +1688,8 @@
       "slug": "attis",
       "image": "/images/p3r/personas/attis.webp",
       "portrait": "persona-images/attis.webp",
-      "portraitGame": "p5r",
-      "portraitBytes": 72492
+      "portraitGame": "p5t",
+      "portraitBytes": 65432
     },
     {
       "name": "Lakshmi",
@@ -1698,8 +1698,8 @@
       "slug": "lakshmi",
       "image": "/images/p3r/personas/lakshmi.webp",
       "portrait": "persona-images/lakshmi.webp",
-      "portraitGame": "p5r",
-      "portraitBytes": 60426
+      "portraitGame": "p5t",
+      "portraitBytes": 35552
     },
     {
       "name": "Futsunushi",
@@ -1708,8 +1708,8 @@
       "slug": "futsunushi",
       "image": "/images/p3r/personas/futsunushi.webp",
       "portrait": "persona-images/futsunushi.webp",
-      "portraitGame": "p5r",
-      "portraitBytes": 39658
+      "portraitGame": "p5t",
+      "portraitBytes": 40268
     },
     {
       "name": "Odin",
@@ -1718,8 +1718,8 @@
       "slug": "odin",
       "image": "/images/p3r/personas/odin.webp",
       "portrait": "persona-images/odin.webp",
-      "portraitGame": "p5r",
-      "portraitBytes": 35428
+      "portraitGame": "p5t",
+      "portraitBytes": 43804
     },
     {
       "name": "Mara",
@@ -1728,8 +1728,8 @@
       "slug": "mara",
       "image": "/images/p3r/personas/mara.webp",
       "portrait": "persona-images/mara.webp",
-      "portraitGame": "p5r",
-      "portraitBytes": 39044
+      "portraitGame": "p5x",
+      "portraitBytes": 177882
     },
     {
       "name": "Scathach",
@@ -1738,8 +1738,8 @@
       "slug": "scathach",
       "image": "/images/p3r/personas/scathach.webp",
       "portrait": "persona-images/scathach.webp",
-      "portraitGame": "p5r",
-      "portraitBytes": 32538
+      "portraitGame": "p5t",
+      "portraitBytes": 32976
     },
     {
       "name": "Abaddon",
@@ -1748,8 +1748,8 @@
       "slug": "abaddon",
       "image": "/images/p3r/personas/abaddon.webp",
       "portrait": "persona-images/abaddon.webp",
-      "portraitGame": "p5r",
-      "portraitBytes": 35804
+      "portraitGame": "p5t",
+      "portraitBytes": 26108
     },
     {
       "name": "Saturnus",
@@ -1758,8 +1758,8 @@
       "slug": "saturnus",
       "image": "/images/p3r/personas/saturnus.webp",
       "portrait": "persona-images/saturnus.webp",
-      "portraitGame": "p4g",
-      "portraitBytes": 38798
+      "portraitGame": "p3r",
+      "portraitBytes": 28048
     },
     {
       "name": "Mother Harlot",
@@ -1768,8 +1768,8 @@
       "slug": "mother-harlot",
       "image": "/images/p3r/personas/mother-harlot.webp",
       "portrait": "persona-images/mother-harlot.webp",
-      "portraitGame": "p5r",
-      "portraitBytes": 50646
+      "portraitGame": "p5t",
+      "portraitBytes": 48696
     },
     {
       "name": "Susano-o",
@@ -1778,8 +1778,8 @@
       "slug": "susano-o",
       "image": "/images/p3r/personas/susano-o.webp",
       "portrait": "persona-images/susano-o.webp",
-      "portraitGame": "p4g",
-      "portraitBytes": 47562
+      "portraitGame": "p3r",
+      "portraitBytes": 31452
     },
     {
       "name": "Thanatos",
@@ -1788,8 +1788,8 @@
       "slug": "thanatos",
       "image": "/images/p3r/personas/thanatos.webp",
       "portrait": "persona-images/thanatos.webp",
-      "portraitGame": "p5r",
-      "portraitBytes": 14838
+      "portraitGame": "p5t",
+      "portraitBytes": 25172
     },
     {
       "name": "Vishnu",
@@ -1798,8 +1798,8 @@
       "slug": "vishnu",
       "image": "/images/p3r/personas/vishnu.webp",
       "portrait": "persona-images/vishnu.webp",
-      "portraitGame": "p5r",
-      "portraitBytes": 42032
+      "portraitGame": "p5t",
+      "portraitBytes": 58192
     },
     {
       "name": "Masakado",
@@ -1808,8 +1808,8 @@
       "slug": "masakado",
       "image": "/images/p3r/personas/masakado.webp",
       "portrait": "persona-images/masakado.webp",
-      "portraitGame": "p4g",
-      "portraitBytes": 45726
+      "portraitGame": "p3r",
+      "portraitBytes": 46916
     },
     {
       "name": "Sandalphon",
@@ -1818,8 +1818,8 @@
       "slug": "sandalphon",
       "image": "/images/p3r/personas/sandalphon.webp",
       "portrait": "persona-images/sandalphon.webp",
-      "portraitGame": "p5r",
-      "portraitBytes": 48742
+      "portraitGame": "p5t",
+      "portraitBytes": 67352
     },
     {
       "name": "Beelzebub",
@@ -1828,8 +1828,8 @@
       "slug": "beelzebub",
       "image": "/images/p3r/personas/beelzebub.webp",
       "portrait": "persona-images/beelzebub.webp",
-      "portraitGame": "p5r",
-      "portraitBytes": 55446
+      "portraitGame": "p5t",
+      "portraitBytes": 47260
     },
     {
       "name": "Satan",
@@ -1838,8 +1838,8 @@
       "slug": "satan",
       "image": "/images/p3r/personas/satan.webp",
       "portrait": "persona-images/satan.webp",
-      "portraitGame": "p5r",
-      "portraitBytes": 60670
+      "portraitGame": "p5t",
+      "portraitBytes": 55962
     },
     {
       "name": "Shiva",
@@ -1848,8 +1848,8 @@
       "slug": "shiva",
       "image": "/images/p3r/personas/shiva.webp",
       "portrait": "persona-images/shiva.webp",
-      "portraitGame": "p5r",
-      "portraitBytes": 54982
+      "portraitGame": "p5t",
+      "portraitBytes": 53348
     },
     {
       "name": "Alilat",
@@ -1858,8 +1858,8 @@
       "slug": "alilat",
       "image": "/images/p3r/personas/alilat.webp",
       "portrait": "persona-images/alilat.webp",
-      "portraitGame": "p5r",
-      "portraitBytes": 86944
+      "portraitGame": "p5t",
+      "portraitBytes": 60868
     },
     {
       "name": "Asura",
@@ -1868,8 +1868,8 @@
       "slug": "asura",
       "image": "/images/p3r/personas/asura.webp",
       "portrait": "persona-images/asura.webp",
-      "portraitGame": "p5r",
-      "portraitBytes": 49118
+      "portraitGame": "p5t",
+      "portraitBytes": 46624
     },
     {
       "name": "Chi You",
@@ -1878,8 +1878,8 @@
       "slug": "chi-you",
       "image": "/images/p3r/personas/chi-you.webp",
       "portrait": "persona-images/chi-you.webp",
-      "portraitGame": "p5r",
-      "portraitBytes": 63528
+      "portraitGame": "p5t",
+      "portraitBytes": 55928
     },
     {
       "name": "Metatron",
@@ -1888,8 +1888,8 @@
       "slug": "metatron",
       "image": "/images/p3r/personas/metatron.webp",
       "portrait": "persona-images/metatron.webp",
-      "portraitGame": "p5r",
-      "portraitBytes": 73756
+      "portraitGame": "p5t",
+      "portraitBytes": 47262
     },
     {
       "name": "Helel",
@@ -1898,8 +1898,8 @@
       "slug": "helel",
       "image": "/images/p3r/personas/helel.webp",
       "portrait": "persona-images/helel.webp",
-      "portraitGame": "p4g",
-      "portraitBytes": 58400
+      "portraitGame": "p3r",
+      "portraitBytes": 67430
     },
     {
       "name": "Lucifer",
@@ -1908,8 +1908,8 @@
       "slug": "lucifer",
       "image": "/images/p3r/personas/lucifer.webp",
       "portrait": "persona-images/lucifer.webp",
-      "portraitGame": "p5r",
-      "portraitBytes": 39160
+      "portraitGame": "p5t",
+      "portraitBytes": 26956
     },
     {
       "name": "Satanael",
@@ -1918,8 +1918,8 @@
       "slug": "satanael",
       "image": "/images/p3r/personas/satanael.webp",
       "portrait": "persona-images/satanael.webp",
-      "portraitGame": "p5r",
-      "portraitBytes": 44924
+      "portraitGame": "p5t",
+      "portraitBytes": 35702
     },
     {
       "name": "Messiah",
@@ -1928,8 +1928,8 @@
       "slug": "messiah",
       "image": "/images/p3r/personas/messiah.webp",
       "portrait": "persona-images/messiah.webp",
-      "portraitGame": "p5r",
-      "portraitBytes": 49152
+      "portraitGame": "p5t",
+      "portraitBytes": 55306
     },
     {
       "name": "Orpheus Telos",
@@ -1937,9 +1937,9 @@
       "arcana": "Fool",
       "slug": "orpheus-telos",
       "image": "/images/p3r/personas/orpheus-telos.webp",
-      "portrait": "",
-      "portraitGame": "",
-      "portraitBytes": 0
+      "portrait": "persona-images/orpheus-telos.webp",
+      "portraitGame": "p3r",
+      "portraitBytes": 23654
     }
   ]
 }
