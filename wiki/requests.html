@@ -3,20 +3,1686 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#031f64">
   <title>Requests | Wiki Persona</title>
   <link rel="stylesheet" href="wiki-page.css">
   <script src="wiki-shell.js"></script>
+  <link rel="stylesheet" href="items-page.css">
+  <link rel="stylesheet" href="requests-page.css">
+  <script src="requests-page.js" defer></script>
 </head>
 <body>
   <video class="wallpaper-video" autoplay muted loop playsinline preload="auto" aria-hidden="true">
     <source src="../MakotoWallPaper.mp4" type="video/mp4">
   </video>
-  <main>
-    <section class="page-card" data-number="06">
-      <p class="eyebrow">Wiki Persona / 06</p>
-      <h1>Requests</h1>
-      <p class="description">Review your requests, check their objectives, and keep track of what remains to be done.</p>
-      <a class="back-link" href="../index.html"><span aria-hidden="true">←</span> Back to home</a>
+  <main class="items-main">
+    <section class="items-panel" aria-labelledby="rq-title">
+      <header class="items-header">
+        <div>
+          <p class="eyebrow">Wiki Persona / 06</p>
+          <h1 id="rq-title">Requests</h1>
+          <p class="items-description">All 101 of Elizabeth's requests in Persona 3 Reload. Open a request to see how to complete it. Requests open on the evening of 5/10 at the Velvet Room door.</p>
+        </div>
+        <a class="back-link" href="../index.html"><span aria-hidden="true">←</span> Back to home</a>
+      </header>
+
+      <div class="item-filter-group">
+        <h2 id="period-label">Available from</h2>
+        <div class="item-chips" id="period-chips" role="group" aria-labelledby="period-label">
+          <button class="item-chip is-selected" type="button" data-filter="all" aria-pressed="true">All</button>
+          <button class="item-chip" type="button" data-filter="may" aria-pressed="false">May</button>
+          <button class="item-chip" type="button" data-filter="jun" aria-pressed="false">June</button>
+          <button class="item-chip" type="button" data-filter="jul" aria-pressed="false">July</button>
+          <button class="item-chip" type="button" data-filter="aug" aria-pressed="false">August</button>
+          <button class="item-chip" type="button" data-filter="sep" aria-pressed="false">September</button>
+          <button class="item-chip" type="button" data-filter="oct" aria-pressed="false">October</button>
+          <button class="item-chip" type="button" data-filter="nov" aria-pressed="false">November</button>
+          <button class="item-chip" type="button" data-filter="dec" aria-pressed="false">December</button>
+          <button class="item-chip" type="button" data-filter="jan" aria-pressed="false">January</button>
+          <button class="item-chip" type="button" data-filter="dates" aria-pressed="false">Dates with Elizabeth</button>
+        </div>
+      </div>
+
+      <form class="item-filters" role="search" onsubmit="return false">
+        <label class="filter-field">
+          Search
+          <input id="rq-search" type="search" placeholder="Request, reward, place…" autocomplete="off">
+        </label>
+        <button class="reset-button" id="reset-filters" type="button">Reset</button>
+      </form>
+
+      <p class="items-status" id="rq-status" role="status" aria-live="polite">101 requests</p>
+
+      <div class="rq-list">
+        <section class="rq-period" data-period="may" aria-labelledby="rq-may">
+          <h2 id="rq-may">May <span>From 5/10 · 17 requests</span></h2>
+          <details class="rq-quest">
+            <summary>
+              <span class="rq-no">#01</span>
+              <span class="rq-name">Bring me a Muscle Drink.</span>
+              <span class="rq-reward">Soul Drop x5</span>
+            </summary>
+            <div class="rq-body">
+              <dl class="rq-meta"><div><dt>Available</dt><dd>5/10</dd></div><div><dt>Deadline</dt><dd>None</dd></div><div><dt>Reward</dt><dd>Soul Drop x5</dd></div></dl>
+              <h3>How to complete</h3>
+              <ol class="rq-steps">
+                <li>Buy a Muscle Drink at Aohige Pharmacy.</li>
+                <li>Bring it to Elizabeth.</li>
+              </ol>
+              <p class="rq-note">Unlocks #9 and #10.</p>
+            </div>
+          </details>
+          <details class="rq-quest">
+            <summary>
+              <span class="rq-no">#02</span>
+              <span class="rq-name">Retrieve the first old document.</span>
+              <span class="rq-reward">¥10,000</span>
+            </summary>
+            <div class="rq-body">
+              <dl class="rq-meta"><div><dt>Available</dt><dd>5/10</dd></div><div><dt>Deadline</dt><dd>None</dd></div><div><dt>Reward</dt><dd>¥10,000</dd></div></dl>
+              <h3>How to complete</h3>
+              <ol class="rq-steps">
+                <li>Climb Tartarus to the top of Thebel Block (22F).</li>
+                <li>Report back to Elizabeth.</li>
+              </ol>
+            </div>
+          </details>
+          <details class="rq-quest">
+            <summary>
+              <span class="rq-no">#03</span>
+              <span class="rq-name">Shadow Hunting Milestone</span>
+              <span class="rq-reward">Cure Water x3</span>
+            </summary>
+            <div class="rq-body">
+              <dl class="rq-meta"><div><dt>Available</dt><dd>5/10</dd></div><div><dt>Deadline</dt><dd>None</dd></div><div><dt>Reward</dt><dd>Cure Water x3</dd></div></dl>
+              <h3>How to complete</h3>
+              <ol class="rq-steps">
+                <li>Defeat a total of 100 Shadows.</li>
+                <li>Report back to Elizabeth.</li>
+              </ol>
+              <p class="rq-note">Unlocks #15.</p>
+            </div>
+          </details>
+          <details class="rq-quest">
+            <summary>
+              <span class="rq-no">#04</span>
+              <span class="rq-name">Treasure Hunting Milestone</span>
+              <span class="rq-reward">Snuff Soul x2</span>
+            </summary>
+            <div class="rq-body">
+              <dl class="rq-meta"><div><dt>Available</dt><dd>5/10</dd></div><div><dt>Deadline</dt><dd>None</dd></div><div><dt>Reward</dt><dd>Snuff Soul x2</dd></div></dl>
+              <h3>How to complete</h3>
+              <ol class="rq-steps">
+                <li>Open a total of 50 treasure chests.</li>
+                <li>Report back to Elizabeth.</li>
+              </ol>
+              <p class="rq-note">Unlocks #16.</p>
+            </div>
+          </details>
+          <details class="rq-quest">
+            <summary>
+              <span class="rq-no">#05</span>
+              <span class="rq-name">Create a Persona that&#x27;s level 13 or above.</span>
+              <span class="rq-reward">Bufula Gem x3</span>
+            </summary>
+            <div class="rq-body">
+              <dl class="rq-meta"><div><dt>Available</dt><dd>5/10</dd></div><div><dt>Deadline</dt><dd>None</dd></div><div><dt>Reward</dt><dd>Bufula Gem x3</dd></div></dl>
+              <h3>How to complete</h3>
+              <ol class="rq-steps">
+                <li>Have a Persona at level 13 or higher in your stock.</li>
+                <li>It does not need to be fused: a Persona levelled up in battle counts too.</li>
+              </ol>
+              <p class="rq-note">Unlocks #6 and #17.</p>
+            </div>
+          </details>
+          <details class="rq-quest">
+            <summary>
+              <span class="rq-no">#06</span>
+              <span class="rq-name">Create a Persona with Kouha.</span>
+              <span class="rq-reward">Fierce Sutra x2</span>
+            </summary>
+            <div class="rq-body">
+              <dl class="rq-meta"><div><dt>Available</dt><dd>After #5</dd></div><div><dt>Deadline</dt><dd>None</dd></div><div><dt>Reward</dt><dd>Fierce Sutra x2</dd></div></dl>
+              <h3>How to complete</h3>
+              <ol class="rq-steps">
+                <li>Fuse Archangel or Unicorn at the Velvet Room.</li>
+                <li>Or obtain a Persona with Kouha from Shuffle Time.</li>
+                <li>Report back to Elizabeth with it in your stock.</li>
+              </ol>
+            </div>
+          </details>
+          <details class="rq-quest">
+            <summary>
+              <span class="rq-no">#07</span>
+              <span class="rq-name">Bring me a Juzumaru.</span>
+              <span class="rq-reward">Makouha Skill Card</span>
+            </summary>
+            <div class="rq-body">
+              <dl class="rq-meta"><div><dt>Available</dt><dd>5/10</dd></div><div><dt>Deadline</dt><dd>None</dd></div><div><dt>Reward</dt><dd>Makouha Skill Card</dd></div></dl>
+              <h3>How to complete</h3>
+              <ol class="rq-steps">
+                <li>Reach the Locked Chest on Arqa 36F.</li>
+                <li>Open it with 2 Twilight Fragments to get the Juzumaru.</li>
+                <li>Bring it to Elizabeth.</li>
+              </ol>
+            </div>
+          </details>
+          <details class="rq-quest">
+            <summary>
+              <span class="rq-no">#08</span>
+              <span class="rq-name">Experiment with fortune telling.</span>
+              <span class="rq-reward">Speed Incense I</span>
+            </summary>
+            <div class="rq-body">
+              <dl class="rq-meta"><div><dt>Available</dt><dd>5/10</dd></div><div><dt>Deadline</dt><dd>None</dd></div><div><dt>Reward</dt><dd>Speed Incense I</dd></div></dl>
+              <h3>How to complete</h3>
+              <ol class="rq-steps">
+                <li>Raise Courage to rank 2 (Ordinary).</li>
+                <li>At night, talk to the fortune teller in Club Escapade and pay ¥3,000 for a &quot;Rarity Fortune&quot;.</li>
+                <li>Go to Tartarus and defeat a rare Shadow.</li>
+                <li>Report back to Elizabeth.</li>
+              </ol>
+            </div>
+          </details>
+          <details class="rq-quest">
+            <summary>
+              <span class="rq-no">#09</span>
+              <span class="rq-name">I&#x27;d like to try all kinds of drinks.</span>
+              <span class="rq-reward">Media Skill Card</span>
+            </summary>
+            <div class="rq-body">
+              <dl class="rq-meta"><div><dt>Available</dt><dd>After #1</dd></div><div><dt>Deadline</dt><dd>None</dd></div><div><dt>Reward</dt><dd>Media Skill Card</dd></div></dl>
+              <h3>How to complete</h3>
+              <ol class="rq-steps">
+                <li>Buy 12 different drinks from vending machines.</li>
+                <li>Bring them to Elizabeth.</li>
+              </ol>
+              <p class="rq-note">Unlocks #11.</p>
+            </div>
+          </details>
+          <details class="rq-quest">
+            <summary>
+              <span class="rq-no">#10</span>
+              <span class="rq-name">I&#x27;d like to try a beef bowl.</span>
+              <span class="rq-reward">Male Uniforms (W)</span>
+            </summary>
+            <div class="rq-body">
+              <dl class="rq-meta"><div><dt>Available</dt><dd>After #1</dd></div><div><dt>Deadline</dt><dd>None</dd></div><div><dt>Reward</dt><dd>Male Uniforms (W)</dd></div></dl>
+              <h3>How to complete</h3>
+              <ol class="rq-steps">
+                <li>Buy the Umiushi Fan Book at Manga Star Net Café (strip mall).</li>
+                <li>Register on the computer in the dorm.</li>
+                <li>Buy an Umiushi Beef Bowl and bring it to Elizabeth.</li>
+              </ol>
+              <p class="rq-note">Unlocks #57.</p>
+            </div>
+          </details>
+          <details class="rq-quest">
+            <summary>
+              <span class="rq-no">#11</span>
+              <span class="rq-name">Please prevail in the Big Eater Challenge.</span>
+              <span class="rq-reward">Twilight Fragment x3</span>
+            </summary>
+            <div class="rq-body">
+              <dl class="rq-meta"><div><dt>Available</dt><dd>After #9</dd></div><div><dt>Deadline</dt><dd>None</dd></div><div><dt>Reward</dt><dd>Twilight Fragment x3</dd></div></dl>
+              <h3>How to complete</h3>
+              <ol class="rq-steps">
+                <li>Accept the request first.</li>
+                <li>Go to Wilduck Burger at night and take the challenge.</li>
+                <li>Choose, in order: &quot;Look away from the burgers&quot;, &quot;Eat without stopping&quot;, &quot;Imagine something sour&quot;.</li>
+              </ol>
+              <p class="rq-note">Unlocks the Weekend Wilduck Set (Saturdays and Sundays) and #56.</p>
+            </div>
+          </details>
+          <details class="rq-quest">
+            <summary>
+              <span class="rq-no">#12</span>
+              <span class="rq-name">Bring me pine resin.</span>
+              <span class="rq-reward">Toy Bow</span><span class="rq-tag is-deadline">Until 6/6</span>
+            </summary>
+            <div class="rq-body">
+              <dl class="rq-meta"><div><dt>Available</dt><dd>5/10</dd></div><div><dt>Deadline</dt><dd>6/6</dd></div><div><dt>Reward</dt><dd>Toy Bow</dd></div></dl>
+              <h3>How to complete</h3>
+              <ol class="rq-steps">
+                <li>Talk to Yukari in the dorm to get the item, then bring it to Elizabeth.</li>
+              </ol>
+              <p class="rq-note">Unlocks #13.</p>
+            </div>
+          </details>
+          <details class="rq-quest">
+            <summary>
+              <span class="rq-no">#13</span>
+              <span class="rq-name">Bring me a handheld game console.</span>
+              <span class="rq-reward">Pixel Vest</span><span class="rq-tag is-deadline">Until 6/6</span>
+            </summary>
+            <div class="rq-body">
+              <dl class="rq-meta"><div><dt>Available</dt><dd>After #12</dd></div><div><dt>Deadline</dt><dd>6/6</dd></div><div><dt>Reward</dt><dd>Pixel Vest</dd></div></dl>
+              <h3>How to complete</h3>
+              <ol class="rq-steps">
+                <li>Talk to Junpei in the dorm to get the item, then bring it to Elizabeth.</li>
+              </ol>
+            </div>
+          </details>
+          <details class="rq-quest">
+            <summary>
+              <span class="rq-no">#14</span>
+              <span class="rq-name">Retrieve the second old document.</span>
+              <span class="rq-reward">¥20,000</span>
+            </summary>
+            <div class="rq-body">
+              <dl class="rq-meta"><div><dt>Available</dt><dd>5/10</dd></div><div><dt>Deadline</dt><dd>None</dd></div><div><dt>Reward</dt><dd>¥20,000</dd></div></dl>
+              <h3>How to complete</h3>
+              <ol class="rq-steps">
+                <li>Climb Tartarus to Arqa Block 43F.</li>
+                <li>Report back to Elizabeth.</li>
+              </ol>
+            </div>
+          </details>
+          <details class="rq-quest">
+            <summary>
+              <span class="rq-no">#15</span>
+              <span class="rq-name">Shadow Hunting Milestone #2</span>
+              <span class="rq-reward">Umugi Water x3</span>
+            </summary>
+            <div class="rq-body">
+              <dl class="rq-meta"><div><dt>Available</dt><dd>After #3</dd></div><div><dt>Deadline</dt><dd>None</dd></div><div><dt>Reward</dt><dd>Umugi Water x3</dd></div></dl>
+              <h3>How to complete</h3>
+              <ol class="rq-steps">
+                <li>Defeat a total of 200 Shadows.</li>
+                <li>Report back to Elizabeth.</li>
+              </ol>
+              <p class="rq-note">Unlocks #22.</p>
+            </div>
+          </details>
+          <details class="rq-quest">
+            <summary>
+              <span class="rq-no">#16</span>
+              <span class="rq-name">Treasure Hunting Milestone #2</span>
+              <span class="rq-reward">Chewing Soul x2</span>
+            </summary>
+            <div class="rq-body">
+              <dl class="rq-meta"><div><dt>Available</dt><dd>After #4</dd></div><div><dt>Deadline</dt><dd>None</dd></div><div><dt>Reward</dt><dd>Chewing Soul x2</dd></div></dl>
+              <h3>How to complete</h3>
+              <ol class="rq-steps">
+                <li>Open a total of 100 treasure chests.</li>
+                <li>Report back to Elizabeth.</li>
+              </ol>
+              <p class="rq-note">Unlocks #32.</p>
+            </div>
+          </details>
+          <details class="rq-quest">
+            <summary>
+              <span class="rq-no">#17</span>
+              <span class="rq-name">Fusion Series #1: Emperor Oberon</span>
+              <span class="rq-reward">Female Uniforms (W)</span>
+            </summary>
+            <div class="rq-body">
+              <dl class="rq-meta"><div><dt>Available</dt><dd>After #5</dd></div><div><dt>Deadline</dt><dd>None</dd></div><div><dt>Reward</dt><dd>Female Uniforms (W)</dd></div></dl>
+              <h3>How to complete</h3>
+              <ol class="rq-steps">
+                <li>Fuse Silky + Archangel = Oberon.</li>
+                <li>The Oberon you show Elizabeth must know Mazio.</li>
+              </ol>
+              <p class="rq-note">Unlocks #25 and #31.</p>
+            </div>
+          </details>
+        </section>
+        <section class="rq-period" data-period="jun" aria-labelledby="rq-jun">
+          <h2 id="rq-jun">June <span>From 6/13 · 12 requests</span></h2>
+          <details class="rq-quest">
+            <summary>
+              <span class="rq-no">#18</span>
+              <span class="rq-name">I&#x27;d like to be gifted a bouquet of flowers.</span>
+              <span class="rq-reward">Female Winter Garb</span>
+            </summary>
+            <div class="rq-body">
+              <dl class="rq-meta"><div><dt>Available</dt><dd>6/13</dd></div><div><dt>Deadline</dt><dd>None</dd></div><div><dt>Reward</dt><dd>Female Winter Garb</dd></div></dl>
+              <h3>How to complete</h3>
+              <ol class="rq-steps">
+                <li>Buy a Rose Bouquet at Rafflesia, Port Island Station.</li>
+                <li>Bring it to Elizabeth.</li>
+              </ol>
+              <p class="rq-note">Unlocks #19.</p>
+            </div>
+          </details>
+          <details class="rq-quest">
+            <summary>
+              <span class="rq-no">#19</span>
+              <span class="rq-name">I want Jack Frost dolls.</span>
+              <span class="rq-reward">Twilight Fragment x3</span>
+            </summary>
+            <div class="rq-body">
+              <dl class="rq-meta"><div><dt>Available</dt><dd>After #18</dd></div><div><dt>Deadline</dt><dd>None</dd></div><div><dt>Reward</dt><dd>Twilight Fragment x3</dd></div></dl>
+              <h3>How to complete</h3>
+              <ol class="rq-steps">
+                <li>Win 3 Jack Frost dolls from the Crane Machine.</li>
+                <li>Bring them to Elizabeth.</li>
+              </ol>
+            </div>
+          </details>
+          <details class="rq-quest">
+            <summary>
+              <span class="rq-no">#20</span>
+              <span class="rq-name">Bring me some potent medicine.</span>
+              <span class="rq-reward">Steel Pipe</span>
+            </summary>
+            <div class="rq-body">
+              <dl class="rq-meta"><div><dt>Available</dt><dd>6/13</dd></div><div><dt>Deadline</dt><dd>None</dd></div><div><dt>Reward</dt><dd>Steel Pipe</dd></div></dl>
+              <h3>How to complete</h3>
+              <ol class="rq-steps">
+                <li>Get the medicine from the nurse&#x27;s office at Gekkoukan High School.</li>
+                <li>Bring it to Elizabeth.</li>
+              </ol>
+            </div>
+          </details>
+          <details class="rq-quest">
+            <summary>
+              <span class="rq-no">#21</span>
+              <span class="rq-name">Retrieve the third old document.</span>
+              <span class="rq-reward">¥30,000</span>
+            </summary>
+            <div class="rq-body">
+              <dl class="rq-meta"><div><dt>Available</dt><dd>6/13</dd></div><div><dt>Deadline</dt><dd>None</dd></div><div><dt>Reward</dt><dd>¥30,000</dd></div></dl>
+              <h3>How to complete</h3>
+              <ol class="rq-steps">
+                <li>Climb Tartarus to Arqa Block 69F.</li>
+                <li>Report back to Elizabeth.</li>
+              </ol>
+            </div>
+          </details>
+          <details class="rq-quest">
+            <summary>
+              <span class="rq-no">#22</span>
+              <span class="rq-name">Shadow Hunting Milestone #3</span>
+              <span class="rq-reward">Bead x3</span>
+            </summary>
+            <div class="rq-body">
+              <dl class="rq-meta"><div><dt>Available</dt><dd>After #15</dd></div><div><dt>Deadline</dt><dd>None</dd></div><div><dt>Reward</dt><dd>Bead x3</dd></div></dl>
+              <h3>How to complete</h3>
+              <ol class="rq-steps">
+                <li>Defeat a total of 300 Shadows.</li>
+                <li>Report back to Elizabeth.</li>
+              </ol>
+              <p class="rq-note">Unlocks #31.</p>
+            </div>
+          </details>
+          <details class="rq-quest">
+            <summary>
+              <span class="rq-no">#23</span>
+              <span class="rq-name">Persona Fusion Milestone</span>
+              <span class="rq-reward">Twilight Fragment x5</span>
+            </summary>
+            <div class="rq-body">
+              <dl class="rq-meta"><div><dt>Available</dt><dd>6/13</dd></div><div><dt>Deadline</dt><dd>None</dd></div><div><dt>Reward</dt><dd>Twilight Fragment x5</dd></div></dl>
+              <h3>How to complete</h3>
+              <ol class="rq-steps">
+                <li>Perform a total of 20 Persona fusions.</li>
+                <li>Report back to Elizabeth.</li>
+              </ol>
+              <p class="rq-note">Unlocks #33.</p>
+            </div>
+          </details>
+          <details class="rq-quest">
+            <summary>
+              <span class="rq-no">#24</span>
+              <span class="rq-name">Create a Persona that&#x27;s level 23 or above.</span>
+              <span class="rq-reward">Sugar Key</span>
+            </summary>
+            <div class="rq-body">
+              <dl class="rq-meta"><div><dt>Available</dt><dd>6/13</dd></div><div><dt>Deadline</dt><dd>None</dd></div><div><dt>Reward</dt><dd>Sugar Key</dd></div></dl>
+              <h3>How to complete</h3>
+              <ol class="rq-steps">
+                <li>Have a Persona at level 23 or higher in your stock.</li>
+                <li>Report back to Elizabeth.</li>
+              </ol>
+              <p class="rq-note">The Sugar Key allows King Frost to be fused.</p>
+            </div>
+          </details>
+          <details class="rq-quest">
+            <summary>
+              <span class="rq-no">#25</span>
+              <span class="rq-name">Fusion Series #2: Chariot Mithras</span>
+              <span class="rq-reward">Male Winter Garb</span>
+            </summary>
+            <div class="rq-body">
+              <dl class="rq-meta"><div><dt>Available</dt><dd>After #17</dd></div><div><dt>Deadline</dt><dd>None</dd></div><div><dt>Reward</dt><dd>Male Winter Garb</dd></div></dl>
+              <h3>How to complete</h3>
+              <ol class="rq-steps">
+                <li>Fuse Jack-o&#x27;-Lantern + Tam Lin = Mithras.</li>
+                <li>Level Mithras up to 26 (battles or Social Links).</li>
+                <li>Report back to Elizabeth.</li>
+              </ol>
+              <p class="rq-note">Unlocks #35.</p>
+            </div>
+          </details>
+          <details class="rq-quest">
+            <summary>
+              <span class="rq-no">#26</span>
+              <span class="rq-name">Bring me an Onimaru Kunitsuna.</span>
+              <span class="rq-reward">Crit Rate Boost Skill Card</span>
+            </summary>
+            <div class="rq-body">
+              <dl class="rq-meta"><div><dt>Available</dt><dd>6/13</dd></div><div><dt>Deadline</dt><dd>None</dd></div><div><dt>Reward</dt><dd>Crit Rate Boost Skill Card</dd></div></dl>
+              <h3>How to complete</h3>
+              <ol class="rq-steps">
+                <li>Reach the Locked Chest on Arqa 54F.</li>
+                <li>Open it with 3 Twilight Fragments to get the Onimaru Kunitsuna.</li>
+                <li>Bring it to Elizabeth.</li>
+              </ol>
+            </div>
+          </details>
+          <details class="rq-quest">
+            <summary>
+              <span class="rq-no">#27</span>
+              <span class="rq-name">Bring me a triangular sword.</span>
+              <span class="rq-reward">Gallant Sneakers</span><span class="rq-tag is-deadline">Until 7/5</span>
+            </summary>
+            <div class="rq-body">
+              <dl class="rq-meta"><div><dt>Available</dt><dd>6/13</dd></div><div><dt>Deadline</dt><dd>7/5</dd></div><div><dt>Reward</dt><dd>Gallant Sneakers</dd></div></dl>
+              <h3>How to complete</h3>
+              <ol class="rq-steps">
+                <li>Talk to Mitsuru in the dorm to get the item, then bring it to Elizabeth.</li>
+              </ol>
+              <p class="rq-note">Unlocks #28.</p>
+            </div>
+          </details>
+          <details class="rq-quest">
+            <summary>
+              <span class="rq-no">#28</span>
+              <span class="rq-name">Bring me a protein not for pros.</span>
+              <span class="rq-reward">Spiked Bat</span><span class="rq-tag is-deadline">Until 7/5</span>
+            </summary>
+            <div class="rq-body">
+              <dl class="rq-meta"><div><dt>Available</dt><dd>After #27</dd></div><div><dt>Deadline</dt><dd>7/5</dd></div><div><dt>Reward</dt><dd>Spiked Bat</dd></div></dl>
+              <h3>How to complete</h3>
+              <ol class="rq-steps">
+                <li>Talk to Akihiko in the dorm to get the item, then bring it to Elizabeth.</li>
+              </ol>
+            </div>
+          </details>
+          <details class="rq-quest">
+            <summary>
+              <span class="rq-no">#29</span>
+              <span class="rq-name">I want to look fashionable.</span>
+              <span class="rq-reward">Power Incense I x5</span><span class="rq-tag is-deadline">Until 7/5</span>
+            </summary>
+            <div class="rq-body">
+              <dl class="rq-meta"><div><dt>Available</dt><dd>6/13</dd></div><div><dt>Deadline</dt><dd>7/5</dd></div><div><dt>Reward</dt><dd>Power Incense I x5</dd></div></dl>
+              <h3>How to complete</h3>
+              <ol class="rq-steps">
+                <li>Accept the request first.</li>
+                <li>Buy the Designer Glasses at Escapade Luxuries in Club Escapade: ¥150,000, or ¥10,000 with the Black Quartz discount.</li>
+                <li>Bring them to Elizabeth.</li>
+              </ol>
+            </div>
+          </details>
+        </section>
+        <section class="rq-period" data-period="jul" aria-labelledby="rq-jul">
+          <h2 id="rq-jul">July <span>From 7/9 · 15 requests</span></h2>
+          <details class="rq-quest">
+            <summary>
+              <span class="rq-no">#30</span>
+              <span class="rq-name">Retrieve the fourth old document.</span>
+              <span class="rq-reward">¥40,000</span>
+            </summary>
+            <div class="rq-body">
+              <dl class="rq-meta"><div><dt>Available</dt><dd>7/9</dd></div><div><dt>Deadline</dt><dd>None</dd></div><div><dt>Reward</dt><dd>¥40,000</dd></div></dl>
+              <h3>How to complete</h3>
+              <ol class="rq-steps">
+                <li>Climb Tartarus to Yabbashah Block 91F.</li>
+                <li>Report back to Elizabeth.</li>
+              </ol>
+            </div>
+          </details>
+          <details class="rq-quest">
+            <summary>
+              <span class="rq-no">#31</span>
+              <span class="rq-name">Shadow Hunting Milestone #4</span>
+              <span class="rq-reward">Kamimusubi Water x2</span>
+            </summary>
+            <div class="rq-body">
+              <dl class="rq-meta"><div><dt>Available</dt><dd>After #22</dd></div><div><dt>Deadline</dt><dd>None</dd></div><div><dt>Reward</dt><dd>Kamimusubi Water x2</dd></div></dl>
+              <h3>How to complete</h3>
+              <ol class="rq-steps">
+                <li>Defeat a total of 450 Shadows.</li>
+                <li>Report back to Elizabeth.</li>
+              </ol>
+              <p class="rq-note">Unlocks #46.</p>
+            </div>
+          </details>
+          <details class="rq-quest">
+            <summary>
+              <span class="rq-no">#32</span>
+              <span class="rq-name">Treasure Hunting Milestone #3</span>
+              <span class="rq-reward">Snuff Soul x6</span>
+            </summary>
+            <div class="rq-body">
+              <dl class="rq-meta"><div><dt>Available</dt><dd>After #16</dd></div><div><dt>Deadline</dt><dd>None</dd></div><div><dt>Reward</dt><dd>Snuff Soul x6</dd></div></dl>
+              <h3>How to complete</h3>
+              <ol class="rq-steps">
+                <li>Open a total of 150 treasure chests.</li>
+                <li>Report back to Elizabeth.</li>
+              </ol>
+              <p class="rq-note">Unlocks #47.</p>
+            </div>
+          </details>
+          <details class="rq-quest">
+            <summary>
+              <span class="rq-no">#33</span>
+              <span class="rq-name">Persona Fusion Milestone #2</span>
+              <span class="rq-reward">Twilight Fragment x5</span>
+            </summary>
+            <div class="rq-body">
+              <dl class="rq-meta"><div><dt>Available</dt><dd>After #23</dd></div><div><dt>Deadline</dt><dd>None</dd></div><div><dt>Reward</dt><dd>Twilight Fragment x5</dd></div></dl>
+              <h3>How to complete</h3>
+              <ol class="rq-steps">
+                <li>Perform a total of 35 Persona fusions.</li>
+                <li>Report back to Elizabeth.</li>
+              </ol>
+              <p class="rq-note">Unlocks #48.</p>
+            </div>
+          </details>
+          <details class="rq-quest">
+            <summary>
+              <span class="rq-no">#34</span>
+              <span class="rq-name">Create a Persona with Torrent Shot.</span>
+              <span class="rq-reward">Attack Mirror x3</span>
+            </summary>
+            <div class="rq-body">
+              <dl class="rq-meta"><div><dt>Available</dt><dd>7/9</dd></div><div><dt>Deadline</dt><dd>None</dd></div><div><dt>Reward</dt><dd>Attack Mirror x3</dd></div></dl>
+              <h3>How to complete</h3>
+              <ol class="rq-steps">
+                <li>Option 1: fuse Nekomata + Berith = Naga, then level it up to 19 to learn Torrent Shot.</li>
+                <li>Option 2: use a Torrent Shot Skill Card from Shuffle Time or Mayoido Antiques.</li>
+                <li>Report back to Elizabeth.</li>
+              </ol>
+            </div>
+          </details>
+          <details class="rq-quest">
+            <summary>
+              <span class="rq-no">#35</span>
+              <span class="rq-name">Fusion Series #3: Hermit Mothman</span>
+              <span class="rq-reward">Maid Outfit (Mitsuru)</span>
+            </summary>
+            <div class="rq-body">
+              <dl class="rq-meta"><div><dt>Available</dt><dd>After #25</dd></div><div><dt>Deadline</dt><dd>None</dd></div><div><dt>Reward</dt><dd>Maid Outfit (Mitsuru)</dd></div></dl>
+              <h3>How to complete</h3>
+              <ol class="rq-steps">
+                <li>Fuse Hua Po (knowing Agilao) + Flauros = Mothman, so it inherits Agilao.</li>
+                <li>Or fuse Matador + Queen Medb = Mothman and use an Agilao Skill Card on it.</li>
+                <li>Report back to Elizabeth.</li>
+              </ol>
+            </div>
+          </details>
+          <details class="rq-quest">
+            <summary>
+              <span class="rq-no">#36</span>
+              <span class="rq-name">Defeat a rare Shadow #1</span>
+              <span class="rq-reward">Onyx x7</span>
+            </summary>
+            <div class="rq-body">
+              <dl class="rq-meta"><div><dt>Available</dt><dd>7/9</dd></div><div><dt>Deadline</dt><dd>None</dd></div><div><dt>Reward</dt><dd>Onyx x7</dd></div></dl>
+              <h3>How to complete</h3>
+              <ol class="rq-steps">
+                <li>Accept the request first.</li>
+                <li>Defeat a rare Shadow in Yabbashah Block to get a Rustic Coin.</li>
+                <li>Bring 1 Rustic Coin to Elizabeth.</li>
+              </ol>
+            </div>
+          </details>
+          <details class="rq-quest">
+            <summary>
+              <span class="rq-no">#37</span>
+              <span class="rq-name">Traverse the Monad Passage.</span>
+              <span class="rq-reward">Black Sword</span>
+            </summary>
+            <div class="rq-body">
+              <dl class="rq-meta"><div><dt>Available</dt><dd>After the Monad Door (Yabbashah 80F)</dd></div><div><dt>Deadline</dt><dd>None</dd></div><div><dt>Reward</dt><dd>Black Sword</dd></div></dl>
+              <h3>How to complete</h3>
+              <ol class="rq-steps">
+                <li>Clear the Monad Door on Yabbashah 80F.</li>
+                <li>Enter the Monad Passage on Yabbashah 91F and defeat every Shadow inside.</li>
+                <li>Report back to Elizabeth.</li>
+              </ol>
+            </div>
+          </details>
+          <details class="rq-quest">
+            <summary>
+              <span class="rq-no">#38</span>
+              <span class="rq-name">I want to eat some chilled taiyaki.</span>
+              <span class="rq-reward">Nihil Cloth</span>
+            </summary>
+            <div class="rq-body">
+              <dl class="rq-meta"><div><dt>Available</dt><dd>7/9</dd></div><div><dt>Deadline</dt><dd>None</dd></div><div><dt>Reward</dt><dd>Nihil Cloth</dd></div></dl>
+              <h3>How to complete</h3>
+              <ol class="rq-steps">
+                <li>Buy the School X Site Note from the Suspicious Man in Club Escapade.</li>
+                <li>Use its URL on the shared computer in the dorm.</li>
+                <li>Buy Lukewarm Taiyaki from the school vendor.</li>
+                <li>Put it in the dorm refrigerator to chill it, then bring it to Elizabeth.</li>
+              </ol>
+              <p class="rq-note">Unlocks #52.</p>
+            </div>
+          </details>
+          <details class="rq-quest">
+            <summary>
+              <span class="rq-no">#39</span>
+              <span class="rq-name">Let me hear music unique to Gekkoukan.</span>
+              <span class="rq-reward">Female Uniforms (S)</span>
+            </summary>
+            <div class="rq-body">
+              <dl class="rq-meta"><div><dt>Available</dt><dd>7/9</dd></div><div><dt>Deadline</dt><dd>None</dd></div><div><dt>Reward</dt><dd>Female Uniforms (S)</dd></div></dl>
+              <h3>How to complete</h3>
+              <ol class="rq-steps">
+                <li>Go to the PA Room next to the Class 2F hallway at Gekkoukan High School and enter it.</li>
+                <li>Report back to Elizabeth.</li>
+              </ol>
+              <p class="rq-note">Unlocks #66.</p>
+            </div>
+          </details>
+          <details class="rq-quest">
+            <summary>
+              <span class="rq-no">#40</span>
+              <span class="rq-name">I&#x27;d like to see a pair of Max Safety Shoes.</span>
+              <span class="rq-reward">Twilight Fragment x3</span>
+            </summary>
+            <div class="rq-body">
+              <dl class="rq-meta"><div><dt>Available</dt><dd>7/9</dd></div><div><dt>Deadline</dt><dd>None</dd></div><div><dt>Reward</dt><dd>Twilight Fragment x3</dd></div></dl>
+              <h3>How to complete</h3>
+              <ol class="rq-steps">
+                <li>Buy the Max Safety Shoes from Tanaka&#x27;s Amazing Commodities for ¥9,800 (available on 7/12).</li>
+                <li>Bring them to Elizabeth.</li>
+              </ol>
+              <p class="rq-note">Unlocks #41.</p>
+            </div>
+          </details>
+          <details class="rq-quest">
+            <summary>
+              <span class="rq-no">#41</span>
+              <span class="rq-name">Bring me the mysterious person&#x27;s autograph.</span>
+              <span class="rq-reward">Nihil Blade</span>
+            </summary>
+            <div class="rq-body">
+              <dl class="rq-meta"><div><dt>Available</dt><dd>After #40</dd></div><div><dt>Deadline</dt><dd>None</dd></div><div><dt>Reward</dt><dd>Nihil Blade</dd></div></dl>
+              <h3>How to complete</h3>
+              <ol class="rq-steps">
+                <li>Start President Tanaka&#x27;s Social Link (Devil).</li>
+                <li>Bring the autograph to Elizabeth.</li>
+              </ol>
+            </div>
+          </details>
+          <details class="rq-quest">
+            <summary>
+              <span class="rq-no">#42</span>
+              <span class="rq-name">Please feed the cat.</span>
+              <span class="rq-reward">Male Summer Garb</span>
+            </summary>
+            <div class="rq-body">
+              <dl class="rq-meta"><div><dt>Available</dt><dd>7/9</dd></div><div><dt>Deadline</dt><dd>None</dd></div><div><dt>Reward</dt><dd>Male Summer Garb</dd></div></dl>
+              <h3>How to complete</h3>
+              <ol class="rq-steps">
+                <li>Buy Super Cat Food at Aohige Pharmacy.</li>
+                <li>Feed the weak cat at the Port Island Station Outskirts 4 times.</li>
+                <li>Report back to Elizabeth.</li>
+              </ol>
+            </div>
+          </details>
+          <details class="rq-quest">
+            <summary>
+              <span class="rq-no">#43</span>
+              <span class="rq-name">Bring me a Christmas star.</span>
+              <span class="rq-reward">Jack&#x27;s Gloves</span><span class="rq-tag is-deadline">Until 8/4</span>
+            </summary>
+            <div class="rq-body">
+              <dl class="rq-meta"><div><dt>Available</dt><dd>7/9</dd></div><div><dt>Deadline</dt><dd>8/4</dd></div><div><dt>Reward</dt><dd>Jack&#x27;s Gloves</dd></div></dl>
+              <h3>How to complete</h3>
+              <ol class="rq-steps">
+                <li>Talk to Fuuka in the dorm to get the item, then bring it to Elizabeth.</li>
+              </ol>
+            </div>
+          </details>
+          <details class="rq-quest">
+            <summary>
+              <span class="rq-no">#44</span>
+              <span class="rq-name">I wish to feel the ocean.</span>
+              <span class="rq-reward">Amethyst x5</span>
+            </summary>
+            <div class="rq-body">
+              <dl class="rq-meta"><div><dt>Available</dt><dd>7/9</dd></div><div><dt>Deadline</dt><dd>None</dd></div><div><dt>Reward</dt><dd>Amethyst x5</dd></div></dl>
+              <h3>How to complete</h3>
+              <ol class="rq-steps">
+                <li>On Yakushima (7/20), pick up one of these from the beach:</li>
+                <li class="rq-sub">Pretty Seashell, near the left side of the wooden bridge</li>
+                <li class="rq-sub">Strange Seaweed, in the water near the right side of the wooden bridge</li>
+                <li class="rq-sub">Yakushima Wood, from the driftwood on the shore near Fuuka</li>
+                <li class="rq-sub">Small Crab, in the water near the rocks</li>
+                <li>Only one is needed. Bring it to Elizabeth.</li>
+              </ol>
+            </div>
+          </details>
+        </section>
+        <section class="rq-period" data-period="aug" aria-labelledby="rq-aug">
+          <h2 id="rq-aug">August <span>From 8/8 · 14 requests</span></h2>
+          <details class="rq-quest">
+            <summary>
+              <span class="rq-no">#45</span>
+              <span class="rq-name">Retrieve the fifth old document.</span>
+              <span class="rq-reward">¥50,000</span>
+            </summary>
+            <div class="rq-body">
+              <dl class="rq-meta"><div><dt>Available</dt><dd>8/8</dd></div><div><dt>Deadline</dt><dd>None</dd></div><div><dt>Reward</dt><dd>¥50,000</dd></div></dl>
+              <h3>How to complete</h3>
+              <ol class="rq-steps">
+                <li>Climb Tartarus to Yabbashah Block 118F.</li>
+                <li>Report back to Elizabeth.</li>
+              </ol>
+            </div>
+          </details>
+          <details class="rq-quest">
+            <summary>
+              <span class="rq-no">#46</span>
+              <span class="rq-name">Shadow Hunting Milestone #5</span>
+              <span class="rq-reward">Bead Chain x2</span>
+            </summary>
+            <div class="rq-body">
+              <dl class="rq-meta"><div><dt>Available</dt><dd>After #31</dd></div><div><dt>Deadline</dt><dd>None</dd></div><div><dt>Reward</dt><dd>Bead Chain x2</dd></div></dl>
+              <h3>How to complete</h3>
+              <ol class="rq-steps">
+                <li>Defeat a total of 600 Shadows.</li>
+                <li>Report back to Elizabeth.</li>
+              </ol>
+              <p class="rq-note">Unlocks #60.</p>
+            </div>
+          </details>
+          <details class="rq-quest">
+            <summary>
+              <span class="rq-no">#47</span>
+              <span class="rq-name">Treasure Hunting Milestone #4</span>
+              <span class="rq-reward">Precious Egg x2</span>
+            </summary>
+            <div class="rq-body">
+              <dl class="rq-meta"><div><dt>Available</dt><dd>After #32</dd></div><div><dt>Deadline</dt><dd>None</dd></div><div><dt>Reward</dt><dd>Precious Egg x2</dd></div></dl>
+              <h3>How to complete</h3>
+              <ol class="rq-steps">
+                <li>Open a total of 200 treasure chests.</li>
+                <li>Report back to Elizabeth.</li>
+              </ol>
+            </div>
+          </details>
+          <details class="rq-quest">
+            <summary>
+              <span class="rq-no">#48</span>
+              <span class="rq-name">Persona Fusion Milestone #3</span>
+              <span class="rq-reward">Twilight Fragment x5</span>
+            </summary>
+            <div class="rq-body">
+              <dl class="rq-meta"><div><dt>Available</dt><dd>After #33</dd></div><div><dt>Deadline</dt><dd>None</dd></div><div><dt>Reward</dt><dd>Twilight Fragment x5</dd></div></dl>
+              <h3>How to complete</h3>
+              <ol class="rq-steps">
+                <li>Perform a total of 50 Persona fusions.</li>
+                <li>Report back to Elizabeth.</li>
+              </ol>
+            </div>
+          </details>
+          <details class="rq-quest">
+            <summary>
+              <span class="rq-no">#49</span>
+              <span class="rq-name">Create a Persona that&#x27;s level 38 or above.</span>
+              <span class="rq-reward">Marionette</span>
+            </summary>
+            <div class="rq-body">
+              <dl class="rq-meta"><div><dt>Available</dt><dd>8/8</dd></div><div><dt>Deadline</dt><dd>None</dd></div><div><dt>Reward</dt><dd>Marionette</dd></div></dl>
+              <h3>How to complete</h3>
+              <ol class="rq-steps">
+                <li>Have a Persona at level 38 or higher in your stock.</li>
+                <li>Report back to Elizabeth.</li>
+              </ol>
+              <p class="rq-note">The Marionette allows Nebiros to be fused.</p>
+            </div>
+          </details>
+          <details class="rq-quest">
+            <summary>
+              <span class="rq-no">#50</span>
+              <span class="rq-name">Perform King and I.</span>
+              <span class="rq-reward">Guard Incense II x3</span>
+            </summary>
+            <div class="rq-body">
+              <dl class="rq-meta"><div><dt>Available</dt><dd>8/8</dd></div><div><dt>Deadline</dt><dd>None</dd></div><div><dt>Reward</dt><dd>Guard Incense II x3</dd></div></dl>
+              <h3>How to complete</h3>
+              <ol class="rq-steps">
+                <li>Have King Frost (needs the Sugar Key from #24) and Black Frost in your stock at the same time.</li>
+                <li>Use the Fusion Spell &quot;King and I&quot; (a Theurgy) in battle.</li>
+                <li>Report back to Elizabeth.</li>
+              </ol>
+            </div>
+          </details>
+          <details class="rq-quest">
+            <summary>
+              <span class="rq-no">#51</span>
+              <span class="rq-name">Bring me an Outenta Mitsuyo.</span>
+              <span class="rq-reward">Multi-Target Boost Skill Card</span>
+            </summary>
+            <div class="rq-body">
+              <dl class="rq-meta"><div><dt>Available</dt><dd>8/8</dd></div><div><dt>Deadline</dt><dd>None</dd></div><div><dt>Reward</dt><dd>Multi-Target Boost Skill Card</dd></div></dl>
+              <h3>How to complete</h3>
+              <ol class="rq-steps">
+                <li>At Mayoido Antiques, create it from a Nihil Blade + Black Quartz x5.</li>
+                <li>Bring it to Elizabeth.</li>
+              </ol>
+              <p class="rq-note">The Nihil Blade is the reward from #41.</p>
+            </div>
+          </details>
+          <details class="rq-quest">
+            <summary>
+              <span class="rq-no">#52</span>
+              <span class="rq-name">I&#x27;d like to try a home-cooked meal.</span>
+              <span class="rq-reward">Legendary Cleaver</span>
+            </summary>
+            <div class="rq-body">
+              <dl class="rq-meta"><div><dt>Available</dt><dd>After #38</dd></div><div><dt>Deadline</dt><dd>None</dd></div><div><dt>Reward</dt><dd>Legendary Cleaver</dd></div></dl>
+              <h3>How to complete</h3>
+              <ol class="rq-steps">
+                <li>Cook a meal with someone in the dorm kitchen.</li>
+                <li>Give the meal to Elizabeth.</li>
+              </ol>
+              <p class="rq-note">Unlocks #53.</p>
+            </div>
+          </details>
+          <details class="rq-quest">
+            <summary>
+              <span class="rq-no">#53</span>
+              <span class="rq-name">I&#x27;d like to see a mysterious potato.</span>
+              <span class="rq-reward">Ergotite Shard</span>
+            </summary>
+            <div class="rq-body">
+              <dl class="rq-meta"><div><dt>Available</dt><dd>After #52</dd></div><div><dt>Deadline</dt><dd>None</dd></div><div><dt>Reward</dt><dd>Ergotite Shard</dd></div></dl>
+              <h3>How to complete</h3>
+              <ol class="rq-steps">
+                <li>Plant a Buff Potato Sprout in the dorm rooftop garden.</li>
+                <li>Grow it into a Tarukaja Potato.</li>
+                <li>Give it to Elizabeth.</li>
+              </ol>
+            </div>
+          </details>
+          <details class="rq-quest">
+            <summary>
+              <span class="rq-no">#54</span>
+              <span class="rq-name">Attempt a hundred shrine visits.</span>
+              <span class="rq-reward">Lime Swimwear (Fuuka)</span>
+            </summary>
+            <div class="rq-body">
+              <dl class="rq-meta"><div><dt>Available</dt><dd>8/8</dd></div><div><dt>Deadline</dt><dd>None</dd></div><div><dt>Reward</dt><dd>Lime Swimwear (Fuuka)</dd></div></dl>
+              <h3>How to complete</h3>
+              <ol class="rq-steps">
+                <li>Pray at Naganaki Shrine on 3 separate days.</li>
+                <li>Praying takes no time, so you can do it before another activity.</li>
+                <li>Report back to Elizabeth.</li>
+              </ol>
+              <p class="rq-note">Unlocks #67.</p>
+            </div>
+          </details>
+          <details class="rq-quest">
+            <summary>
+              <span class="rq-no">#55</span>
+              <span class="rq-name">I&#x27;d like to see proof of a bond.</span>
+              <span class="rq-reward">Space Badge</span>
+            </summary>
+            <div class="rq-body">
+              <dl class="rq-meta"><div><dt>Available</dt><dd>8/8</dd></div><div><dt>Deadline</dt><dd>None</dd></div><div><dt>Reward</dt><dd>Space Badge</dd></div></dl>
+              <h3>How to complete</h3>
+              <ol class="rq-steps">
+                <li>Max out any one Social Link.</li>
+                <li>Report back to Elizabeth.</li>
+              </ol>
+            </div>
+          </details>
+          <details class="rq-quest">
+            <summary>
+              <span class="rq-no">#56</span>
+              <span class="rq-name">Look for the drink with my name.</span>
+              <span class="rq-reward">AS Generic Material</span>
+            </summary>
+            <div class="rq-body">
+              <dl class="rq-meta"><div><dt>Available</dt><dd>After #11</dd></div><div><dt>Deadline</dt><dd>None</dd></div><div><dt>Reward</dt><dd>AS Generic Material</dd></div></dl>
+              <h3>How to complete</h3>
+              <ol class="rq-steps">
+                <li>Raise Charm high enough.</li>
+                <li>Go to Que Sera Sera at the Port Island Station Outskirts and get the drink.</li>
+                <li>Bring it to Elizabeth.</li>
+              </ol>
+            </div>
+          </details>
+          <details class="rq-quest">
+            <summary>
+              <span class="rq-no">#57</span>
+              <span class="rq-name">I&#x27;d like to try Aojiru.</span>
+              <span class="rq-reward">Twilight Fragment x8</span>
+            </summary>
+            <div class="rq-body">
+              <dl class="rq-meta"><div><dt>Available</dt><dd>After #10</dd></div><div><dt>Deadline</dt><dd>None</dd></div><div><dt>Reward</dt><dd>Twilight Fragment x8</dd></div></dl>
+              <h3>How to complete</h3>
+              <ol class="rq-steps">
+                <li>Talk to the owner of Aohige Pharmacy.</li>
+                <li>Get the Vintage Yagen from Mayoido Antiques.</li>
+                <li>Trade it to the pharmacy owner for the True Aohige Aojiru.</li>
+                <li>Bring it to Elizabeth.</li>
+              </ol>
+              <p class="rq-note">Unlocks new items for sale at Aohige Pharmacy.</p>
+            </div>
+          </details>
+          <details class="rq-quest">
+            <summary>
+              <span class="rq-no">#58</span>
+              <span class="rq-name">I wish to become a straw millionaire.</span>
+              <span class="rq-reward">Turquoise x20</span><span class="rq-tag is-deadline">Until 8/31</span>
+            </summary>
+            <div class="rq-body">
+              <dl class="rq-meta"><div><dt>Available</dt><dd>8/8</dd></div><div><dt>Deadline</dt><dd>8/31</dd></div><div><dt>Reward</dt><dd>Turquoise x20</dd></div></dl>
+              <h3>How to complete</h3>
+              <ol class="rq-steps">
+                <li>Accept the request: Elizabeth gives you a Bandage Wrap.</li>
+                <li>Trade the Bandage Wrap to the delinquent at the Port Island Station Outskirts for a Student Handbook.</li>
+                <li>Trade the Student Handbook to the student at Port Island Station for Irresistible Catnip.</li>
+                <li>Trade the Irresistible Catnip to the boy at the strip mall for a Cat Ear Headband.</li>
+                <li>Bring the Cat Ear Headband to Elizabeth.</li>
+              </ol>
+            </div>
+          </details>
+        </section>
+        <section class="rq-period" data-period="sep" aria-labelledby="rq-sep">
+          <h2 id="rq-sep">September <span>From 9/10 · 11 requests</span></h2>
+          <details class="rq-quest">
+            <summary>
+              <span class="rq-no">#59</span>
+              <span class="rq-name">Retrieve the sixth old document.</span>
+              <span class="rq-reward">¥70,000</span>
+            </summary>
+            <div class="rq-body">
+              <dl class="rq-meta"><div><dt>Available</dt><dd>9/10</dd></div><div><dt>Deadline</dt><dd>None</dd></div><div><dt>Reward</dt><dd>¥70,000</dd></div></dl>
+              <h3>How to complete</h3>
+              <ol class="rq-steps">
+                <li>Climb Tartarus to Yabbashah Block 144F.</li>
+                <li>Report back to Elizabeth.</li>
+              </ol>
+            </div>
+          </details>
+          <details class="rq-quest">
+            <summary>
+              <span class="rq-no">#60</span>
+              <span class="rq-name">Shadow Hunting Milestone #6</span>
+              <span class="rq-reward">Soma</span>
+            </summary>
+            <div class="rq-body">
+              <dl class="rq-meta"><div><dt>Available</dt><dd>After #46</dd></div><div><dt>Deadline</dt><dd>None</dd></div><div><dt>Reward</dt><dd>Soma</dd></div></dl>
+              <h3>How to complete</h3>
+              <ol class="rq-steps">
+                <li>Defeat a total of 800 Shadows.</li>
+                <li>Report back to Elizabeth.</li>
+              </ol>
+            </div>
+          </details>
+          <details class="rq-quest">
+            <summary>
+              <span class="rq-no">#61</span>
+              <span class="rq-name">Create a Persona that&#x27;s level 46 or above.</span>
+              <span class="rq-reward">Atrophying Sutra x2</span>
+            </summary>
+            <div class="rq-body">
+              <dl class="rq-meta"><div><dt>Available</dt><dd>9/10</dd></div><div><dt>Deadline</dt><dd>None</dd></div><div><dt>Reward</dt><dd>Atrophying Sutra x2</dd></div></dl>
+              <h3>How to complete</h3>
+              <ol class="rq-steps">
+                <li>Have a Persona at level 46 or higher in your stock.</li>
+                <li>Report back to Elizabeth.</li>
+              </ol>
+            </div>
+          </details>
+          <details class="rq-quest">
+            <summary>
+              <span class="rq-no">#62</span>
+              <span class="rq-name">Fusion Series #4: Lovers Titania</span>
+              <span class="rq-reward">Male Uniforms (S)</span>
+            </summary>
+            <div class="rq-body">
+              <dl class="rq-meta"><div><dt>Available</dt><dd>9/10</dd></div><div><dt>Deadline</dt><dd>None</dd></div><div><dt>Reward</dt><dd>Male Uniforms (S)</dd></div></dl>
+              <h3>How to complete</h3>
+              <ol class="rq-steps">
+                <li>Fuse Black Frost (knowing Matarukaja) + Dominion or Throne = Titania.</li>
+                <li>Report back to Elizabeth.</li>
+              </ol>
+              <p class="rq-note">Unlocks #71.</p>
+            </div>
+          </details>
+          <details class="rq-quest">
+            <summary>
+              <span class="rq-no">#63</span>
+              <span class="rq-name">Fusion Series #5: Magician Rangda</span>
+              <span class="rq-reward">Female Summer Garb</span>
+            </summary>
+            <div class="rq-body">
+              <dl class="rq-meta"><div><dt>Available</dt><dd>9/10</dd></div><div><dt>Deadline</dt><dd>None</dd></div><div><dt>Reward</dt><dd>Female Summer Garb</dd></div></dl>
+              <h3>How to complete</h3>
+              <ol class="rq-steps">
+                <li>Fuse Thoth + Girimekhala = Rangda.</li>
+                <li>Level Rangda up to 54 or higher (battles or Social Links).</li>
+                <li>Report back to Elizabeth.</li>
+              </ol>
+              <p class="rq-note">Unlocks #72.</p>
+            </div>
+          </details>
+          <details class="rq-quest">
+            <summary>
+              <span class="rq-no">#64</span>
+              <span class="rq-name">Defeat a rare Shadow #2</span>
+              <span class="rq-reward">Topaz x7</span>
+            </summary>
+            <div class="rq-body">
+              <dl class="rq-meta"><div><dt>Available</dt><dd>9/10</dd></div><div><dt>Deadline</dt><dd>None</dd></div><div><dt>Reward</dt><dd>Topaz x7</dd></div></dl>
+              <h3>How to complete</h3>
+              <ol class="rq-steps">
+                <li>Accept the request first.</li>
+                <li>Defeat a rare Shadow in Tziah Block to get a Sumptuous Coin.</li>
+                <li>Bring 1 Sumptuous Coin to Elizabeth.</li>
+              </ol>
+            </div>
+          </details>
+          <details class="rq-quest">
+            <summary>
+              <span class="rq-no">#65</span>
+              <span class="rq-name">Bring me an Ote-gine.</span>
+              <span class="rq-reward">Quality Nihil Ore</span>
+            </summary>
+            <div class="rq-body">
+              <dl class="rq-meta"><div><dt>Available</dt><dd>9/10</dd></div><div><dt>Deadline</dt><dd>None</dd></div><div><dt>Reward</dt><dd>Quality Nihil Ore</dd></div></dl>
+              <h3>How to complete</h3>
+              <ol class="rq-steps">
+                <li>Open the Valuable Chest on Tziah 143F to get the Ote-gine.</li>
+                <li>Bring it to Elizabeth.</li>
+              </ol>
+            </div>
+          </details>
+          <details class="rq-quest">
+            <summary>
+              <span class="rq-no">#66</span>
+              <span class="rq-name">Bring me a giant, creepy doll.</span>
+              <span class="rq-reward">Quality Nihil Blade</span>
+            </summary>
+            <div class="rq-body">
+              <dl class="rq-meta"><div><dt>Available</dt><dd>After #39</dd></div><div><dt>Deadline</dt><dd>None</dd></div><div><dt>Reward</dt><dd>Quality Nihil Blade</dd></div></dl>
+              <h3>How to complete</h3>
+              <ol class="rq-steps">
+                <li>Check the Laboratory in the 1F Laboratory Hallway at Gekkoukan High School.</li>
+                <li>Bring the doll to Elizabeth.</li>
+              </ol>
+            </div>
+          </details>
+          <details class="rq-quest">
+            <summary>
+              <span class="rq-no">#67</span>
+              <span class="rq-name">Find me a beautiful tile.</span>
+              <span class="rq-reward">Scrub Brush</span>
+            </summary>
+            <div class="rq-body">
+              <dl class="rq-meta"><div><dt>Available</dt><dd>After #54</dd></div><div><dt>Deadline</dt><dd>None</dd></div><div><dt>Reward</dt><dd>Scrub Brush</dd></div></dl>
+              <h3>How to complete</h3>
+              <ol class="rq-steps">
+                <li>Raise Courage high enough.</li>
+                <li>Go to the Mahjong Club &quot;Red Hawk&quot; at the Port Island Station Outskirts.</li>
+                <li>Pick &quot;rock&quot; to win the tile, then bring it to Elizabeth.</li>
+              </ol>
+            </div>
+          </details>
+          <details class="rq-quest">
+            <summary>
+              <span class="rq-no">#68</span>
+              <span class="rq-name">Bring me a fruit knife.</span>
+              <span class="rq-reward">Bus Stop Sign</span><span class="rq-tag is-deadline">Until 10/2</span>
+            </summary>
+            <div class="rq-body">
+              <dl class="rq-meta"><div><dt>Available</dt><dd>9/10</dd></div><div><dt>Deadline</dt><dd>10/2</dd></div><div><dt>Reward</dt><dd>Bus Stop Sign</dd></div></dl>
+              <h3>How to complete</h3>
+              <ol class="rq-steps">
+                <li>Talk to Shinjiro in the dorm to get the item, then bring it to Elizabeth.</li>
+              </ol>
+              <p class="rq-note">Unlocks #69.</p>
+            </div>
+          </details>
+          <details class="rq-quest">
+            <summary>
+              <span class="rq-no">#69</span>
+              <span class="rq-name">Bring me oil.</span>
+              <span class="rq-reward">Rocket Punch</span><span class="rq-tag is-deadline">Until 10/2</span>
+            </summary>
+            <div class="rq-body">
+              <dl class="rq-meta"><div><dt>Available</dt><dd>After #68</dd></div><div><dt>Deadline</dt><dd>10/2</dd></div><div><dt>Reward</dt><dd>Rocket Punch</dd></div></dl>
+              <h3>How to complete</h3>
+              <ol class="rq-steps">
+                <li>Talk to Aigis in the dorm to get the item, then bring it to Elizabeth.</li>
+              </ol>
+            </div>
+          </details>
+        </section>
+        <section class="rq-period" data-period="oct" aria-labelledby="rq-oct">
+          <h2 id="rq-oct">October <span>From 10/6 · 7 requests</span></h2>
+          <details class="rq-quest">
+            <summary>
+              <span class="rq-no">#70</span>
+              <span class="rq-name">Retrieve the seventh old document.</span>
+              <span class="rq-reward">¥90,000</span>
+            </summary>
+            <div class="rq-body">
+              <dl class="rq-meta"><div><dt>Available</dt><dd>10/6</dd></div><div><dt>Deadline</dt><dd>None</dd></div><div><dt>Reward</dt><dd>¥90,000</dd></div></dl>
+              <h3>How to complete</h3>
+              <ol class="rq-steps">
+                <li>Climb Tartarus to Tziah Block 172F.</li>
+                <li>Report back to Elizabeth.</li>
+              </ol>
+            </div>
+          </details>
+          <details class="rq-quest">
+            <summary>
+              <span class="rq-no">#71</span>
+              <span class="rq-name">Fusion Series #6: Strength Siegfried</span>
+              <span class="rq-reward">Sky Sundress (Aigis)</span>
+            </summary>
+            <div class="rq-body">
+              <dl class="rq-meta"><div><dt>Available</dt><dd>After #62</dd></div><div><dt>Deadline</dt><dd>None</dd></div><div><dt>Reward</dt><dd>Sky Sundress (Aigis)</dd></div></dl>
+              <h3>How to complete</h3>
+              <ol class="rq-steps">
+                <li>Fuse Hanuman (knowing Endure) + Atavaka = Siegfried.</li>
+                <li>Or fuse Hecatoncheires (level 48, knowing Endure) + Shiki-Ouji = Siegfried.</li>
+                <li>Report back to Elizabeth.</li>
+              </ol>
+            </div>
+          </details>
+          <details class="rq-quest">
+            <summary>
+              <span class="rq-no">#72</span>
+              <span class="rq-name">Fusion Series #7: Hierophant Daisoujou</span>
+              <span class="rq-reward">Blue Shorts (protagonist)</span>
+            </summary>
+            <div class="rq-body">
+              <dl class="rq-meta"><div><dt>Available</dt><dd>After #63</dd></div><div><dt>Deadline</dt><dd>None</dd></div><div><dt>Reward</dt><dd>Blue Shorts (protagonist)</dd></div></dl>
+              <h3>How to complete</h3>
+              <ol class="rq-steps">
+                <li>Fuse Rangda + Succubus = Suzaku, then level it up to 56 to learn Regenerate 3.</li>
+                <li>Fuse Suzaku (knowing Regenerate 3) + Hariti or Hecatoncheires = Daisoujou.</li>
+                <li>Alternative: Qitian Dasheng (knowing Regenerate 3) + Thunderbird = Daisoujou.</li>
+                <li>Report back to Elizabeth.</li>
+              </ol>
+            </div>
+          </details>
+          <details class="rq-quest">
+            <summary>
+              <span class="rq-no">#73</span>
+              <span class="rq-name">Bring me a Mikazuki Munechika.</span>
+              <span class="rq-reward">Endure Skill Card</span>
+            </summary>
+            <div class="rq-body">
+              <dl class="rq-meta"><div><dt>Available</dt><dd>10/6</dd></div><div><dt>Deadline</dt><dd>None</dd></div><div><dt>Reward</dt><dd>Endure Skill Card</dd></div></dl>
+              <h3>How to complete</h3>
+              <ol class="rq-steps">
+                <li>At Mayoido Antiques, create it from a Quality Nihil Blade + Emerald x3 + Silver Quartz x2.</li>
+                <li>Bring it to Elizabeth.</li>
+              </ol>
+              <p class="rq-note">The Quality Nihil Blade is the reward from #66.</p>
+            </div>
+          </details>
+          <details class="rq-quest">
+            <summary>
+              <span class="rq-no">#74</span>
+              <span class="rq-name">I&#x27;d like to try sushi.</span>
+              <span class="rq-reward">Ergotite Chunk</span>
+            </summary>
+            <div class="rq-body">
+              <dl class="rq-meta"><div><dt>Available</dt><dd>10/6</dd></div><div><dt>Deadline</dt><dd>None</dd></div><div><dt>Reward</dt><dd>Ergotite Chunk</dd></div></dl>
+              <h3>How to complete</h3>
+              <ol class="rq-steps">
+                <li>Raise Academics high enough.</li>
+                <li>Check the Inari Shrine at Naganaki Shrine.</li>
+                <li>Bring the sushi to Elizabeth.</li>
+              </ol>
+            </div>
+          </details>
+          <details class="rq-quest">
+            <summary>
+              <span class="rq-no">#75</span>
+              <span class="rq-name">Bring me a Sengoku-era helm.</span>
+              <span class="rq-reward">Twilight Fragment x7</span>
+            </summary>
+            <div class="rq-body">
+              <dl class="rq-meta"><div><dt>Available</dt><dd>10/6</dd></div><div><dt>Deadline</dt><dd>None</dd></div><div><dt>Reward</dt><dd>Twilight Fragment x7</dd></div></dl>
+              <h3>How to complete</h3>
+              <ol class="rq-steps">
+                <li>Talk to Mr. Ono in the Faculty Office at Gekkoukan High School.</li>
+                <li>Visit the Faculty Office on 9 separate days.</li>
+                <li>Bring the helm to Elizabeth.</li>
+              </ol>
+            </div>
+          </details>
+          <details class="rq-quest">
+            <summary>
+              <span class="rq-no">#76</span>
+              <span class="rq-name">Bring me a glasses wipe.</span>
+              <span class="rq-reward">Garnet x5</span><span class="rq-tag is-deadline">Until 11/6</span>
+            </summary>
+            <div class="rq-body">
+              <dl class="rq-meta"><div><dt>Available</dt><dd>10/6</dd></div><div><dt>Deadline</dt><dd>11/6</dd></div><div><dt>Reward</dt><dd>Garnet x5</dd></div></dl>
+              <h3>How to complete</h3>
+              <ol class="rq-steps">
+                <li>Talk to Ikutsuki in the dorm to get the item, then bring it to Elizabeth.</li>
+              </ol>
+            </div>
+          </details>
+        </section>
+        <section class="rq-period" data-period="nov" aria-labelledby="rq-nov">
+          <h2 id="rq-nov">November <span>From 11/6 · 12 requests</span></h2>
+          <details class="rq-quest">
+            <summary>
+              <span class="rq-no">#82</span>
+              <span class="rq-name">Retrieve the last old document.</span>
+              <span class="rq-reward">¥120,000</span>
+            </summary>
+            <div class="rq-body">
+              <dl class="rq-meta"><div><dt>Available</dt><dd>11/6</dd></div><div><dt>Deadline</dt><dd>None</dd></div><div><dt>Reward</dt><dd>¥120,000</dd></div></dl>
+              <h3>How to complete</h3>
+              <ol class="rq-steps">
+                <li>Climb Tartarus to Harabah Block 198F.</li>
+                <li>Report back to Elizabeth.</li>
+              </ol>
+            </div>
+          </details>
+          <details class="rq-quest">
+            <summary>
+              <span class="rq-no">#84</span>
+              <span class="rq-name">Create a Persona with Tempest Slash.</span>
+              <span class="rq-reward">Empowering Sutra x3</span>
+            </summary>
+            <div class="rq-body">
+              <dl class="rq-meta"><div><dt>Available</dt><dd>11/6</dd></div><div><dt>Deadline</dt><dd>None</dd></div><div><dt>Reward</dt><dd>Empowering Sutra x3</dd></div></dl>
+              <h3>How to complete</h3>
+              <ol class="rq-steps">
+                <li>Fuse Mitra + Baphomet = Ose.</li>
+                <li>Level Ose up to 47 to learn Tempest Slash.</li>
+                <li>Report back to Elizabeth.</li>
+              </ol>
+            </div>
+          </details>
+          <details class="rq-quest">
+            <summary>
+              <span class="rq-no">#86</span>
+              <span class="rq-name">Fusion Series #8: Death Alice</span>
+              <span class="rq-reward">Maid Outfit (Aigis)</span>
+            </summary>
+            <div class="rq-body">
+              <dl class="rq-meta"><div><dt>Available</dt><dd>11/6</dd></div><div><dt>Deadline</dt><dd>None</dd></div><div><dt>Reward</dt><dd>Maid Outfit (Aigis)</dd></div></dl>
+              <h3>How to complete</h3>
+              <ol class="rq-steps">
+                <li>Special fusion: Pixie + Lilim + Narcissus + Titania = Alice.</li>
+                <li>Report back to Elizabeth.</li>
+              </ol>
+            </div>
+          </details>
+          <details class="rq-quest">
+            <summary>
+              <span class="rq-no">#87</span>
+              <span class="rq-name">Fusion Series #9: Fool Loki</span>
+              <span class="rq-reward">Masakados</span>
+            </summary>
+            <div class="rq-body">
+              <dl class="rq-meta"><div><dt>Available</dt><dd>11/6</dd></div><div><dt>Deadline</dt><dd>None</dd></div><div><dt>Reward</dt><dd>Masakados</dd></div></dl>
+              <h3>How to complete</h3>
+              <ol class="rq-steps">
+                <li>Fuse Succubus + Seth = Loki.</li>
+                <li>Level Loki up to 75 (battles or Social Links).</li>
+                <li>Report back to Elizabeth.</li>
+              </ol>
+              <p class="rq-note">The Masakados allows Masakado to be fused.</p>
+            </div>
+          </details>
+          <details class="rq-quest">
+            <summary>
+              <span class="rq-no">#88</span>
+              <span class="rq-name">Defeat a Greedy Shadow.</span>
+              <span class="rq-reward">Life Aid</span>
+            </summary>
+            <div class="rq-body">
+              <dl class="rq-meta"><div><dt>Available</dt><dd>11/6</dd></div><div><dt>Deadline</dt><dd>None</dd></div><div><dt>Reward</dt><dd>Life Aid</dd></div></dl>
+              <h3>How to complete</h3>
+              <ol class="rq-steps">
+                <li>Accept the request first.</li>
+                <li>In Harabah Block, find the giant rare Treasure Hand Shadow.</li>
+                <li>Win its mini-game by picking the right direction 3 times in a row (automatic with Fuuka&#x27;s Tartarus Search).</li>
+                <li>Defeat it and bring 1 Gold Medal to Elizabeth.</li>
+              </ol>
+            </div>
+          </details>
+          <details class="rq-quest">
+            <summary>
+              <span class="rq-no">#89</span>
+              <span class="rq-name">Bring me a Rai Kunimitsu.</span>
+              <span class="rq-reward">Prime Nihil Ore</span>
+            </summary>
+            <div class="rq-body">
+              <dl class="rq-meta"><div><dt>Available</dt><dd>11/6</dd></div><div><dt>Deadline</dt><dd>None</dd></div><div><dt>Reward</dt><dd>Prime Nihil Ore</dd></div></dl>
+              <h3>How to complete</h3>
+              <ol class="rq-steps">
+                <li>Reach the Locked Chest on Harabah 184F.</li>
+                <li>Open it with 3 Twilight Fragments to get the Rai Kunimitsu.</li>
+                <li>Bring it to Elizabeth.</li>
+              </ol>
+            </div>
+          </details>
+          <details class="rq-quest">
+            <summary>
+              <span class="rq-no">#92</span>
+              <span class="rq-name">Go clean a restroom.</span>
+              <span class="rq-reward">Maid Outfit (Yukari)</span>
+            </summary>
+            <div class="rq-body">
+              <dl class="rq-meta"><div><dt>Available</dt><dd>11/6</dd></div><div><dt>Deadline</dt><dd>None</dd></div><div><dt>Reward</dt><dd>Maid Outfit (Yukari)</dd></div></dl>
+              <h3>How to complete</h3>
+              <ol class="rq-steps">
+                <li>Go to the restroom above the cinema at Port Island Station.</li>
+                <li>Clean it, choosing &quot;Scrub hard&quot; both times.</li>
+                <li>Report back to Elizabeth.</li>
+              </ol>
+            </div>
+          </details>
+          <details class="rq-quest">
+            <summary>
+              <span class="rq-no">#93</span>
+              <span class="rq-name">Go water the flowers.</span>
+              <span class="rq-reward">Maid Outfit (Fuuka)</span>
+            </summary>
+            <div class="rq-body">
+              <dl class="rq-meta"><div><dt>Available</dt><dd>11/6</dd></div><div><dt>Deadline</dt><dd>None</dd></div><div><dt>Reward</dt><dd>Maid Outfit (Fuuka)</dd></div></dl>
+              <h3>How to complete</h3>
+              <ol class="rq-steps">
+                <li>Interact with the flowers on the Gekkoukan High School rooftop.</li>
+                <li>Report back to Elizabeth.</li>
+              </ol>
+            </div>
+          </details>
+          <details class="rq-quest">
+            <summary>
+              <span class="rq-no">#94</span>
+              <span class="rq-name">Bring me food for a furry friend.</span>
+              <span class="rq-reward">Bone</span><span class="rq-tag is-deadline">Until 11/30</span>
+            </summary>
+            <div class="rq-body">
+              <dl class="rq-meta"><div><dt>Available</dt><dd>11/6</dd></div><div><dt>Deadline</dt><dd>11/30</dd></div><div><dt>Reward</dt><dd>Bone</dd></div></dl>
+              <h3>How to complete</h3>
+              <ol class="rq-steps">
+                <li>Talk to Koromaru in the dorm to get the item, then bring it to Elizabeth.</li>
+              </ol>
+              <p class="rq-note">Unlocks #95.</p>
+            </div>
+          </details>
+          <details class="rq-quest">
+            <summary>
+              <span class="rq-no">#95</span>
+              <span class="rq-name">Bring me a Featherman R action figure.</span>
+              <span class="rq-reward">Sacrificial Idol</span><span class="rq-tag is-deadline">Until 11/30</span>
+            </summary>
+            <div class="rq-body">
+              <dl class="rq-meta"><div><dt>Available</dt><dd>After #94</dd></div><div><dt>Deadline</dt><dd>11/30</dd></div><div><dt>Reward</dt><dd>Sacrificial Idol</dd></div></dl>
+              <h3>How to complete</h3>
+              <ol class="rq-steps">
+                <li>Talk to Ken in the dorm to get the item, then bring it to Elizabeth.</li>
+              </ol>
+            </div>
+          </details>
+          <details class="rq-quest">
+            <summary>
+              <span class="rq-no">#96</span>
+              <span class="rq-name">I&#x27;d like to try Oden Juice.</span>
+              <span class="rq-reward">Winter Uniform</span>
+            </summary>
+            <div class="rq-body">
+              <dl class="rq-meta"><div><dt>Available</dt><dd>11/6</dd></div><div><dt>Deadline</dt><dd>None</dd></div><div><dt>Reward</dt><dd>Winter Uniform</dd></div></dl>
+              <h3>How to complete</h3>
+              <ol class="rq-steps">
+                <li>During the Kyoto trip (11/17), buy one of every drink from the vending machines.</li>
+                <li>Back at school, talk to the girl by the persimmon tree in the Gekkoukan corridor.</li>
+                <li>Bring the Oden Juice to Elizabeth.</li>
+              </ol>
+            </div>
+          </details>
+          <details class="rq-quest">
+            <summary>
+              <span class="rq-no">#98</span>
+              <span class="rq-name">Fusion Series #10: Tower Masakado</span>
+              <span class="rq-reward">Nihil White Model x2</span>
+            </summary>
+            <div class="rq-body">
+              <dl class="rq-meta"><div><dt>Available</dt><dd>After all other fusion requests</dd></div><div><dt>Deadline</dt><dd>None</dd></div><div><dt>Reward</dt><dd>Nihil White Model x2</dd></div></dl>
+              <h3>How to complete</h3>
+              <ol class="rq-steps">
+                <li>Fuse Setanta (level 31, knowing Charge) + Jack-o&#x27;-Lantern = Jikokuten.</li>
+                <li>Special fusion: Jikokuten + Zouchouten + Koumokuten + Bishamonten = Masakado.</li>
+                <li>Report back to Elizabeth.</li>
+              </ol>
+              <p class="rq-note">Masakado needs the Masakados item from #87.</p>
+            </div>
+          </details>
+        </section>
+        <section class="rq-period" data-period="dec" aria-labelledby="rq-dec">
+          <h2 id="rq-dec">December <span>From 12/4 · 4 requests</span></h2>
+          <details class="rq-quest">
+            <summary>
+              <span class="rq-no">#83</span>
+              <span class="rq-name">Retrieve the progress report.</span>
+              <span class="rq-reward">¥150,000</span>
+            </summary>
+            <div class="rq-body">
+              <dl class="rq-meta"><div><dt>Available</dt><dd>12/4</dd></div><div><dt>Deadline</dt><dd>None</dd></div><div><dt>Reward</dt><dd>¥150,000</dd></div></dl>
+              <h3>How to complete</h3>
+              <ol class="rq-steps">
+                <li>Open the chest on Harabah 226F.</li>
+                <li>Report back to Elizabeth.</li>
+              </ol>
+            </div>
+          </details>
+          <details class="rq-quest">
+            <summary>
+              <span class="rq-no">#85</span>
+              <span class="rq-name">Create a Persona with Auto-Maraku.</span>
+              <span class="rq-reward">Debilitator Sutra x3</span>
+            </summary>
+            <div class="rq-body">
+              <dl class="rq-meta"><div><dt>Available</dt><dd>12/4</dd></div><div><dt>Deadline</dt><dd>None</dd></div><div><dt>Reward</dt><dd>Debilitator Sutra x3</dd></div></dl>
+              <h3>How to complete</h3>
+              <ol class="rq-steps">
+                <li>Option 1: fuse High Pixie + Atropos = Hecatoncheires, then level it up to 53.</li>
+                <li>Option 2: fuse Jatayu + Trumpeter = Ananta.</li>
+                <li>Option 3: use an Auto-Maraku Skill Card from Shuffle Time.</li>
+                <li>Report back to Elizabeth.</li>
+              </ol>
+            </div>
+          </details>
+          <details class="rq-quest">
+            <summary>
+              <span class="rq-no">#90</span>
+              <span class="rq-name">Bring me a Dojigiri Yasutsuna.</span>
+              <span class="rq-reward">AS Refined Material</span>
+            </summary>
+            <div class="rq-body">
+              <dl class="rq-meta"><div><dt>Available</dt><dd>12/4</dd></div><div><dt>Deadline</dt><dd>None</dd></div><div><dt>Reward</dt><dd>AS Refined Material</dd></div></dl>
+              <h3>How to complete</h3>
+              <ol class="rq-steps">
+                <li>Reach the Locked Chest on Harabah 212F.</li>
+                <li>Open it with 3 Twilight Fragments to get the Dojigiri Yasutsuna.</li>
+                <li>Bring it to Elizabeth.</li>
+              </ol>
+            </div>
+          </details>
+          <details class="rq-quest">
+            <summary>
+              <span class="rq-no">#97</span>
+              <span class="rq-name">Bring me my Christmas present.</span>
+              <span class="rq-reward">Ruby x3</span><span class="rq-tag is-deadline">Until 12/25</span>
+            </summary>
+            <div class="rq-body">
+              <dl class="rq-meta"><div><dt>Available</dt><dd>12/4</dd></div><div><dt>Deadline</dt><dd>12/25</dd></div><div><dt>Reward</dt><dd>Ruby x3</dd></div></dl>
+              <h3>How to complete</h3>
+              <ol class="rq-steps">
+                <li>Requirement: on 6/26 you must have rescued the missing person on Thebel 56F and received a Letter of Thanks from Kurosawa.</li>
+                <li>Talk to the Eccentric Man on the 2nd floor of the Iwatodai Strip Mall: he gives you a Santa Hat and a Christmas Present.</li>
+                <li>Bring the present to Elizabeth before 12/25.</li>
+              </ol>
+            </div>
+          </details>
+        </section>
+        <section class="rq-period" data-period="jan" aria-labelledby="rq-jan">
+          <h2 id="rq-jan">January <span>From 1/1 · 4 requests</span></h2>
+          <details class="rq-quest">
+            <summary>
+              <span class="rq-no">#91</span>
+              <span class="rq-name">Bring me a Tonbo-kiri.</span>
+              <span class="rq-reward">Nihil Black Model x2</span>
+            </summary>
+            <div class="rq-body">
+              <dl class="rq-meta"><div><dt>Available</dt><dd>1/1</dd></div><div><dt>Deadline</dt><dd>None</dd></div><div><dt>Reward</dt><dd>Nihil Black Model x2</dd></div></dl>
+              <h3>How to complete</h3>
+              <ol class="rq-steps">
+                <li>At Mayoido Antiques, create it from a Nihil Blade + Diamond x5 + Gold Quartz x2.</li>
+                <li>Bring it to Elizabeth.</li>
+              </ol>
+            </div>
+          </details>
+          <details class="rq-quest">
+            <summary>
+              <span class="rq-no">#99</span>
+              <span class="rq-name">Defeat the Shadow of the Void.</span>
+              <span class="rq-reward">Dead Moon&#x27;s Husk</span>
+            </summary>
+            <div class="rq-body">
+              <dl class="rq-meta"><div><dt>Available</dt><dd>Reach Adamah 255F</dd></div><div><dt>Deadline</dt><dd>None</dd></div><div><dt>Reward</dt><dd>Dead Moon&#x27;s Husk</dd></div></dl>
+              <h3>How to complete</h3>
+              <ol class="rq-steps">
+                <li>Reach Adamah Block 255F.</li>
+                <li>Defeat the third and final Shadow of the Monad Passage on 255F.</li>
+                <li>Report back to Elizabeth.</li>
+              </ol>
+            </div>
+          </details>
+          <details class="rq-quest">
+            <summary>
+              <span class="rq-no">#100</span>
+              <span class="rq-name">Bring me a Bloody Button.</span>
+              <span class="rq-reward">Divine Pillar</span>
+            </summary>
+            <div class="rq-body">
+              <dl class="rq-meta"><div><dt>Available</dt><dd>1/1</dd></div><div><dt>Deadline</dt><dd>None</dd></div><div><dt>Reward</dt><dd>Divine Pillar</dd></div></dl>
+              <h3>How to complete</h3>
+              <ol class="rq-steps">
+                <li>Defeat the Reaper in Tartarus to get the Bloody Button.</li>
+                <li>Bring it to Elizabeth.</li>
+              </ol>
+              <p class="rq-note">Unlocks #101.</p>
+            </div>
+          </details>
+          <details class="rq-quest">
+            <summary>
+              <span class="rq-no">#101</span>
+              <span class="rq-name">Take out the ultimate adversary.</span>
+              <span class="rq-reward">Omnipotent Orb</span>
+            </summary>
+            <div class="rq-body">
+              <dl class="rq-meta"><div><dt>Available</dt><dd>After #100</dd></div><div><dt>Deadline</dt><dd>None</dd></div><div><dt>Reward</dt><dd>Omnipotent Orb</dd></div></dl>
+              <h3>How to complete</h3>
+              <ol class="rq-steps">
+                <li>Go to the Monad Depths on Adamah Block 255F.</li>
+                <li>Fight Elizabeth with the protagonist alone.</li>
+                <li>Defeat her.</li>
+              </ol>
+            </div>
+          </details>
+        </section>
+        <section class="rq-period" data-period="dates" aria-labelledby="rq-dates">
+          <h2 id="rq-dates">Dates with Elizabeth <span>Unlocked by completed requests · 5 requests</span></h2>
+          <details class="rq-quest">
+            <summary>
+              <span class="rq-no">#77</span>
+              <span class="rq-name">I&#x27;d like to walk around Paulownia Mall.</span>
+              <span class="rq-reward">Small Cheongsam</span>
+            </summary>
+            <div class="rq-body">
+              <dl class="rq-meta"><div><dt>Available</dt><dd>After 13 completed requests</dd></div><div><dt>Deadline</dt><dd>None</dd></div><div><dt>Reward</dt><dd>Small Cheongsam</dd></div></dl>
+              <h3>How to complete</h3>
+              <ol class="rq-steps">
+                <li>Accept the request and go on a date with Elizabeth to Paulownia Mall.</li>
+                <li>Daytime only; the date takes no time.</li>
+              </ol>
+              <p class="rq-note">Allows Hua Po to be fused.</p>
+            </div>
+          </details>
+          <details class="rq-quest">
+            <summary>
+              <span class="rq-no">#78</span>
+              <span class="rq-name">I&#x27;d like to visit Iwatodai Station.</span>
+              <span class="rq-reward">Book of the Ancients</span>
+            </summary>
+            <div class="rq-body">
+              <dl class="rq-meta"><div><dt>Available</dt><dd>After 29 completed requests</dd></div><div><dt>Deadline</dt><dd>None</dd></div><div><dt>Reward</dt><dd>Book of the Ancients</dd></div></dl>
+              <h3>How to complete</h3>
+              <ol class="rq-steps">
+                <li>Accept the request and go on a date with Elizabeth to Iwatodai Station.</li>
+              </ol>
+              <p class="rq-note">Allows Thoth to be fused.</p>
+            </div>
+          </details>
+          <details class="rq-quest">
+            <summary>
+              <span class="rq-no">#79</span>
+              <span class="rq-name">I&#x27;d like to visit Naganaki Shrine.</span>
+              <span class="rq-reward">Vitality Sash</span>
+            </summary>
+            <div class="rq-body">
+              <dl class="rq-meta"><div><dt>Available</dt><dd>After 45 completed requests</dd></div><div><dt>Deadline</dt><dd>None</dd></div><div><dt>Reward</dt><dd>Vitality Sash</dd></div></dl>
+              <h3>How to complete</h3>
+              <ol class="rq-steps">
+                <li>Accept the request and go on a date with Elizabeth to Naganaki Shrine.</li>
+              </ol>
+            </div>
+          </details>
+          <details class="rq-quest">
+            <summary>
+              <span class="rq-no">#80</span>
+              <span class="rq-name">I&#x27;d like to visit Gekkoukan High.</span>
+              <span class="rq-reward">Sorcerer&#x27;s Mark</span>
+            </summary>
+            <div class="rq-body">
+              <dl class="rq-meta"><div><dt>Available</dt><dd>After 65 completed requests</dd></div><div><dt>Deadline</dt><dd>None</dd></div><div><dt>Reward</dt><dd>Sorcerer&#x27;s Mark</dd></div></dl>
+              <h3>How to complete</h3>
+              <ol class="rq-steps">
+                <li>Accept the request and go on a date with Elizabeth to Gekkoukan High.</li>
+                <li>Not possible on weekends or holidays.</li>
+              </ol>
+            </div>
+          </details>
+          <details class="rq-quest">
+            <summary>
+              <span class="rq-no">#81</span>
+              <span class="rq-name">I&#x27;d like to visit your room.</span>
+              <span class="rq-reward">Tyrant&#x27;s Horn</span>
+            </summary>
+            <div class="rq-body">
+              <dl class="rq-meta"><div><dt>Available</dt><dd>After 80 completed requests</dd></div><div><dt>Deadline</dt><dd>None</dd></div><div><dt>Reward</dt><dd>Tyrant&#x27;s Horn</dd></div></dl>
+              <h3>How to complete</h3>
+              <ol class="rq-steps">
+                <li>Accept the request and bring Elizabeth to your room in the dorm.</li>
+              </ol>
+              <p class="rq-note">Allows Lucifer to be fused.</p>
+            </div>
+          </details>
+        </section>
+        <p class="rq-empty empty-results" id="rq-empty" hidden>No request matches your search.</p>
+      </div>
+
+      <footer class="items-footer">
+        <a href="https://megamitensei.fandom.com/wiki/Elizabeth%27s_Requests" target="_blank" rel="noopener noreferrer">Data: Megami Tensei Wiki (Fandom, CC BY-SA)</a>
+      </footer>
     </section>
   </main>
 </body>
