@@ -1,0 +1,193 @@
+.cal-list {
+  display: grid;
+  gap: 34px;
+  margin-top: 8px;
+}
+
+.cal-month {
+  padding-left: 18px;
+  border-left: 4px solid #6df1ff;
+}
+
+.cal-month h2 {
+  margin: 0 0 14px;
+  font-size: clamp(24px, 3vw, 36px);
+  font-weight: 900;
+  letter-spacing: -.02em;
+  text-transform: uppercase;
+}
+
+.cal-month h2 span {
+  display: block;
+  margin-top: 2px;
+  color: rgba(255, 255, 255, .62);
+  font-size: 13px;
+  font-weight: 700;
+  letter-spacing: 0;
+  text-transform: none;
+}
+
+.cal-grid {
+  display: grid;
+  grid-template-columns: repeat(7, minmax(0, 1fr));
+  gap: 6px;
+}
+
+.cal-weekday {
+  padding: 4px 8px;
+  color: #6df1ff;
+  font-size: 12px;
+  font-weight: 900;
+  letter-spacing: .08em;
+  text-transform: uppercase;
+}
+
+.cal-day {
+  min-width: 0;
+  min-height: 112px;
+  padding: 8px;
+  border: 1px solid rgba(109, 241, 255, .28);
+  background: rgba(0, 12, 57, .52);
+  transition: border-color .15s ease, opacity .15s ease;
+}
+
+.cal-day:hover {
+  border-color: #6df1ff;
+}
+
+.cal-day.is-weekend {
+  background: rgba(20, 6, 60, .55);
+}
+
+.cal-day.is-empty,
+.cal-day.is-dim {
+  opacity: .45;
+}
+
+.cal-day.is-full-moon {
+  border-color: rgba(255, 210, 63, .7);
+  box-shadow: inset 0 0 0 1px rgba(255, 210, 63, .25);
+}
+
+.cal-date {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  margin: 0 0 6px;
+  font-size: 16px;
+  line-height: 1;
+}
+
+.cal-num {
+  font-weight: 900;
+}
+
+.cal-dow {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip: rect(0 0 0 0);
+  white-space: nowrap;
+}
+
+.cal-moon {
+  margin-left: auto;
+  padding: 2px 6px;
+  border-radius: 999px;
+  font-size: 10px;
+  font-weight: 900;
+  letter-spacing: .04em;
+  text-transform: uppercase;
+  white-space: nowrap;
+}
+
+.cal-moon.is-full {
+  background: #ffd23f;
+  color: #031f64;
+}
+
+.cal-moon.is-new {
+  border: 1px solid rgba(255, 255, 255, .45);
+  color: rgba(255, 255, 255, .8);
+}
+
+.cal-events {
+  display: grid;
+  gap: 4px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.cal-event {
+  --cat: #6df1ff;
+  padding: 3px 6px;
+  border-left: 3px solid var(--cat);
+  background: rgba(255, 255, 255, .06);
+  font-size: 12px;
+  line-height: 1.35;
+  overflow-wrap: anywhere;
+}
+
+.cal-tag {
+  display: block;
+  color: var(--cat);
+  font-size: 10px;
+  font-weight: 900;
+  letter-spacing: .06em;
+  text-transform: uppercase;
+}
+
+.cal-event[data-cat="story"] { --cat: #ff3d77; }
+.cal-event[data-cat="moon"] { --cat: #ffd23f; }
+.cal-event[data-cat="tartarus"] { --cat: #b18cff; }
+.cal-event[data-cat="school"] { --cat: #6df1ff; }
+.cal-event[data-cat="request"] { --cat: #ff9d42; }
+.cal-event[data-cat="sl"] { --cat: #63f2a0; }
+.cal-event[data-cat="episode"] { --cat: #ff86e6; }
+.cal-event[data-cat="party"] { --cat: #82b8ff; }
+
+.cal-list [hidden],
+.cal-month[hidden] {
+  display: none;
+}
+
+/* Below this width a 7-column grid is too narrow: switch to a list of days with events. */
+@media (max-width: 980px) {
+  .cal-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .cal-weekday,
+  .cal-pad,
+  .cal-day.is-empty,
+  .cal-day.is-dim {
+    display: none;
+  }
+
+  .cal-day {
+    min-height: 0;
+  }
+
+  .cal-dow {
+    position: static;
+    width: auto;
+    height: auto;
+    overflow: visible;
+    clip: auto;
+    color: rgba(255, 255, 255, .62);
+    font-size: 13px;
+    font-weight: 700;
+  }
+
+  .cal-event {
+    font-size: 14px;
+  }
+}
+
+@media (max-width: 440px) {
+  .cal-month {
+    padding-left: 12px;
+  }
+}

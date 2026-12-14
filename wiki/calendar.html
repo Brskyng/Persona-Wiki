@@ -3,20 +3,1920 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#031f64">
   <title>Calendar | Wiki Persona</title>
   <link rel="stylesheet" href="wiki-page.css">
   <script src="wiki-shell.js"></script>
+  <link rel="stylesheet" href="items-page.css">
+  <link rel="stylesheet" href="calendar-page.css">
+  <script src="calendar-page.js" defer></script>
 </head>
 <body>
   <video class="wallpaper-video" autoplay muted loop playsinline preload="auto" aria-hidden="true">
     <source src="../MakotoWallPaper.mp4" type="video/mp4">
   </video>
-  <main>
-    <section class="page-card" data-number="08">
-      <p class="eyebrow">Wiki Persona / 08</p>
-      <h1>Calendar</h1>
-      <p class="description">Check the date and look back at the events and plans that shape your school year.</p>
-      <a class="back-link" href="../index.html"><span aria-hidden="true">←</span> Back to home</a>
+
+  <main class="items-main">
+    <section class="items-panel" aria-labelledby="cal-title">
+      <header class="items-header">
+        <div>
+          <p class="eyebrow">Wiki Persona / 08</p>
+          <h1 id="cal-title">Calendar</h1>
+          <p class="items-description">The school year from April 2009 to March 2010: story events, Full Moon operations, request deadlines, Social Link start dates and Linked Episodes.</p>
+        </div>
+        <a class="back-link" href="../index.html"><span aria-hidden="true">←</span> Back to home</a>
+      </header>
+
+      <div class="item-filter-group">
+        <h2 id="cat-label">Show</h2>
+        <div class="item-chips" id="cat-chips" role="group" aria-labelledby="cat-label">
+          <button class="item-chip is-selected" type="button" data-filter="all" aria-pressed="true">All</button><button class="item-chip" type="button" data-filter="story" aria-pressed="false">Story</button><button class="item-chip" type="button" data-filter="moon" aria-pressed="false">Full Moon</button><button class="item-chip" type="button" data-filter="tartarus" aria-pressed="false">Tartarus</button><button class="item-chip" type="button" data-filter="school" aria-pressed="false">School & holidays</button><button class="item-chip" type="button" data-filter="request" aria-pressed="false">Requests</button><button class="item-chip" type="button" data-filter="sl" aria-pressed="false">Social Links</button><button class="item-chip" type="button" data-filter="episode" aria-pressed="false">Linked Episodes</button><button class="item-chip" type="button" data-filter="party" aria-pressed="false">Party</button>
+        </div>
+      </div>
+
+      <form class="item-filters" role="search" onsubmit="return false">
+        <label class="filter-field">Search
+          <input id="cal-search" type="search" placeholder="Event, character, request…" autocomplete="off">
+        </label>
+        <button class="reset-button" id="reset-filters" type="button">Reset</button>
+      </form>
+
+      <p class="items-status" id="cal-status" role="status" aria-live="polite">242 events</p>
+
+      <div class="cal-list">
+<section class="cal-month" data-month="apr" aria-labelledby="m-apr">
+<h2 id="m-apr">April 2009<span>17 events</span></h2>
+<div class="cal-grid">
+<div class="cal-weekday" aria-hidden="true">Sun</div>
+<div class="cal-weekday" aria-hidden="true">Mon</div>
+<div class="cal-weekday" aria-hidden="true">Tue</div>
+<div class="cal-weekday" aria-hidden="true">Wed</div>
+<div class="cal-weekday" aria-hidden="true">Thu</div>
+<div class="cal-weekday" aria-hidden="true">Fri</div>
+<div class="cal-weekday" aria-hidden="true">Sat</div>
+<div class="cal-pad" aria-hidden="true"></div>
+<div class="cal-pad" aria-hidden="true"></div>
+<div class="cal-pad" aria-hidden="true"></div>
+<article class="cal-day is-empty">
+<h3 class="cal-date"><span class="cal-num">1</span><span class="cal-dow">Wednesday, April 1</span></h3>
+</article>
+<article class="cal-day is-empty">
+<h3 class="cal-date"><span class="cal-num">2</span><span class="cal-dow">Thursday, April 2</span></h3>
+</article>
+<article class="cal-day is-empty">
+<h3 class="cal-date"><span class="cal-num">3</span><span class="cal-dow">Friday, April 3</span></h3>
+</article>
+<article class="cal-day is-empty is-weekend">
+<h3 class="cal-date"><span class="cal-num">4</span><span class="cal-dow">Saturday, April 4</span></h3>
+</article>
+<article class="cal-day is-empty is-weekend">
+<h3 class="cal-date"><span class="cal-num">5</span><span class="cal-dow">Sunday, April 5</span></h3>
+</article>
+<article class="cal-day">
+<h3 class="cal-date"><span class="cal-num">6</span><span class="cal-dow">Monday, April 6</span></h3>
+<ul class="cal-events">
+<li class="cal-event" data-cat="story"><span class="cal-tag">Story</span>Moves into the Iwatodai Dormitory.</li>
+</ul>
+</article>
+<article class="cal-day">
+<h3 class="cal-date"><span class="cal-num">7</span><span class="cal-dow">Tuesday, April 7</span></h3>
+<ul class="cal-events">
+<li class="cal-event" data-cat="school"><span class="cal-tag">School & holidays</span>First day of school.</li>
+</ul>
+</article>
+<article class="cal-day is-empty">
+<h3 class="cal-date"><span class="cal-num">8</span><span class="cal-dow">Wednesday, April 8</span></h3>
+</article>
+<article class="cal-day is-full-moon">
+<h3 class="cal-date"><span class="cal-num">9</span><span class="cal-dow">Thursday, April 9</span><span class="cal-moon is-full" title="Full moon">Full moon</span></h3>
+<ul class="cal-events">
+<li class="cal-event" data-cat="moon"><span class="cal-tag">Full Moon</span>Magician Shadow on the dorm rooftop (battle tutorial).</li>
+</ul>
+</article>
+<article class="cal-day is-empty">
+<h3 class="cal-date"><span class="cal-num">10</span><span class="cal-dow">Friday, April 10</span></h3>
+</article>
+<article class="cal-day is-empty is-weekend">
+<h3 class="cal-date"><span class="cal-num">11</span><span class="cal-dow">Saturday, April 11</span></h3>
+</article>
+<article class="cal-day is-empty is-weekend">
+<h3 class="cal-date"><span class="cal-num">12</span><span class="cal-dow">Sunday, April 12</span></h3>
+</article>
+<article class="cal-day is-empty">
+<h3 class="cal-date"><span class="cal-num">13</span><span class="cal-dow">Monday, April 13</span></h3>
+</article>
+<article class="cal-day is-empty">
+<h3 class="cal-date"><span class="cal-num">14</span><span class="cal-dow">Tuesday, April 14</span></h3>
+</article>
+<article class="cal-day is-empty">
+<h3 class="cal-date"><span class="cal-num">15</span><span class="cal-dow">Wednesday, April 15</span></h3>
+</article>
+<article class="cal-day is-empty">
+<h3 class="cal-date"><span class="cal-num">16</span><span class="cal-dow">Thursday, April 16</span></h3>
+</article>
+<article class="cal-day">
+<h3 class="cal-date"><span class="cal-num">17</span><span class="cal-dow">Friday, April 17</span></h3>
+<ul class="cal-events">
+<li class="cal-event" data-cat="story"><span class="cal-tag">Story</span>Wakes up in the hospital.</li>
+</ul>
+</article>
+<article class="cal-day is-weekend">
+<h3 class="cal-date"><span class="cal-num">18</span><span class="cal-dow">Saturday, April 18</span></h3>
+<ul class="cal-events">
+<li class="cal-event" data-cat="story"><span class="cal-tag">Story</span>Joins SEES.</li>
+<li class="cal-event" data-cat="sl"><span class="cal-tag">Social Links</span>Fool: SEES link starts.</li>
+</ul>
+</article>
+<article class="cal-day is-weekend">
+<h3 class="cal-date"><span class="cal-num">19</span><span class="cal-dow">Sunday, April 19</span></h3>
+<ul class="cal-events">
+<li class="cal-event" data-cat="party"><span class="cal-tag">Party</span>Junpei joins SEES.</li>
+</ul>
+</article>
+<article class="cal-day">
+<h3 class="cal-date"><span class="cal-num">20</span><span class="cal-dow">Monday, April 20</span></h3>
+<ul class="cal-events">
+<li class="cal-event" data-cat="tartarus"><span class="cal-tag">Tartarus</span>First visit to Tartarus (Thebel block).</li>
+</ul>
+</article>
+<article class="cal-day">
+<h3 class="cal-date"><span class="cal-num">21</span><span class="cal-dow">Tuesday, April 21</span></h3>
+<ul class="cal-events">
+<li class="cal-event" data-cat="story"><span class="cal-tag">Story</span>Police Station unlocked.</li>
+</ul>
+</article>
+<article class="cal-day">
+<h3 class="cal-date"><span class="cal-num">22</span><span class="cal-dow">Wednesday, April 22</span></h3>
+<ul class="cal-events">
+<li class="cal-event" data-cat="sl"><span class="cal-tag">Social Links</span>Magician: Kenji Tomochika link starts.</li>
+</ul>
+</article>
+<article class="cal-day">
+<h3 class="cal-date"><span class="cal-num">23</span><span class="cal-dow">Thursday, April 23</span></h3>
+<ul class="cal-events">
+<li class="cal-event" data-cat="sl"><span class="cal-tag">Social Links</span>Chariot: Kazushi Miyamoto link starts.</li>
+</ul>
+</article>
+<article class="cal-day">
+<h3 class="cal-date"><span class="cal-num">24</span><span class="cal-dow">Friday, April 24</span></h3>
+<ul class="cal-events">
+<li class="cal-event" data-cat="sl"><span class="cal-tag">Social Links</span>Strength: Yuko Nishiwaki link starts.</li>
+</ul>
+</article>
+<article class="cal-day is-weekend is-new-moon">
+<h3 class="cal-date"><span class="cal-num">25</span><span class="cal-dow">Saturday, April 25</span><span class="cal-moon is-new" title="New moon">New moon</span></h3>
+<ul class="cal-events">
+<li class="cal-event" data-cat="sl"><span class="cal-tag">Social Links</span>Hierophant: Bunkichi &amp; Mitsuko Kitamura link starts.</li>
+</ul>
+</article>
+<article class="cal-day is-empty is-weekend">
+<h3 class="cal-date"><span class="cal-num">26</span><span class="cal-dow">Sunday, April 26</span></h3>
+</article>
+<article class="cal-day">
+<h3 class="cal-date"><span class="cal-num">27</span><span class="cal-dow">Monday, April 27</span></h3>
+<ul class="cal-events">
+<li class="cal-event" data-cat="story"><span class="cal-tag">Story</span>Mitsuru invites you to join the Student Council.</li>
+<li class="cal-event" data-cat="sl"><span class="cal-tag">Social Links</span>Emperor: Hidetoshi Odagiri link starts.</li>
+</ul>
+</article>
+<article class="cal-day is-empty">
+<h3 class="cal-date"><span class="cal-num">28</span><span class="cal-dow">Tuesday, April 28</span></h3>
+</article>
+<article class="cal-day">
+<h3 class="cal-date"><span class="cal-num">29</span><span class="cal-dow">Wednesday, April 29</span></h3>
+<ul class="cal-events">
+<li class="cal-event" data-cat="school"><span class="cal-tag">School & holidays</span>Showa Day (holiday).</li>
+<li class="cal-event" data-cat="sl"><span class="cal-tag">Social Links</span>Hermit: Maya (Isako Toriumi) link starts.</li>
+</ul>
+</article>
+<article class="cal-day is-empty">
+<h3 class="cal-date"><span class="cal-num">30</span><span class="cal-dow">Thursday, April 30</span></h3>
+</article>
+</div></section>
+<section class="cal-month" data-month="may" aria-labelledby="m-may">
+<h2 id="m-may">May 2009<span>21 events</span></h2>
+<div class="cal-grid">
+<div class="cal-weekday" aria-hidden="true">Sun</div>
+<div class="cal-weekday" aria-hidden="true">Mon</div>
+<div class="cal-weekday" aria-hidden="true">Tue</div>
+<div class="cal-weekday" aria-hidden="true">Wed</div>
+<div class="cal-weekday" aria-hidden="true">Thu</div>
+<div class="cal-weekday" aria-hidden="true">Fri</div>
+<div class="cal-weekday" aria-hidden="true">Sat</div>
+<div class="cal-pad" aria-hidden="true"></div>
+<div class="cal-pad" aria-hidden="true"></div>
+<div class="cal-pad" aria-hidden="true"></div>
+<div class="cal-pad" aria-hidden="true"></div>
+<div class="cal-pad" aria-hidden="true"></div>
+<article class="cal-day">
+<h3 class="cal-date"><span class="cal-num">1</span><span class="cal-dow">Friday, May 1</span></h3>
+<ul class="cal-events">
+<li class="cal-event" data-cat="party"><span class="cal-tag">Party</span>Shinjiro first met.</li>
+</ul>
+</article>
+<article class="cal-day is-empty is-weekend">
+<h3 class="cal-date"><span class="cal-num">2</span><span class="cal-dow">Saturday, May 2</span></h3>
+</article>
+<article class="cal-day is-empty is-weekend">
+<h3 class="cal-date"><span class="cal-num">3</span><span class="cal-dow">Sunday, May 3</span></h3>
+</article>
+<article class="cal-day">
+<h3 class="cal-date"><span class="cal-num">4</span><span class="cal-dow">Monday, May 4</span></h3>
+<ul class="cal-events">
+<li class="cal-event" data-cat="school"><span class="cal-tag">School & holidays</span>Greenery Day (holiday).</li>
+</ul>
+</article>
+<article class="cal-day">
+<h3 class="cal-date"><span class="cal-num">5</span><span class="cal-dow">Tuesday, May 5</span></h3>
+<ul class="cal-events">
+<li class="cal-event" data-cat="school"><span class="cal-tag">School & holidays</span>Children&#x27;s Day (holiday).</li>
+</ul>
+</article>
+<article class="cal-day">
+<h3 class="cal-date"><span class="cal-num">6</span><span class="cal-dow">Wednesday, May 6</span></h3>
+<ul class="cal-events">
+<li class="cal-event" data-cat="school"><span class="cal-tag">School & holidays</span>Substitute holiday.</li>
+<li class="cal-event" data-cat="sl"><span class="cal-tag">Social Links</span>Hanged Man: Maiko Oohashi link starts.</li>
+</ul>
+</article>
+<article class="cal-day">
+<h3 class="cal-date"><span class="cal-num">7</span><span class="cal-dow">Thursday, May 7</span></h3>
+<ul class="cal-events">
+<li class="cal-event" data-cat="sl"><span class="cal-tag">Social Links</span>Justice: Chihiro Fushimi link starts.</li>
+</ul>
+</article>
+<article class="cal-day is-empty">
+<h3 class="cal-date"><span class="cal-num">8</span><span class="cal-dow">Friday, May 8</span></h3>
+</article>
+<article class="cal-day is-weekend is-full-moon">
+<h3 class="cal-date"><span class="cal-num">9</span><span class="cal-dow">Saturday, May 9</span><span class="cal-moon is-full" title="Full moon">Full moon</span></h3>
+<ul class="cal-events">
+<li class="cal-event" data-cat="moon"><span class="cal-tag">Full Moon</span>Priestess (Lv 11), Monorail.</li>
+</ul>
+</article>
+<article class="cal-day is-weekend">
+<h3 class="cal-date"><span class="cal-num">10</span><span class="cal-dow">Sunday, May 10</span></h3>
+<ul class="cal-events">
+<li class="cal-event" data-cat="tartarus"><span class="cal-tag">Tartarus</span>Arqa block opens.</li>
+<li class="cal-event" data-cat="request"><span class="cal-tag">Requests</span>First batch of Elizabeth&#x27;s requests (17).</li>
+</ul>
+</article>
+<article class="cal-day is-empty">
+<h3 class="cal-date"><span class="cal-num">11</span><span class="cal-dow">Monday, May 11</span></h3>
+</article>
+<article class="cal-day">
+<h3 class="cal-date"><span class="cal-num">12</span><span class="cal-dow">Tuesday, May 12</span></h3>
+<ul class="cal-events">
+<li class="cal-event" data-cat="episode"><span class="cal-tag">Linked Episodes</span>Junpei episode 1 available until 7/3 (school).</li>
+</ul>
+</article>
+<article class="cal-day is-empty">
+<h3 class="cal-date"><span class="cal-num">13</span><span class="cal-dow">Wednesday, May 13</span></h3>
+</article>
+<article class="cal-day is-empty">
+<h3 class="cal-date"><span class="cal-num">14</span><span class="cal-dow">Thursday, May 14</span></h3>
+</article>
+<article class="cal-day is-empty">
+<h3 class="cal-date"><span class="cal-num">15</span><span class="cal-dow">Friday, May 15</span></h3>
+</article>
+<article class="cal-day is-empty is-weekend">
+<h3 class="cal-date"><span class="cal-num">16</span><span class="cal-dow">Saturday, May 16</span></h3>
+</article>
+<article class="cal-day is-empty is-weekend">
+<h3 class="cal-date"><span class="cal-num">17</span><span class="cal-dow">Sunday, May 17</span></h3>
+</article>
+<article class="cal-day">
+<h3 class="cal-date"><span class="cal-num">18</span><span class="cal-dow">Monday, May 18</span></h3>
+<ul class="cal-events">
+<li class="cal-event" data-cat="school"><span class="cal-tag">School & holidays</span>Mid-term exams.</li>
+</ul>
+</article>
+<article class="cal-day">
+<h3 class="cal-date"><span class="cal-num">19</span><span class="cal-dow">Tuesday, May 19</span></h3>
+<ul class="cal-events">
+<li class="cal-event" data-cat="school"><span class="cal-tag">School & holidays</span>Mid-term exams.</li>
+</ul>
+</article>
+<article class="cal-day">
+<h3 class="cal-date"><span class="cal-num">20</span><span class="cal-dow">Wednesday, May 20</span></h3>
+<ul class="cal-events">
+<li class="cal-event" data-cat="school"><span class="cal-tag">School & holidays</span>Mid-term exams.</li>
+</ul>
+</article>
+<article class="cal-day">
+<h3 class="cal-date"><span class="cal-num">21</span><span class="cal-dow">Thursday, May 21</span></h3>
+<ul class="cal-events">
+<li class="cal-event" data-cat="school"><span class="cal-tag">School & holidays</span>Mid-term exams.</li>
+</ul>
+</article>
+<article class="cal-day">
+<h3 class="cal-date"><span class="cal-num">22</span><span class="cal-dow">Friday, May 22</span></h3>
+<ul class="cal-events">
+<li class="cal-event" data-cat="school"><span class="cal-tag">School & holidays</span>Mid-term exams.</li>
+</ul>
+</article>
+<article class="cal-day is-weekend">
+<h3 class="cal-date"><span class="cal-num">23</span><span class="cal-dow">Saturday, May 23</span></h3>
+<ul class="cal-events">
+<li class="cal-event" data-cat="school"><span class="cal-tag">School & holidays</span>Mid-term exams.</li>
+<li class="cal-event" data-cat="party"><span class="cal-tag">Party</span>Akihiko fights alongside you.</li>
+</ul>
+</article>
+<article class="cal-day is-empty is-weekend is-new-moon">
+<h3 class="cal-date"><span class="cal-num">24</span><span class="cal-dow">Sunday, May 24</span><span class="cal-moon is-new" title="New moon">New moon</span></h3>
+</article>
+<article class="cal-day is-empty">
+<h3 class="cal-date"><span class="cal-num">25</span><span class="cal-dow">Monday, May 25</span></h3>
+</article>
+<article class="cal-day is-empty">
+<h3 class="cal-date"><span class="cal-num">26</span><span class="cal-dow">Tuesday, May 26</span></h3>
+</article>
+<article class="cal-day is-empty">
+<h3 class="cal-date"><span class="cal-num">27</span><span class="cal-dow">Wednesday, May 27</span></h3>
+</article>
+<article class="cal-day">
+<h3 class="cal-date"><span class="cal-num">28</span><span class="cal-dow">Thursday, May 28</span></h3>
+<ul class="cal-events">
+<li class="cal-event" data-cat="sl"><span class="cal-tag">Social Links</span>Tower: Mutatsu link starts.</li>
+</ul>
+</article>
+<article class="cal-day">
+<h3 class="cal-date"><span class="cal-num">29</span><span class="cal-dow">Friday, May 29</span></h3>
+<ul class="cal-events">
+<li class="cal-event" data-cat="sl"><span class="cal-tag">Social Links</span>Temperance: Bebe (André Laurent Jean Geraux) link starts.</li>
+<li class="cal-event" data-cat="sl"><span class="cal-tag">Social Links</span>Moon: Nozomi Suemitsu link starts.</li>
+<li class="cal-event" data-cat="episode"><span class="cal-tag">Linked Episodes</span>Akihiko episode 1 available until 7/10 (Iwatodai Station at night).</li>
+</ul>
+</article>
+<article class="cal-day is-empty is-weekend">
+<h3 class="cal-date"><span class="cal-num">30</span><span class="cal-dow">Saturday, May 30</span></h3>
+</article>
+<article class="cal-day is-empty is-weekend">
+<h3 class="cal-date"><span class="cal-num">31</span><span class="cal-dow">Sunday, May 31</span></h3>
+</article>
+</div></section>
+<section class="cal-month" data-month="jun" aria-labelledby="m-jun">
+<h2 id="m-jun">June 2009<span>15 events</span></h2>
+<div class="cal-grid">
+<div class="cal-weekday" aria-hidden="true">Sun</div>
+<div class="cal-weekday" aria-hidden="true">Mon</div>
+<div class="cal-weekday" aria-hidden="true">Tue</div>
+<div class="cal-weekday" aria-hidden="true">Wed</div>
+<div class="cal-weekday" aria-hidden="true">Thu</div>
+<div class="cal-weekday" aria-hidden="true">Fri</div>
+<div class="cal-weekday" aria-hidden="true">Sat</div>
+<div class="cal-pad" aria-hidden="true"></div>
+<article class="cal-day is-empty">
+<h3 class="cal-date"><span class="cal-num">1</span><span class="cal-dow">Monday, June 1</span></h3>
+</article>
+<article class="cal-day is-empty">
+<h3 class="cal-date"><span class="cal-num">2</span><span class="cal-dow">Tuesday, June 2</span></h3>
+</article>
+<article class="cal-day is-empty">
+<h3 class="cal-date"><span class="cal-num">3</span><span class="cal-dow">Wednesday, June 3</span></h3>
+</article>
+<article class="cal-day is-empty">
+<h3 class="cal-date"><span class="cal-num">4</span><span class="cal-dow">Thursday, June 4</span></h3>
+</article>
+<article class="cal-day is-empty">
+<h3 class="cal-date"><span class="cal-num">5</span><span class="cal-dow">Friday, June 5</span></h3>
+</article>
+<article class="cal-day is-weekend">
+<h3 class="cal-date"><span class="cal-num">6</span><span class="cal-dow">Saturday, June 6</span></h3>
+<ul class="cal-events">
+<li class="cal-event" data-cat="story"><span class="cal-tag">Story</span>SEES investigate the ghost story rumor.</li>
+<li class="cal-event" data-cat="request"><span class="cal-tag">Requests</span>Deadline: #12 Bring me pine resin.</li>
+<li class="cal-event" data-cat="request"><span class="cal-tag">Requests</span>Deadline: #13 Bring me a handheld game console.</li>
+</ul>
+</article>
+<article class="cal-day is-empty is-weekend">
+<h3 class="cal-date"><span class="cal-num">7</span><span class="cal-dow">Sunday, June 7</span></h3>
+</article>
+<article class="cal-day is-full-moon">
+<h3 class="cal-date"><span class="cal-num">8</span><span class="cal-dow">Monday, June 8</span><span class="cal-moon is-full" title="Full moon">Full moon</span></h3>
+<ul class="cal-events">
+<li class="cal-event" data-cat="moon"><span class="cal-tag">Full Moon</span>Emperor &amp; Empress (Lv 18), Tartarus entrance.</li>
+</ul>
+</article>
+<article class="cal-day">
+<h3 class="cal-date"><span class="cal-num">9</span><span class="cal-dow">Tuesday, June 9</span></h3>
+<ul class="cal-events">
+<li class="cal-event" data-cat="story"><span class="cal-tag">Story</span>Shinshoudo Antiques unlocked.</li>
+</ul>
+</article>
+<article class="cal-day is-empty">
+<h3 class="cal-date"><span class="cal-num">10</span><span class="cal-dow">Wednesday, June 10</span></h3>
+</article>
+<article class="cal-day">
+<h3 class="cal-date"><span class="cal-num">11</span><span class="cal-dow">Thursday, June 11</span></h3>
+<ul class="cal-events">
+<li class="cal-event" data-cat="party"><span class="cal-tag">Party</span>Fuuka joins SEES.</li>
+</ul>
+</article>
+<article class="cal-day">
+<h3 class="cal-date"><span class="cal-num">12</span><span class="cal-dow">Friday, June 12</span></h3>
+<ul class="cal-events">
+<li class="cal-event" data-cat="sl"><span class="cal-tag">Social Links</span>Death: Pharos link starts.</li>
+</ul>
+</article>
+<article class="cal-day is-weekend">
+<h3 class="cal-date"><span class="cal-num">13</span><span class="cal-dow">Saturday, June 13</span></h3>
+<ul class="cal-events">
+<li class="cal-event" data-cat="tartarus"><span class="cal-tag">Tartarus</span>Arqa block, section 2 opens.</li>
+<li class="cal-event" data-cat="request"><span class="cal-tag">Requests</span>Second batch of Elizabeth&#x27;s requests (12).</li>
+<li class="cal-event" data-cat="party"><span class="cal-tag">Party</span>Mitsuru becomes a front-line fighter.</li>
+</ul>
+</article>
+<article class="cal-day is-empty is-weekend">
+<h3 class="cal-date"><span class="cal-num">14</span><span class="cal-dow">Sunday, June 14</span></h3>
+</article>
+<article class="cal-day is-empty">
+<h3 class="cal-date"><span class="cal-num">15</span><span class="cal-dow">Monday, June 15</span></h3>
+</article>
+<article class="cal-day is-empty">
+<h3 class="cal-date"><span class="cal-num">16</span><span class="cal-dow">Tuesday, June 16</span></h3>
+</article>
+<article class="cal-day">
+<h3 class="cal-date"><span class="cal-num">17</span><span class="cal-dow">Wednesday, June 17</span></h3>
+<ul class="cal-events">
+<li class="cal-event" data-cat="sl"><span class="cal-tag">Social Links</span>Fortune: Keisuke Hiraga link starts.</li>
+</ul>
+</article>
+<article class="cal-day is-empty">
+<h3 class="cal-date"><span class="cal-num">18</span><span class="cal-dow">Thursday, June 18</span></h3>
+</article>
+<article class="cal-day">
+<h3 class="cal-date"><span class="cal-num">19</span><span class="cal-dow">Friday, June 19</span></h3>
+<ul class="cal-events">
+<li class="cal-event" data-cat="sl"><span class="cal-tag">Social Links</span>Priestess: Fuuka Yamagishi link starts.</li>
+</ul>
+</article>
+<article class="cal-day is-weekend">
+<h3 class="cal-date"><span class="cal-num">20</span><span class="cal-dow">Saturday, June 20</span></h3>
+<ul class="cal-events">
+<li class="cal-event" data-cat="party"><span class="cal-tag">Party</span>Koromaru first met.</li>
+</ul>
+</article>
+<article class="cal-day is-empty is-weekend">
+<h3 class="cal-date"><span class="cal-num">21</span><span class="cal-dow">Sunday, June 21</span></h3>
+</article>
+<article class="cal-day">
+<h3 class="cal-date"><span class="cal-num">22</span><span class="cal-dow">Monday, June 22</span></h3>
+<ul class="cal-events">
+<li class="cal-event" data-cat="story"><span class="cal-tag">Story</span>Strega appear during the Dark Hour.</li>
+</ul>
+</article>
+<article class="cal-day is-new-moon">
+<h3 class="cal-date"><span class="cal-num">23</span><span class="cal-dow">Tuesday, June 23</span><span class="cal-moon is-new" title="New moon">New moon</span></h3>
+<ul class="cal-events">
+<li class="cal-event" data-cat="sl"><span class="cal-tag">Social Links</span>Devil: President Tanaka link starts.</li>
+</ul>
+</article>
+<article class="cal-day is-empty">
+<h3 class="cal-date"><span class="cal-num">24</span><span class="cal-dow">Wednesday, June 24</span></h3>
+</article>
+<article class="cal-day is-empty">
+<h3 class="cal-date"><span class="cal-num">25</span><span class="cal-dow">Thursday, June 25</span></h3>
+</article>
+<article class="cal-day is-empty">
+<h3 class="cal-date"><span class="cal-num">26</span><span class="cal-dow">Friday, June 26</span></h3>
+</article>
+<article class="cal-day is-empty is-weekend">
+<h3 class="cal-date"><span class="cal-num">27</span><span class="cal-dow">Saturday, June 27</span></h3>
+</article>
+<article class="cal-day is-empty is-weekend">
+<h3 class="cal-date"><span class="cal-num">28</span><span class="cal-dow">Sunday, June 28</span></h3>
+</article>
+<article class="cal-day is-empty">
+<h3 class="cal-date"><span class="cal-num">29</span><span class="cal-dow">Monday, June 29</span></h3>
+</article>
+<article class="cal-day is-empty">
+<h3 class="cal-date"><span class="cal-num">30</span><span class="cal-dow">Tuesday, June 30</span></h3>
+</article>
+</div></section>
+<section class="cal-month" data-month="jul" aria-labelledby="m-jul">
+<h2 id="m-jul">July 2009<span>27 events</span></h2>
+<div class="cal-grid">
+<div class="cal-weekday" aria-hidden="true">Sun</div>
+<div class="cal-weekday" aria-hidden="true">Mon</div>
+<div class="cal-weekday" aria-hidden="true">Tue</div>
+<div class="cal-weekday" aria-hidden="true">Wed</div>
+<div class="cal-weekday" aria-hidden="true">Thu</div>
+<div class="cal-weekday" aria-hidden="true">Fri</div>
+<div class="cal-weekday" aria-hidden="true">Sat</div>
+<div class="cal-pad" aria-hidden="true"></div>
+<div class="cal-pad" aria-hidden="true"></div>
+<div class="cal-pad" aria-hidden="true"></div>
+<article class="cal-day is-empty">
+<h3 class="cal-date"><span class="cal-num">1</span><span class="cal-dow">Wednesday, July 1</span></h3>
+</article>
+<article class="cal-day is-empty">
+<h3 class="cal-date"><span class="cal-num">2</span><span class="cal-dow">Thursday, July 2</span></h3>
+</article>
+<article class="cal-day">
+<h3 class="cal-date"><span class="cal-num">3</span><span class="cal-dow">Friday, July 3</span></h3>
+<ul class="cal-events">
+<li class="cal-event" data-cat="episode"><span class="cal-tag">Linked Episodes</span>Last day: Junpei episode 1.</li>
+</ul>
+</article>
+<article class="cal-day is-empty is-weekend">
+<h3 class="cal-date"><span class="cal-num">4</span><span class="cal-dow">Saturday, July 4</span></h3>
+</article>
+<article class="cal-day is-weekend">
+<h3 class="cal-date"><span class="cal-num">5</span><span class="cal-dow">Sunday, July 5</span></h3>
+<ul class="cal-events">
+<li class="cal-event" data-cat="request"><span class="cal-tag">Requests</span>Deadline: #27 Bring me a triangular sword.</li>
+<li class="cal-event" data-cat="request"><span class="cal-tag">Requests</span>Deadline: #28 Bring me a protein not for pros.</li>
+<li class="cal-event" data-cat="request"><span class="cal-tag">Requests</span>Deadline: #29 I want to look fashionable.</li>
+</ul>
+</article>
+<article class="cal-day is-empty">
+<h3 class="cal-date"><span class="cal-num">6</span><span class="cal-dow">Monday, July 6</span></h3>
+</article>
+<article class="cal-day is-full-moon">
+<h3 class="cal-date"><span class="cal-num">7</span><span class="cal-dow">Tuesday, July 7</span><span class="cal-moon is-full" title="Full moon">Full moon</span></h3>
+<ul class="cal-events">
+<li class="cal-event" data-cat="moon"><span class="cal-tag">Full Moon</span>Hierophant (Lv 25) &amp; Lovers (Lv 26), Shirakawa Boulevard.</li>
+</ul>
+</article>
+<article class="cal-day is-empty">
+<h3 class="cal-date"><span class="cal-num">8</span><span class="cal-dow">Wednesday, July 8</span></h3>
+</article>
+<article class="cal-day">
+<h3 class="cal-date"><span class="cal-num">9</span><span class="cal-dow">Thursday, July 9</span></h3>
+<ul class="cal-events">
+<li class="cal-event" data-cat="tartarus"><span class="cal-tag">Tartarus</span>Yabbashah block opens.</li>
+<li class="cal-event" data-cat="request"><span class="cal-tag">Requests</span>Third batch of Elizabeth&#x27;s requests (15).</li>
+</ul>
+</article>
+<article class="cal-day">
+<h3 class="cal-date"><span class="cal-num">10</span><span class="cal-dow">Friday, July 10</span></h3>
+<ul class="cal-events">
+<li class="cal-event" data-cat="episode"><span class="cal-tag">Linked Episodes</span>Last day: Akihiko episode 1.</li>
+</ul>
+</article>
+<article class="cal-day is-empty is-weekend">
+<h3 class="cal-date"><span class="cal-num">11</span><span class="cal-dow">Saturday, July 11</span></h3>
+</article>
+<article class="cal-day is-empty is-weekend">
+<h3 class="cal-date"><span class="cal-num">12</span><span class="cal-dow">Sunday, July 12</span></h3>
+</article>
+<article class="cal-day is-empty">
+<h3 class="cal-date"><span class="cal-num">13</span><span class="cal-dow">Monday, July 13</span></h3>
+</article>
+<article class="cal-day">
+<h3 class="cal-date"><span class="cal-num">14</span><span class="cal-dow">Tuesday, July 14</span></h3>
+<ul class="cal-events">
+<li class="cal-event" data-cat="school"><span class="cal-tag">School & holidays</span>Final exams.</li>
+</ul>
+</article>
+<article class="cal-day">
+<h3 class="cal-date"><span class="cal-num">15</span><span class="cal-dow">Wednesday, July 15</span></h3>
+<ul class="cal-events">
+<li class="cal-event" data-cat="school"><span class="cal-tag">School & holidays</span>Final exams.</li>
+</ul>
+</article>
+<article class="cal-day">
+<h3 class="cal-date"><span class="cal-num">16</span><span class="cal-dow">Thursday, July 16</span></h3>
+<ul class="cal-events">
+<li class="cal-event" data-cat="school"><span class="cal-tag">School & holidays</span>Final exams.</li>
+</ul>
+</article>
+<article class="cal-day">
+<h3 class="cal-date"><span class="cal-num">17</span><span class="cal-dow">Friday, July 17</span></h3>
+<ul class="cal-events">
+<li class="cal-event" data-cat="school"><span class="cal-tag">School & holidays</span>Final exams.</li>
+</ul>
+</article>
+<article class="cal-day is-weekend">
+<h3 class="cal-date"><span class="cal-num">18</span><span class="cal-dow">Saturday, July 18</span></h3>
+<ul class="cal-events">
+<li class="cal-event" data-cat="school"><span class="cal-tag">School & holidays</span>Final exams.</li>
+</ul>
+</article>
+<article class="cal-day is-empty is-weekend">
+<h3 class="cal-date"><span class="cal-num">19</span><span class="cal-dow">Sunday, July 19</span></h3>
+</article>
+<article class="cal-day">
+<h3 class="cal-date"><span class="cal-num">20</span><span class="cal-dow">Monday, July 20</span></h3>
+<ul class="cal-events">
+<li class="cal-event" data-cat="school"><span class="cal-tag">School & holidays</span>Yakushima vacation.</li>
+</ul>
+</article>
+<article class="cal-day">
+<h3 class="cal-date"><span class="cal-num">21</span><span class="cal-dow">Tuesday, July 21</span></h3>
+<ul class="cal-events">
+<li class="cal-event" data-cat="school"><span class="cal-tag">School & holidays</span>Yakushima vacation.</li>
+<li class="cal-event" data-cat="party"><span class="cal-tag">Party</span>Aigis joins SEES.</li>
+</ul>
+</article>
+<article class="cal-day is-new-moon">
+<h3 class="cal-date"><span class="cal-num">22</span><span class="cal-dow">Wednesday, July 22</span><span class="cal-moon is-new" title="New moon">New moon</span></h3>
+<ul class="cal-events">
+<li class="cal-event" data-cat="school"><span class="cal-tag">School & holidays</span>Yakushima vacation.</li>
+</ul>
+</article>
+<article class="cal-day">
+<h3 class="cal-date"><span class="cal-num">23</span><span class="cal-dow">Thursday, July 23</span></h3>
+<ul class="cal-events">
+<li class="cal-event" data-cat="school"><span class="cal-tag">School & holidays</span>Yakushima vacation.</li>
+</ul>
+</article>
+<article class="cal-day">
+<h3 class="cal-date"><span class="cal-num">24</span><span class="cal-dow">Friday, July 24</span></h3>
+<ul class="cal-events">
+<li class="cal-event" data-cat="episode"><span class="cal-tag">Linked Episodes</span>Akihiko episode 2 available until 8/31 (Iwatodai Station at night).</li>
+</ul>
+</article>
+<article class="cal-day is-weekend">
+<h3 class="cal-date"><span class="cal-num">25</span><span class="cal-dow">Saturday, July 25</span></h3>
+<ul class="cal-events">
+<li class="cal-event" data-cat="sl"><span class="cal-tag">Social Links</span>Lovers: Yukari Takeba link starts.</li>
+</ul>
+</article>
+<article class="cal-day is-weekend">
+<h3 class="cal-date"><span class="cal-num">26</span><span class="cal-dow">Sunday, July 26</span></h3>
+<ul class="cal-events">
+<li class="cal-event" data-cat="school"><span class="cal-tag">School & holidays</span>Summer holidays begin.</li>
+</ul>
+</article>
+<article class="cal-day">
+<h3 class="cal-date"><span class="cal-num">27</span><span class="cal-dow">Monday, July 27</span></h3>
+<ul class="cal-events">
+<li class="cal-event" data-cat="school"><span class="cal-tag">School & holidays</span>Sports event training.</li>
+</ul>
+</article>
+<article class="cal-day">
+<h3 class="cal-date"><span class="cal-num">28</span><span class="cal-dow">Tuesday, July 28</span></h3>
+<ul class="cal-events">
+<li class="cal-event" data-cat="school"><span class="cal-tag">School & holidays</span>Sports event training.</li>
+</ul>
+</article>
+<article class="cal-day">
+<h3 class="cal-date"><span class="cal-num">29</span><span class="cal-dow">Wednesday, July 29</span></h3>
+<ul class="cal-events">
+<li class="cal-event" data-cat="school"><span class="cal-tag">School & holidays</span>Sports event training.</li>
+<li class="cal-event" data-cat="party"><span class="cal-tag">Party</span>Koromaru summons Cerberus.</li>
+</ul>
+</article>
+<article class="cal-day">
+<h3 class="cal-date"><span class="cal-num">30</span><span class="cal-dow">Thursday, July 30</span></h3>
+<ul class="cal-events">
+<li class="cal-event" data-cat="school"><span class="cal-tag">School & holidays</span>Sports event training.</li>
+</ul>
+</article>
+<article class="cal-day">
+<h3 class="cal-date"><span class="cal-num">31</span><span class="cal-dow">Friday, July 31</span></h3>
+<ul class="cal-events">
+<li class="cal-event" data-cat="school"><span class="cal-tag">School & holidays</span>Sports event training.</li>
+</ul>
+</article>
+</div></section>
+<section class="cal-month" data-month="aug" aria-labelledby="m-aug">
+<h2 id="m-aug">August 2009<span>37 events</span></h2>
+<div class="cal-grid">
+<div class="cal-weekday" aria-hidden="true">Sun</div>
+<div class="cal-weekday" aria-hidden="true">Mon</div>
+<div class="cal-weekday" aria-hidden="true">Tue</div>
+<div class="cal-weekday" aria-hidden="true">Wed</div>
+<div class="cal-weekday" aria-hidden="true">Thu</div>
+<div class="cal-weekday" aria-hidden="true">Fri</div>
+<div class="cal-weekday" aria-hidden="true">Sat</div>
+<div class="cal-pad" aria-hidden="true"></div>
+<div class="cal-pad" aria-hidden="true"></div>
+<div class="cal-pad" aria-hidden="true"></div>
+<div class="cal-pad" aria-hidden="true"></div>
+<div class="cal-pad" aria-hidden="true"></div>
+<div class="cal-pad" aria-hidden="true"></div>
+<article class="cal-day is-weekend">
+<h3 class="cal-date"><span class="cal-num">1</span><span class="cal-dow">Saturday, August 1</span></h3>
+<ul class="cal-events">
+<li class="cal-event" data-cat="school"><span class="cal-tag">School & holidays</span>Sports event training.</li>
+</ul>
+</article>
+<article class="cal-day is-weekend">
+<h3 class="cal-date"><span class="cal-num">2</span><span class="cal-dow">Sunday, August 2</span></h3>
+<ul class="cal-events">
+<li class="cal-event" data-cat="school"><span class="cal-tag">School & holidays</span>Sports tournament.</li>
+</ul>
+</article>
+<article class="cal-day">
+<h3 class="cal-date"><span class="cal-num">3</span><span class="cal-dow">Monday, August 3</span></h3>
+<ul class="cal-events">
+<li class="cal-event" data-cat="sl"><span class="cal-tag">Social Links</span>Star: Mamoru Hayase link starts.</li>
+</ul>
+</article>
+<article class="cal-day">
+<h3 class="cal-date"><span class="cal-num">4</span><span class="cal-dow">Tuesday, August 4</span></h3>
+<ul class="cal-events">
+<li class="cal-event" data-cat="request"><span class="cal-tag">Requests</span>Deadline: #43 Bring me a Christmas star.</li>
+</ul>
+</article>
+<article class="cal-day is-empty">
+<h3 class="cal-date"><span class="cal-num">5</span><span class="cal-dow">Wednesday, August 5</span></h3>
+</article>
+<article class="cal-day is-full-moon">
+<h3 class="cal-date"><span class="cal-num">6</span><span class="cal-dow">Thursday, August 6</span><span class="cal-moon is-full" title="Full moon">Full moon</span></h3>
+<ul class="cal-events">
+<li class="cal-event" data-cat="moon"><span class="cal-tag">Full Moon</span>Chariot &amp; Justice (Lv 34), underground bunker.</li>
+</ul>
+</article>
+<article class="cal-day is-empty">
+<h3 class="cal-date"><span class="cal-num">7</span><span class="cal-dow">Friday, August 7</span></h3>
+</article>
+<article class="cal-day is-weekend">
+<h3 class="cal-date"><span class="cal-num">8</span><span class="cal-dow">Saturday, August 8</span></h3>
+<ul class="cal-events">
+<li class="cal-event" data-cat="tartarus"><span class="cal-tag">Tartarus</span>Yabbashah block, section 2 opens.</li>
+<li class="cal-event" data-cat="request"><span class="cal-tag">Requests</span>Fourth batch of Elizabeth&#x27;s requests (14).</li>
+<li class="cal-event" data-cat="party"><span class="cal-tag">Party</span>Koromaru joins SEES.</li>
+</ul>
+</article>
+<article class="cal-day is-weekend">
+<h3 class="cal-date"><span class="cal-num">9</span><span class="cal-dow">Sunday, August 9</span></h3>
+<ul class="cal-events">
+<li class="cal-event" data-cat="sl"><span class="cal-tag">Social Links</span>Sun: Akinari Kamiki link starts.</li>
+<li class="cal-event" data-cat="episode"><span class="cal-tag">Linked Episodes</span>Junpei episode 2 available until 8/28 (Iwatodai Strip Mall).</li>
+</ul>
+</article>
+<article class="cal-day">
+<h3 class="cal-date"><span class="cal-num">10</span><span class="cal-dow">Monday, August 10</span></h3>
+<ul class="cal-events">
+<li class="cal-event" data-cat="school"><span class="cal-tag">School & holidays</span>Summer classes.</li>
+</ul>
+</article>
+<article class="cal-day">
+<h3 class="cal-date"><span class="cal-num">11</span><span class="cal-dow">Tuesday, August 11</span></h3>
+<ul class="cal-events">
+<li class="cal-event" data-cat="school"><span class="cal-tag">School & holidays</span>Summer classes.</li>
+</ul>
+</article>
+<article class="cal-day">
+<h3 class="cal-date"><span class="cal-num">12</span><span class="cal-dow">Wednesday, August 12</span></h3>
+<ul class="cal-events">
+<li class="cal-event" data-cat="school"><span class="cal-tag">School & holidays</span>Summer classes.</li>
+</ul>
+</article>
+<article class="cal-day">
+<h3 class="cal-date"><span class="cal-num">13</span><span class="cal-dow">Thursday, August 13</span></h3>
+<ul class="cal-events">
+<li class="cal-event" data-cat="school"><span class="cal-tag">School & holidays</span>Summer classes.</li>
+</ul>
+</article>
+<article class="cal-day">
+<h3 class="cal-date"><span class="cal-num">14</span><span class="cal-dow">Friday, August 14</span></h3>
+<ul class="cal-events">
+<li class="cal-event" data-cat="school"><span class="cal-tag">School & holidays</span>Summer classes.</li>
+<li class="cal-event" data-cat="episode"><span class="cal-tag">Linked Episodes</span>Takaya episode 1 (automatic, Moonlight Bridge).</li>
+</ul>
+</article>
+<article class="cal-day is-weekend">
+<h3 class="cal-date"><span class="cal-num">15</span><span class="cal-dow">Saturday, August 15</span></h3>
+<ul class="cal-events">
+<li class="cal-event" data-cat="school"><span class="cal-tag">School & holidays</span>Summer classes.</li>
+</ul>
+</article>
+<article class="cal-day is-weekend">
+<h3 class="cal-date"><span class="cal-num">16</span><span class="cal-dow">Sunday, August 16</span></h3>
+<ul class="cal-events">
+<li class="cal-event" data-cat="school"><span class="cal-tag">School & holidays</span>Summer festival.</li>
+</ul>
+</article>
+<article class="cal-day is-empty">
+<h3 class="cal-date"><span class="cal-num">17</span><span class="cal-dow">Monday, August 17</span></h3>
+</article>
+<article class="cal-day is-empty">
+<h3 class="cal-date"><span class="cal-num">18</span><span class="cal-dow">Tuesday, August 18</span></h3>
+</article>
+<article class="cal-day">
+<h3 class="cal-date"><span class="cal-num">19</span><span class="cal-dow">Wednesday, August 19</span></h3>
+<ul class="cal-events">
+<li class="cal-event" data-cat="school"><span class="cal-tag">School & holidays</span>Film festival.</li>
+</ul>
+</article>
+<article class="cal-day is-new-moon">
+<h3 class="cal-date"><span class="cal-num">20</span><span class="cal-dow">Thursday, August 20</span><span class="cal-moon is-new" title="New moon">New moon</span></h3>
+<ul class="cal-events">
+<li class="cal-event" data-cat="episode"><span class="cal-tag">Linked Episodes</span>Takaya episode 2 (automatic, Naganaki Shrine).</li>
+<li class="cal-event" data-cat="party"><span class="cal-tag">Party</span>Junpei meets Chidori.</li>
+</ul>
+</article>
+<article class="cal-day">
+<h3 class="cal-date"><span class="cal-num">21</span><span class="cal-dow">Friday, August 21</span></h3>
+<ul class="cal-events">
+<li class="cal-event" data-cat="school"><span class="cal-tag">School & holidays</span>Film festival.</li>
+</ul>
+</article>
+<article class="cal-day is-weekend">
+<h3 class="cal-date"><span class="cal-num">22</span><span class="cal-dow">Saturday, August 22</span></h3>
+<ul class="cal-events">
+<li class="cal-event" data-cat="school"><span class="cal-tag">School & holidays</span>Film festival.</li>
+<li class="cal-event" data-cat="episode"><span class="cal-tag">Linked Episodes</span>Koromaru episode 1 available until 1/30 (outside the dorm, daytime).</li>
+</ul>
+</article>
+<article class="cal-day is-weekend">
+<h3 class="cal-date"><span class="cal-num">23</span><span class="cal-dow">Sunday, August 23</span></h3>
+<ul class="cal-events">
+<li class="cal-event" data-cat="school"><span class="cal-tag">School & holidays</span>Film festival.</li>
+</ul>
+</article>
+<article class="cal-day">
+<h3 class="cal-date"><span class="cal-num">24</span><span class="cal-dow">Monday, August 24</span></h3>
+<ul class="cal-events">
+<li class="cal-event" data-cat="school"><span class="cal-tag">School & holidays</span>Film festival.</li>
+</ul>
+</article>
+<article class="cal-day">
+<h3 class="cal-date"><span class="cal-num">25</span><span class="cal-dow">Tuesday, August 25</span></h3>
+<ul class="cal-events">
+<li class="cal-event" data-cat="school"><span class="cal-tag">School & holidays</span>Film festival.</li>
+</ul>
+</article>
+<article class="cal-day">
+<h3 class="cal-date"><span class="cal-num">26</span><span class="cal-dow">Wednesday, August 26</span></h3>
+<ul class="cal-events">
+<li class="cal-event" data-cat="school"><span class="cal-tag">School & holidays</span>Film festival.</li>
+</ul>
+</article>
+<article class="cal-day">
+<h3 class="cal-date"><span class="cal-num">27</span><span class="cal-dow">Thursday, August 27</span></h3>
+<ul class="cal-events">
+<li class="cal-event" data-cat="school"><span class="cal-tag">School & holidays</span>Film festival.</li>
+</ul>
+</article>
+<article class="cal-day">
+<h3 class="cal-date"><span class="cal-num">28</span><span class="cal-dow">Friday, August 28</span></h3>
+<ul class="cal-events">
+<li class="cal-event" data-cat="school"><span class="cal-tag">School & holidays</span>Film festival.</li>
+<li class="cal-event" data-cat="episode"><span class="cal-tag">Linked Episodes</span>Last day: Junpei episode 2.</li>
+<li class="cal-event" data-cat="party"><span class="cal-tag">Party</span>Ken joins SEES.</li>
+</ul>
+</article>
+<article class="cal-day is-weekend">
+<h3 class="cal-date"><span class="cal-num">29</span><span class="cal-dow">Saturday, August 29</span></h3>
+<ul class="cal-events">
+<li class="cal-event" data-cat="school"><span class="cal-tag">School & holidays</span>Film festival.</li>
+</ul>
+</article>
+<article class="cal-day is-weekend">
+<h3 class="cal-date"><span class="cal-num">30</span><span class="cal-dow">Sunday, August 30</span></h3>
+<ul class="cal-events">
+<li class="cal-event" data-cat="school"><span class="cal-tag">School & holidays</span>Film festival.</li>
+</ul>
+</article>
+<article class="cal-day">
+<h3 class="cal-date"><span class="cal-num">31</span><span class="cal-dow">Monday, August 31</span></h3>
+<ul class="cal-events">
+<li class="cal-event" data-cat="school"><span class="cal-tag">School & holidays</span>Film festival.</li>
+<li class="cal-event" data-cat="request"><span class="cal-tag">Requests</span>Deadline: #58 I wish to become a straw millionaire.</li>
+<li class="cal-event" data-cat="episode"><span class="cal-tag">Linked Episodes</span>Last day: Akihiko episode 2.</li>
+</ul>
+</article>
+</div></section>
+<section class="cal-month" data-month="sep" aria-labelledby="m-sep">
+<h2 id="m-sep">September 2009<span>23 events</span></h2>
+<div class="cal-grid">
+<div class="cal-weekday" aria-hidden="true">Sun</div>
+<div class="cal-weekday" aria-hidden="true">Mon</div>
+<div class="cal-weekday" aria-hidden="true">Tue</div>
+<div class="cal-weekday" aria-hidden="true">Wed</div>
+<div class="cal-weekday" aria-hidden="true">Thu</div>
+<div class="cal-weekday" aria-hidden="true">Fri</div>
+<div class="cal-weekday" aria-hidden="true">Sat</div>
+<div class="cal-pad" aria-hidden="true"></div>
+<div class="cal-pad" aria-hidden="true"></div>
+<article class="cal-day">
+<h3 class="cal-date"><span class="cal-num">1</span><span class="cal-dow">Tuesday, September 1</span></h3>
+<ul class="cal-events">
+<li class="cal-event" data-cat="school"><span class="cal-tag">School & holidays</span>Summer holidays end.</li>
+</ul>
+</article>
+<article class="cal-day">
+<h3 class="cal-date"><span class="cal-num">2</span><span class="cal-dow">Wednesday, September 2</span></h3>
+<ul class="cal-events">
+<li class="cal-event" data-cat="party"><span class="cal-tag">Party</span>Shinjiro joins SEES.</li>
+</ul>
+</article>
+<article class="cal-day is-empty">
+<h3 class="cal-date"><span class="cal-num">3</span><span class="cal-dow">Thursday, September 3</span></h3>
+</article>
+<article class="cal-day">
+<h3 class="cal-date"><span class="cal-num">4</span><span class="cal-dow">Friday, September 4</span></h3>
+<ul class="cal-events">
+<li class="cal-event" data-cat="episode"><span class="cal-tag">Linked Episodes</span>Koromaru episode 2 available until 1/30 (outside the dorm, daytime).</li>
+<li class="cal-event" data-cat="episode"><span class="cal-tag">Linked Episodes</span>Shinjiro episode 1 available until 10/2 (talk to Mitsuru in the faculty hallway, then Port Island Station outskirts).</li>
+</ul>
+</article>
+<article class="cal-day is-weekend is-full-moon">
+<h3 class="cal-date"><span class="cal-num">5</span><span class="cal-dow">Saturday, September 5</span><span class="cal-moon is-full" title="Full moon">Full moon</span></h3>
+<ul class="cal-events">
+<li class="cal-event" data-cat="moon"><span class="cal-tag">Full Moon</span>Hermit (Lv 41), Club Escapade, Paulownia Mall.</li>
+<li class="cal-event" data-cat="episode"><span class="cal-tag">Linked Episodes</span>Koromaru episode 3 available until 1/30 (outside the dorm, daytime).</li>
+</ul>
+</article>
+<article class="cal-day is-weekend">
+<h3 class="cal-date"><span class="cal-num">6</span><span class="cal-dow">Sunday, September 6</span></h3>
+<ul class="cal-events">
+<li class="cal-event" data-cat="story"><span class="cal-tag">Story</span>Chidori is taken to the hospital.</li>
+</ul>
+</article>
+<article class="cal-day is-empty">
+<h3 class="cal-date"><span class="cal-num">7</span><span class="cal-dow">Monday, September 7</span></h3>
+</article>
+<article class="cal-day">
+<h3 class="cal-date"><span class="cal-num">8</span><span class="cal-dow">Tuesday, September 8</span></h3>
+<ul class="cal-events">
+<li class="cal-event" data-cat="episode"><span class="cal-tag">Linked Episodes</span>Ken episode 1 available until 9/30 (dorm 2F at night).</li>
+</ul>
+</article>
+<article class="cal-day is-empty">
+<h3 class="cal-date"><span class="cal-num">9</span><span class="cal-dow">Wednesday, September 9</span></h3>
+</article>
+<article class="cal-day">
+<h3 class="cal-date"><span class="cal-num">10</span><span class="cal-dow">Thursday, September 10</span></h3>
+<ul class="cal-events">
+<li class="cal-event" data-cat="tartarus"><span class="cal-tag">Tartarus</span>Tziah block opens.</li>
+<li class="cal-event" data-cat="request"><span class="cal-tag">Requests</span>Fifth batch of Elizabeth&#x27;s requests (11).</li>
+</ul>
+</article>
+<article class="cal-day">
+<h3 class="cal-date"><span class="cal-num">11</span><span class="cal-dow">Friday, September 11</span></h3>
+<ul class="cal-events">
+<li class="cal-event" data-cat="episode"><span class="cal-tag">Linked Episodes</span>Shinjiro episode 2 available until 10/2 (Port Island Station outskirts).</li>
+</ul>
+</article>
+<article class="cal-day is-empty is-weekend">
+<h3 class="cal-date"><span class="cal-num">12</span><span class="cal-dow">Saturday, September 12</span></h3>
+</article>
+<article class="cal-day is-weekend">
+<h3 class="cal-date"><span class="cal-num">13</span><span class="cal-dow">Sunday, September 13</span></h3>
+<ul class="cal-events">
+<li class="cal-event" data-cat="episode"><span class="cal-tag">Linked Episodes</span>Shinjiro episode 3 available until 10/2 (Port Island Station outskirts).</li>
+</ul>
+</article>
+<article class="cal-day">
+<h3 class="cal-date"><span class="cal-num">14</span><span class="cal-dow">Monday, September 14</span></h3>
+<ul class="cal-events">
+<li class="cal-event" data-cat="episode"><span class="cal-tag">Linked Episodes</span>Shinjiro episode 4 available until 10/2 (Port Island Station outskirts).</li>
+</ul>
+</article>
+<article class="cal-day">
+<h3 class="cal-date"><span class="cal-num">15</span><span class="cal-dow">Tuesday, September 15</span></h3>
+<ul class="cal-events">
+<li class="cal-event" data-cat="episode"><span class="cal-tag">Linked Episodes</span>Ken episode 2 available until 9/30 (dorm 2F at night).</li>
+</ul>
+</article>
+<article class="cal-day">
+<h3 class="cal-date"><span class="cal-num">16</span><span class="cal-dow">Wednesday, September 16</span></h3>
+<ul class="cal-events">
+<li class="cal-event" data-cat="episode"><span class="cal-tag">Linked Episodes</span>Koromaru episode 4 available until 1/30 (outside the dorm, daytime).</li>
+</ul>
+</article>
+<article class="cal-day is-empty">
+<h3 class="cal-date"><span class="cal-num">17</span><span class="cal-dow">Thursday, September 17</span></h3>
+</article>
+<article class="cal-day">
+<h3 class="cal-date"><span class="cal-num">18</span><span class="cal-dow">Friday, September 18</span></h3>
+<ul class="cal-events">
+<li class="cal-event" data-cat="school"><span class="cal-tag">School & holidays</span>Typhoon: school closed.</li>
+<li class="cal-event" data-cat="episode"><span class="cal-tag">Linked Episodes</span>Takaya episode 3 (automatic, Port Island Station).</li>
+</ul>
+</article>
+<article class="cal-day is-weekend is-new-moon">
+<h3 class="cal-date"><span class="cal-num">19</span><span class="cal-dow">Saturday, September 19</span><span class="cal-moon is-new" title="New moon">New moon</span></h3>
+<ul class="cal-events">
+<li class="cal-event" data-cat="school"><span class="cal-tag">School & holidays</span>Typhoon: school closed.</li>
+</ul>
+</article>
+<article class="cal-day is-weekend">
+<h3 class="cal-date"><span class="cal-num">20</span><span class="cal-dow">Sunday, September 20</span></h3>
+<ul class="cal-events">
+<li class="cal-event" data-cat="school"><span class="cal-tag">School & holidays</span>Typhoon: school closed.</li>
+</ul>
+</article>
+<article class="cal-day">
+<h3 class="cal-date"><span class="cal-num">21</span><span class="cal-dow">Monday, September 21</span></h3>
+<ul class="cal-events">
+<li class="cal-event" data-cat="school"><span class="cal-tag">School & holidays</span>Respect for the Aged Day (holiday).</li>
+</ul>
+</article>
+<article class="cal-day">
+<h3 class="cal-date"><span class="cal-num">22</span><span class="cal-dow">Tuesday, September 22</span></h3>
+<ul class="cal-events">
+<li class="cal-event" data-cat="school"><span class="cal-tag">School & holidays</span>National holiday.</li>
+</ul>
+</article>
+<article class="cal-day">
+<h3 class="cal-date"><span class="cal-num">23</span><span class="cal-dow">Wednesday, September 23</span></h3>
+<ul class="cal-events">
+<li class="cal-event" data-cat="school"><span class="cal-tag">School & holidays</span>Autumnal Equinox Day (holiday).</li>
+</ul>
+</article>
+<article class="cal-day is-empty">
+<h3 class="cal-date"><span class="cal-num">24</span><span class="cal-dow">Thursday, September 24</span></h3>
+</article>
+<article class="cal-day is-empty">
+<h3 class="cal-date"><span class="cal-num">25</span><span class="cal-dow">Friday, September 25</span></h3>
+</article>
+<article class="cal-day is-empty is-weekend">
+<h3 class="cal-date"><span class="cal-num">26</span><span class="cal-dow">Saturday, September 26</span></h3>
+</article>
+<article class="cal-day is-empty is-weekend">
+<h3 class="cal-date"><span class="cal-num">27</span><span class="cal-dow">Sunday, September 27</span></h3>
+</article>
+<article class="cal-day is-empty">
+<h3 class="cal-date"><span class="cal-num">28</span><span class="cal-dow">Monday, September 28</span></h3>
+</article>
+<article class="cal-day is-empty">
+<h3 class="cal-date"><span class="cal-num">29</span><span class="cal-dow">Tuesday, September 29</span></h3>
+</article>
+<article class="cal-day">
+<h3 class="cal-date"><span class="cal-num">30</span><span class="cal-dow">Wednesday, September 30</span></h3>
+<ul class="cal-events">
+<li class="cal-event" data-cat="episode"><span class="cal-tag">Linked Episodes</span>Last day: Ken episodes 1–2.</li>
+</ul>
+</article>
+</div></section>
+<section class="cal-month" data-month="oct" aria-labelledby="m-oct">
+<h2 id="m-oct">October 2009<span>18 events</span></h2>
+<div class="cal-grid">
+<div class="cal-weekday" aria-hidden="true">Sun</div>
+<div class="cal-weekday" aria-hidden="true">Mon</div>
+<div class="cal-weekday" aria-hidden="true">Tue</div>
+<div class="cal-weekday" aria-hidden="true">Wed</div>
+<div class="cal-weekday" aria-hidden="true">Thu</div>
+<div class="cal-weekday" aria-hidden="true">Fri</div>
+<div class="cal-weekday" aria-hidden="true">Sat</div>
+<div class="cal-pad" aria-hidden="true"></div>
+<div class="cal-pad" aria-hidden="true"></div>
+<div class="cal-pad" aria-hidden="true"></div>
+<div class="cal-pad" aria-hidden="true"></div>
+<article class="cal-day is-empty">
+<h3 class="cal-date"><span class="cal-num">1</span><span class="cal-dow">Thursday, October 1</span></h3>
+</article>
+<article class="cal-day">
+<h3 class="cal-date"><span class="cal-num">2</span><span class="cal-dow">Friday, October 2</span></h3>
+<ul class="cal-events">
+<li class="cal-event" data-cat="request"><span class="cal-tag">Requests</span>Deadline: #68 Bring me a fruit knife.</li>
+<li class="cal-event" data-cat="request"><span class="cal-tag">Requests</span>Deadline: #69 Bring me oil.</li>
+<li class="cal-event" data-cat="episode"><span class="cal-tag">Linked Episodes</span>Last day: Shinjiro episodes 1–4.</li>
+</ul>
+</article>
+<article class="cal-day is-empty is-weekend">
+<h3 class="cal-date"><span class="cal-num">3</span><span class="cal-dow">Saturday, October 3</span></h3>
+</article>
+<article class="cal-day is-weekend is-full-moon">
+<h3 class="cal-date"><span class="cal-num">4</span><span class="cal-dow">Sunday, October 4</span><span class="cal-moon is-full" title="Full moon">Full moon</span></h3>
+<ul class="cal-events">
+<li class="cal-event" data-cat="moon"><span class="cal-tag">Full Moon</span>Fortune &amp; Strength (Lv 48), Iwatodai Station. Shinjiro dies after the operation.</li>
+</ul>
+</article>
+<article class="cal-day">
+<h3 class="cal-date"><span class="cal-num">5</span><span class="cal-dow">Monday, October 5</span></h3>
+<ul class="cal-events">
+<li class="cal-event" data-cat="episode"><span class="cal-tag">Linked Episodes</span>Shinjiro episode 5 available until 10/31 (check his desk in his room at night).</li>
+<li class="cal-event" data-cat="party"><span class="cal-tag">Party</span>Akihiko awakens Caesar.</li>
+</ul>
+</article>
+<article class="cal-day">
+<h3 class="cal-date"><span class="cal-num">6</span><span class="cal-dow">Tuesday, October 6</span></h3>
+<ul class="cal-events">
+<li class="cal-event" data-cat="tartarus"><span class="cal-tag">Tartarus</span>Tziah block, section 2 opens.</li>
+<li class="cal-event" data-cat="request"><span class="cal-tag">Requests</span>Sixth batch of Elizabeth&#x27;s requests (7).</li>
+<li class="cal-event" data-cat="party"><span class="cal-tag">Party</span>Ken awakens Kala-Nemi.</li>
+</ul>
+</article>
+<article class="cal-day is-empty">
+<h3 class="cal-date"><span class="cal-num">7</span><span class="cal-dow">Wednesday, October 7</span></h3>
+</article>
+<article class="cal-day is-empty">
+<h3 class="cal-date"><span class="cal-num">8</span><span class="cal-dow">Thursday, October 8</span></h3>
+</article>
+<article class="cal-day">
+<h3 class="cal-date"><span class="cal-num">9</span><span class="cal-dow">Friday, October 9</span></h3>
+<ul class="cal-events">
+<li class="cal-event" data-cat="episode"><span class="cal-tag">Linked Episodes</span>Akihiko episode 3 available until 11/2 (Iwatodai Station at night).</li>
+</ul>
+</article>
+<article class="cal-day is-empty is-weekend">
+<h3 class="cal-date"><span class="cal-num">10</span><span class="cal-dow">Saturday, October 10</span></h3>
+</article>
+<article class="cal-day is-empty is-weekend">
+<h3 class="cal-date"><span class="cal-num">11</span><span class="cal-dow">Sunday, October 11</span></h3>
+</article>
+<article class="cal-day">
+<h3 class="cal-date"><span class="cal-num">12</span><span class="cal-dow">Monday, October 12</span></h3>
+<ul class="cal-events">
+<li class="cal-event" data-cat="school"><span class="cal-tag">School & holidays</span>Health &amp; Sports Day (holiday).</li>
+</ul>
+</article>
+<article class="cal-day">
+<h3 class="cal-date"><span class="cal-num">13</span><span class="cal-dow">Tuesday, October 13</span></h3>
+<ul class="cal-events">
+<li class="cal-event" data-cat="school"><span class="cal-tag">School & holidays</span>Mid-term exams.</li>
+</ul>
+</article>
+<article class="cal-day">
+<h3 class="cal-date"><span class="cal-num">14</span><span class="cal-dow">Wednesday, October 14</span></h3>
+<ul class="cal-events">
+<li class="cal-event" data-cat="school"><span class="cal-tag">School & holidays</span>Mid-term exams.</li>
+</ul>
+</article>
+<article class="cal-day">
+<h3 class="cal-date"><span class="cal-num">15</span><span class="cal-dow">Thursday, October 15</span></h3>
+<ul class="cal-events">
+<li class="cal-event" data-cat="school"><span class="cal-tag">School & holidays</span>Mid-term exams.</li>
+</ul>
+</article>
+<article class="cal-day">
+<h3 class="cal-date"><span class="cal-num">16</span><span class="cal-dow">Friday, October 16</span></h3>
+<ul class="cal-events">
+<li class="cal-event" data-cat="school"><span class="cal-tag">School & holidays</span>Mid-term exams.</li>
+</ul>
+</article>
+<article class="cal-day is-weekend">
+<h3 class="cal-date"><span class="cal-num">17</span><span class="cal-dow">Saturday, October 17</span></h3>
+<ul class="cal-events">
+<li class="cal-event" data-cat="school"><span class="cal-tag">School & holidays</span>Mid-term exams.</li>
+</ul>
+</article>
+<article class="cal-day is-empty is-weekend is-new-moon">
+<h3 class="cal-date"><span class="cal-num">18</span><span class="cal-dow">Sunday, October 18</span><span class="cal-moon is-new" title="New moon">New moon</span></h3>
+</article>
+<article class="cal-day is-empty">
+<h3 class="cal-date"><span class="cal-num">19</span><span class="cal-dow">Monday, October 19</span></h3>
+</article>
+<article class="cal-day">
+<h3 class="cal-date"><span class="cal-num">20</span><span class="cal-dow">Tuesday, October 20</span></h3>
+<ul class="cal-events">
+<li class="cal-event" data-cat="party"><span class="cal-tag">Party</span>Fuuka awakens Juno.</li>
+</ul>
+</article>
+<article class="cal-day is-empty">
+<h3 class="cal-date"><span class="cal-num">21</span><span class="cal-dow">Wednesday, October 21</span></h3>
+</article>
+<article class="cal-day is-empty">
+<h3 class="cal-date"><span class="cal-num">22</span><span class="cal-dow">Thursday, October 22</span></h3>
+</article>
+<article class="cal-day is-empty">
+<h3 class="cal-date"><span class="cal-num">23</span><span class="cal-dow">Friday, October 23</span></h3>
+</article>
+<article class="cal-day is-empty is-weekend">
+<h3 class="cal-date"><span class="cal-num">24</span><span class="cal-dow">Saturday, October 24</span></h3>
+</article>
+<article class="cal-day is-empty is-weekend">
+<h3 class="cal-date"><span class="cal-num">25</span><span class="cal-dow">Sunday, October 25</span></h3>
+</article>
+<article class="cal-day is-empty">
+<h3 class="cal-date"><span class="cal-num">26</span><span class="cal-dow">Monday, October 26</span></h3>
+</article>
+<article class="cal-day is-empty">
+<h3 class="cal-date"><span class="cal-num">27</span><span class="cal-dow">Tuesday, October 27</span></h3>
+</article>
+<article class="cal-day is-empty">
+<h3 class="cal-date"><span class="cal-num">28</span><span class="cal-dow">Wednesday, October 28</span></h3>
+</article>
+<article class="cal-day is-empty">
+<h3 class="cal-date"><span class="cal-num">29</span><span class="cal-dow">Thursday, October 29</span></h3>
+</article>
+<article class="cal-day is-empty">
+<h3 class="cal-date"><span class="cal-num">30</span><span class="cal-dow">Friday, October 30</span></h3>
+</article>
+<article class="cal-day is-weekend">
+<h3 class="cal-date"><span class="cal-num">31</span><span class="cal-dow">Saturday, October 31</span></h3>
+<ul class="cal-events">
+<li class="cal-event" data-cat="episode"><span class="cal-tag">Linked Episodes</span>Last day: Shinjiro episode 5.</li>
+</ul>
+</article>
+</div></section>
+<section class="cal-month" data-month="nov" aria-labelledby="m-nov">
+<h2 id="m-nov">November 2009<span>34 events</span></h2>
+<div class="cal-grid">
+<div class="cal-weekday" aria-hidden="true">Sun</div>
+<div class="cal-weekday" aria-hidden="true">Mon</div>
+<div class="cal-weekday" aria-hidden="true">Tue</div>
+<div class="cal-weekday" aria-hidden="true">Wed</div>
+<div class="cal-weekday" aria-hidden="true">Thu</div>
+<div class="cal-weekday" aria-hidden="true">Fri</div>
+<div class="cal-weekday" aria-hidden="true">Sat</div>
+<article class="cal-day is-empty is-weekend">
+<h3 class="cal-date"><span class="cal-num">1</span><span class="cal-dow">Sunday, November 1</span></h3>
+</article>
+<article class="cal-day">
+<h3 class="cal-date"><span class="cal-num">2</span><span class="cal-dow">Monday, November 2</span></h3>
+<ul class="cal-events">
+<li class="cal-event" data-cat="episode"><span class="cal-tag">Linked Episodes</span>Last day: Akihiko episode 3.</li>
+</ul>
+</article>
+<article class="cal-day is-full-moon">
+<h3 class="cal-date"><span class="cal-num">3</span><span class="cal-dow">Tuesday, November 3</span><span class="cal-moon is-full" title="Full moon">Full moon</span></h3>
+<ul class="cal-events">
+<li class="cal-event" data-cat="moon"><span class="cal-tag">Full Moon</span>Jin &amp; Takaya (Lv 56), then Hanged Man (Lv 57), Moonlight Bridge.</li>
+<li class="cal-event" data-cat="school"><span class="cal-tag">School & holidays</span>Culture Day (holiday).</li>
+</ul>
+</article>
+<article class="cal-day">
+<h3 class="cal-date"><span class="cal-num">4</span><span class="cal-dow">Wednesday, November 4</span></h3>
+<ul class="cal-events">
+<li class="cal-event" data-cat="story"><span class="cal-tag">Story</span>Celebration at the dorm; Takeharu Kirijo dies.</li>
+<li class="cal-event" data-cat="sl"><span class="cal-tag">Social Links</span>Death link maxes out.</li>
+</ul>
+</article>
+<article class="cal-day">
+<h3 class="cal-date"><span class="cal-num">5</span><span class="cal-dow">Thursday, November 5</span></h3>
+<ul class="cal-events">
+<li class="cal-event" data-cat="party"><span class="cal-tag">Party</span>Yukari awakens Isis.</li>
+</ul>
+</article>
+<article class="cal-day">
+<h3 class="cal-date"><span class="cal-num">6</span><span class="cal-dow">Friday, November 6</span></h3>
+<ul class="cal-events">
+<li class="cal-event" data-cat="tartarus"><span class="cal-tag">Tartarus</span>Harabah block opens.</li>
+<li class="cal-event" data-cat="request"><span class="cal-tag">Requests</span>Seventh batch of Elizabeth&#x27;s requests (12).</li>
+<li class="cal-event" data-cat="request"><span class="cal-tag">Requests</span>Deadline: #76 Bring me a glasses wipe.</li>
+</ul>
+</article>
+<article class="cal-day is-weekend">
+<h3 class="cal-date"><span class="cal-num">7</span><span class="cal-dow">Saturday, November 7</span></h3>
+<ul class="cal-events">
+<li class="cal-event" data-cat="episode"><span class="cal-tag">Linked Episodes</span>Junpei episode 3 available until 11/13 (classroom).</li>
+</ul>
+</article>
+<article class="cal-day is-weekend">
+<h3 class="cal-date"><span class="cal-num">8</span><span class="cal-dow">Sunday, November 8</span></h3>
+<ul class="cal-events">
+<li class="cal-event" data-cat="episode"><span class="cal-tag">Linked Episodes</span>Junpei episode 4 available until 11/20 (dorm lounge at night; needs the White Flowers).</li>
+</ul>
+</article>
+<article class="cal-day">
+<h3 class="cal-date"><span class="cal-num">9</span><span class="cal-dow">Monday, November 9</span></h3>
+<ul class="cal-events">
+<li class="cal-event" data-cat="story"><span class="cal-tag">Story</span>Ryoji transfers to Gekkoukan High.</li>
+<li class="cal-event" data-cat="episode"><span class="cal-tag">Linked Episodes</span>Ryoji episode 1 (automatic).</li>
+</ul>
+</article>
+<article class="cal-day">
+<h3 class="cal-date"><span class="cal-num">10</span><span class="cal-dow">Tuesday, November 10</span></h3>
+<ul class="cal-events">
+<li class="cal-event" data-cat="episode"><span class="cal-tag">Linked Episodes</span>Ken episode 3 available until 12/2 (outside the dorm at night).</li>
+</ul>
+</article>
+<article class="cal-day is-empty">
+<h3 class="cal-date"><span class="cal-num">11</span><span class="cal-dow">Wednesday, November 11</span></h3>
+</article>
+<article class="cal-day">
+<h3 class="cal-date"><span class="cal-num">12</span><span class="cal-dow">Thursday, November 12</span></h3>
+<ul class="cal-events">
+<li class="cal-event" data-cat="episode"><span class="cal-tag">Linked Episodes</span>Ryoji episode 2 available until 11/16 (classroom).</li>
+</ul>
+</article>
+<article class="cal-day">
+<h3 class="cal-date"><span class="cal-num">13</span><span class="cal-dow">Friday, November 13</span></h3>
+<ul class="cal-events">
+<li class="cal-event" data-cat="episode"><span class="cal-tag">Linked Episodes</span>Last day: Junpei episode 3.</li>
+</ul>
+</article>
+<article class="cal-day is-empty is-weekend">
+<h3 class="cal-date"><span class="cal-num">14</span><span class="cal-dow">Saturday, November 14</span></h3>
+</article>
+<article class="cal-day is-empty is-weekend">
+<h3 class="cal-date"><span class="cal-num">15</span><span class="cal-dow">Sunday, November 15</span></h3>
+</article>
+<article class="cal-day">
+<h3 class="cal-date"><span class="cal-num">16</span><span class="cal-dow">Monday, November 16</span></h3>
+<ul class="cal-events">
+<li class="cal-event" data-cat="episode"><span class="cal-tag">Linked Episodes</span>Last day: Ryoji episode 2.</li>
+</ul>
+</article>
+<article class="cal-day is-new-moon">
+<h3 class="cal-date"><span class="cal-num">17</span><span class="cal-dow">Tuesday, November 17</span><span class="cal-moon is-new" title="New moon">New moon</span></h3>
+<ul class="cal-events">
+<li class="cal-event" data-cat="school"><span class="cal-tag">School & holidays</span>Kyoto school trip.</li>
+</ul>
+</article>
+<article class="cal-day">
+<h3 class="cal-date"><span class="cal-num">18</span><span class="cal-dow">Wednesday, November 18</span></h3>
+<ul class="cal-events">
+<li class="cal-event" data-cat="school"><span class="cal-tag">School & holidays</span>Kyoto school trip.</li>
+<li class="cal-event" data-cat="party"><span class="cal-tag">Party</span>Mitsuru awakens Artemisia.</li>
+</ul>
+</article>
+<article class="cal-day">
+<h3 class="cal-date"><span class="cal-num">19</span><span class="cal-dow">Thursday, November 19</span></h3>
+<ul class="cal-events">
+<li class="cal-event" data-cat="school"><span class="cal-tag">School & holidays</span>Kyoto school trip.</li>
+<li class="cal-event" data-cat="episode"><span class="cal-tag">Linked Episodes</span>Ryoji episode 3 (Kyoto; promise to meet him the night before).</li>
+</ul>
+</article>
+<article class="cal-day">
+<h3 class="cal-date"><span class="cal-num">20</span><span class="cal-dow">Friday, November 20</span></h3>
+<ul class="cal-events">
+<li class="cal-event" data-cat="school"><span class="cal-tag">School & holidays</span>Kyoto school trip.</li>
+<li class="cal-event" data-cat="episode"><span class="cal-tag">Linked Episodes</span>Last day: Junpei episode 4.</li>
+</ul>
+</article>
+<article class="cal-day is-weekend">
+<h3 class="cal-date"><span class="cal-num">21</span><span class="cal-dow">Saturday, November 21</span></h3>
+<ul class="cal-events">
+<li class="cal-event" data-cat="sl"><span class="cal-tag">Social Links</span>Empress: Mitsuru Kirijo link starts.</li>
+</ul>
+</article>
+<article class="cal-day is-weekend">
+<h3 class="cal-date"><span class="cal-num">22</span><span class="cal-dow">Sunday, November 22</span></h3>
+<ul class="cal-events">
+<li class="cal-event" data-cat="story"><span class="cal-tag">Story</span>Chidori dies.</li>
+<li class="cal-event" data-cat="party"><span class="cal-tag">Party</span>Junpei awakens Trismegistus.</li>
+</ul>
+</article>
+<article class="cal-day">
+<h3 class="cal-date"><span class="cal-num">23</span><span class="cal-dow">Monday, November 23</span></h3>
+<ul class="cal-events">
+<li class="cal-event" data-cat="school"><span class="cal-tag">School & holidays</span>Labor Thanksgiving Day (holiday).</li>
+</ul>
+</article>
+<article class="cal-day">
+<h3 class="cal-date"><span class="cal-num">24</span><span class="cal-dow">Tuesday, November 24</span></h3>
+<ul class="cal-events">
+<li class="cal-event" data-cat="school"><span class="cal-tag">School & holidays</span>Career experience.</li>
+</ul>
+</article>
+<article class="cal-day">
+<h3 class="cal-date"><span class="cal-num">25</span><span class="cal-dow">Wednesday, November 25</span></h3>
+<ul class="cal-events">
+<li class="cal-event" data-cat="school"><span class="cal-tag">School & holidays</span>Career experience.</li>
+</ul>
+</article>
+<article class="cal-day">
+<h3 class="cal-date"><span class="cal-num">26</span><span class="cal-dow">Thursday, November 26</span></h3>
+<ul class="cal-events">
+<li class="cal-event" data-cat="school"><span class="cal-tag">School & holidays</span>Career experience.</li>
+</ul>
+</article>
+<article class="cal-day">
+<h3 class="cal-date"><span class="cal-num">27</span><span class="cal-dow">Friday, November 27</span></h3>
+<ul class="cal-events">
+<li class="cal-event" data-cat="school"><span class="cal-tag">School & holidays</span>Career experience.</li>
+</ul>
+</article>
+<article class="cal-day is-empty is-weekend">
+<h3 class="cal-date"><span class="cal-num">28</span><span class="cal-dow">Saturday, November 28</span></h3>
+</article>
+<article class="cal-day is-empty is-weekend">
+<h3 class="cal-date"><span class="cal-num">29</span><span class="cal-dow">Sunday, November 29</span></h3>
+</article>
+<article class="cal-day">
+<h3 class="cal-date"><span class="cal-num">30</span><span class="cal-dow">Monday, November 30</span></h3>
+<ul class="cal-events">
+<li class="cal-event" data-cat="request"><span class="cal-tag">Requests</span>Deadline: #94 Bring me food for a furry friend.</li>
+<li class="cal-event" data-cat="request"><span class="cal-tag">Requests</span>Deadline: #95 Bring me a Featherman R action figure.</li>
+</ul>
+</article>
+</div></section>
+<section class="cal-month" data-month="dec" aria-labelledby="m-dec">
+<h2 id="m-dec">December 2009<span>26 events</span></h2>
+<div class="cal-grid">
+<div class="cal-weekday" aria-hidden="true">Sun</div>
+<div class="cal-weekday" aria-hidden="true">Mon</div>
+<div class="cal-weekday" aria-hidden="true">Tue</div>
+<div class="cal-weekday" aria-hidden="true">Wed</div>
+<div class="cal-weekday" aria-hidden="true">Thu</div>
+<div class="cal-weekday" aria-hidden="true">Fri</div>
+<div class="cal-weekday" aria-hidden="true">Sat</div>
+<div class="cal-pad" aria-hidden="true"></div>
+<div class="cal-pad" aria-hidden="true"></div>
+<article class="cal-day">
+<h3 class="cal-date"><span class="cal-num">1</span><span class="cal-dow">Tuesday, December 1</span></h3>
+<ul class="cal-events">
+<li class="cal-event" data-cat="episode"><span class="cal-tag">Linked Episodes</span>Ryoji episode 4 (music room).</li>
+</ul>
+</article>
+<article class="cal-day is-full-moon">
+<h3 class="cal-date"><span class="cal-num">2</span><span class="cal-dow">Wednesday, December 2</span><span class="cal-moon is-full" title="Full moon">Full moon</span></h3>
+<ul class="cal-events">
+<li class="cal-event" data-cat="moon"><span class="cal-tag">Full Moon</span>Ryoji reveals he is Death on the Moonlight Bridge.</li>
+<li class="cal-event" data-cat="episode"><span class="cal-tag">Linked Episodes</span>Last day: Ken episode 3.</li>
+</ul>
+</article>
+<article class="cal-day">
+<h3 class="cal-date"><span class="cal-num">3</span><span class="cal-dow">Thursday, December 3</span></h3>
+<ul class="cal-events">
+<li class="cal-event" data-cat="story"><span class="cal-tag">Story</span>Ryoji leaves the group.</li>
+</ul>
+</article>
+<article class="cal-day">
+<h3 class="cal-date"><span class="cal-num">4</span><span class="cal-dow">Friday, December 4</span></h3>
+<ul class="cal-events">
+<li class="cal-event" data-cat="request"><span class="cal-tag">Requests</span>Eighth batch of Elizabeth&#x27;s requests (4).</li>
+</ul>
+</article>
+<article class="cal-day is-empty is-weekend">
+<h3 class="cal-date"><span class="cal-num">5</span><span class="cal-dow">Saturday, December 5</span></h3>
+</article>
+<article class="cal-day is-empty is-weekend">
+<h3 class="cal-date"><span class="cal-num">6</span><span class="cal-dow">Sunday, December 6</span></h3>
+</article>
+<article class="cal-day is-empty">
+<h3 class="cal-date"><span class="cal-num">7</span><span class="cal-dow">Monday, December 7</span></h3>
+</article>
+<article class="cal-day is-empty">
+<h3 class="cal-date"><span class="cal-num">8</span><span class="cal-dow">Tuesday, December 8</span></h3>
+</article>
+<article class="cal-day is-empty">
+<h3 class="cal-date"><span class="cal-num">9</span><span class="cal-dow">Wednesday, December 9</span></h3>
+</article>
+<article class="cal-day is-empty">
+<h3 class="cal-date"><span class="cal-num">10</span><span class="cal-dow">Thursday, December 10</span></h3>
+</article>
+<article class="cal-day is-empty">
+<h3 class="cal-date"><span class="cal-num">11</span><span class="cal-dow">Friday, December 11</span></h3>
+</article>
+<article class="cal-day is-weekend">
+<h3 class="cal-date"><span class="cal-num">12</span><span class="cal-dow">Saturday, December 12</span></h3>
+<ul class="cal-events">
+<li class="cal-event" data-cat="episode"><span class="cal-tag">Linked Episodes</span>Akihiko episode 4 available until 12/26 (Iwatodai Station at night).</li>
+</ul>
+</article>
+<article class="cal-day is-empty is-weekend">
+<h3 class="cal-date"><span class="cal-num">13</span><span class="cal-dow">Sunday, December 13</span></h3>
+</article>
+<article class="cal-day">
+<h3 class="cal-date"><span class="cal-num">14</span><span class="cal-dow">Monday, December 14</span></h3>
+<ul class="cal-events">
+<li class="cal-event" data-cat="school"><span class="cal-tag">School & holidays</span>Final exams.</li>
+</ul>
+</article>
+<article class="cal-day">
+<h3 class="cal-date"><span class="cal-num">15</span><span class="cal-dow">Tuesday, December 15</span></h3>
+<ul class="cal-events">
+<li class="cal-event" data-cat="school"><span class="cal-tag">School & holidays</span>Final exams.</li>
+</ul>
+</article>
+<article class="cal-day is-new-moon">
+<h3 class="cal-date"><span class="cal-num">16</span><span class="cal-dow">Wednesday, December 16</span><span class="cal-moon is-new" title="New moon">New moon</span></h3>
+<ul class="cal-events">
+<li class="cal-event" data-cat="school"><span class="cal-tag">School & holidays</span>Final exams.</li>
+</ul>
+</article>
+<article class="cal-day">
+<h3 class="cal-date"><span class="cal-num">17</span><span class="cal-dow">Thursday, December 17</span></h3>
+<ul class="cal-events">
+<li class="cal-event" data-cat="school"><span class="cal-tag">School & holidays</span>Final exams.</li>
+</ul>
+</article>
+<article class="cal-day">
+<h3 class="cal-date"><span class="cal-num">18</span><span class="cal-dow">Friday, December 18</span></h3>
+<ul class="cal-events">
+<li class="cal-event" data-cat="school"><span class="cal-tag">School & holidays</span>Final exams.</li>
+</ul>
+</article>
+<article class="cal-day is-weekend">
+<h3 class="cal-date"><span class="cal-num">19</span><span class="cal-dow">Saturday, December 19</span></h3>
+<ul class="cal-events">
+<li class="cal-event" data-cat="school"><span class="cal-tag">School & holidays</span>Final exams.</li>
+<li class="cal-event" data-cat="episode"><span class="cal-tag">Linked Episodes</span>Junpei episode 5 available until 12/26 (classroom).</li>
+</ul>
+</article>
+<article class="cal-day is-empty is-weekend">
+<h3 class="cal-date"><span class="cal-num">20</span><span class="cal-dow">Sunday, December 20</span></h3>
+</article>
+<article class="cal-day is-empty">
+<h3 class="cal-date"><span class="cal-num">21</span><span class="cal-dow">Monday, December 21</span></h3>
+</article>
+<article class="cal-day">
+<h3 class="cal-date"><span class="cal-num">22</span><span class="cal-dow">Tuesday, December 22</span></h3>
+<ul class="cal-events">
+<li class="cal-event" data-cat="episode"><span class="cal-tag">Linked Episodes</span>Ken episode 4 available until 12/30 (dorm 4F at night).</li>
+</ul>
+</article>
+<article class="cal-day">
+<h3 class="cal-date"><span class="cal-num">23</span><span class="cal-dow">Wednesday, December 23</span></h3>
+<ul class="cal-events">
+<li class="cal-event" data-cat="school"><span class="cal-tag">School & holidays</span>Emperor&#x27;s Birthday (holiday).</li>
+</ul>
+</article>
+<article class="cal-day">
+<h3 class="cal-date"><span class="cal-num">24</span><span class="cal-dow">Thursday, December 24</span></h3>
+<ul class="cal-events">
+<li class="cal-event" data-cat="story"><span class="cal-tag">Story</span>Christmas Eve event.</li>
+</ul>
+</article>
+<article class="cal-day">
+<h3 class="cal-date"><span class="cal-num">25</span><span class="cal-dow">Friday, December 25</span></h3>
+<ul class="cal-events">
+<li class="cal-event" data-cat="request"><span class="cal-tag">Requests</span>Deadline: #97 Bring me my Christmas present.</li>
+</ul>
+</article>
+<article class="cal-day is-weekend">
+<h3 class="cal-date"><span class="cal-num">26</span><span class="cal-dow">Saturday, December 26</span></h3>
+<ul class="cal-events">
+<li class="cal-event" data-cat="episode"><span class="cal-tag">Linked Episodes</span>Last day: Junpei episode 5.</li>
+<li class="cal-event" data-cat="episode"><span class="cal-tag">Linked Episodes</span>Last day: Akihiko episode 4.</li>
+</ul>
+</article>
+<article class="cal-day is-weekend">
+<h3 class="cal-date"><span class="cal-num">27</span><span class="cal-dow">Sunday, December 27</span></h3>
+<ul class="cal-events">
+<li class="cal-event" data-cat="school"><span class="cal-tag">School & holidays</span>Winter break begins.</li>
+</ul>
+</article>
+<article class="cal-day is-empty">
+<h3 class="cal-date"><span class="cal-num">28</span><span class="cal-dow">Monday, December 28</span></h3>
+</article>
+<article class="cal-day is-empty">
+<h3 class="cal-date"><span class="cal-num">29</span><span class="cal-dow">Tuesday, December 29</span></h3>
+</article>
+<article class="cal-day">
+<h3 class="cal-date"><span class="cal-num">30</span><span class="cal-dow">Wednesday, December 30</span></h3>
+<ul class="cal-events">
+<li class="cal-event" data-cat="episode"><span class="cal-tag">Linked Episodes</span>Last day: Ken episode 4.</li>
+<li class="cal-event" data-cat="party"><span class="cal-tag">Party</span>Aigis awakens Athena.</li>
+</ul>
+</article>
+<article class="cal-day is-full-moon">
+<h3 class="cal-date"><span class="cal-num">31</span><span class="cal-dow">Thursday, December 31</span><span class="cal-moon is-full" title="Full moon">Full moon</span></h3>
+<ul class="cal-events">
+<li class="cal-event" data-cat="story"><span class="cal-tag">Story</span>Ryoji returns for your decision.</li>
+<li class="cal-event" data-cat="sl"><span class="cal-tag">Social Links</span>Judgement: Nyx Annihilation Team link starts.</li>
+<li class="cal-event" data-cat="sl"><span class="cal-tag">Social Links</span>Fool link maxes out.</li>
+<li class="cal-event" data-cat="episode"><span class="cal-tag">Linked Episodes</span>Ryoji episode 5 (automatic, at the dorm).</li>
+</ul>
+</article>
+</div></section>
+<section class="cal-month" data-month="jan" aria-labelledby="m-jan">
+<h2 id="m-jan">January 2010<span>20 events</span></h2>
+<div class="cal-grid">
+<div class="cal-weekday" aria-hidden="true">Sun</div>
+<div class="cal-weekday" aria-hidden="true">Mon</div>
+<div class="cal-weekday" aria-hidden="true">Tue</div>
+<div class="cal-weekday" aria-hidden="true">Wed</div>
+<div class="cal-weekday" aria-hidden="true">Thu</div>
+<div class="cal-weekday" aria-hidden="true">Fri</div>
+<div class="cal-weekday" aria-hidden="true">Sat</div>
+<div class="cal-pad" aria-hidden="true"></div>
+<div class="cal-pad" aria-hidden="true"></div>
+<div class="cal-pad" aria-hidden="true"></div>
+<div class="cal-pad" aria-hidden="true"></div>
+<div class="cal-pad" aria-hidden="true"></div>
+<article class="cal-day">
+<h3 class="cal-date"><span class="cal-num">1</span><span class="cal-dow">Friday, January 1</span></h3>
+<ul class="cal-events">
+<li class="cal-event" data-cat="tartarus"><span class="cal-tag">Tartarus</span>Adamah block opens.</li>
+<li class="cal-event" data-cat="school"><span class="cal-tag">School & holidays</span>New Year&#x27;s Day.</li>
+<li class="cal-event" data-cat="request"><span class="cal-tag">Requests</span>Ninth batch of Elizabeth&#x27;s requests (4).</li>
+</ul>
+</article>
+<article class="cal-day is-empty is-weekend">
+<h3 class="cal-date"><span class="cal-num">2</span><span class="cal-dow">Saturday, January 2</span></h3>
+</article>
+<article class="cal-day is-empty is-weekend">
+<h3 class="cal-date"><span class="cal-num">3</span><span class="cal-dow">Sunday, January 3</span></h3>
+</article>
+<article class="cal-day">
+<h3 class="cal-date"><span class="cal-num">4</span><span class="cal-dow">Monday, January 4</span></h3>
+<ul class="cal-events">
+<li class="cal-event" data-cat="episode"><span class="cal-tag">Linked Episodes</span>Akihiko episode 5 available until 1/29 (Iwatodai Station at night).</li>
+</ul>
+</article>
+<article class="cal-day">
+<h3 class="cal-date"><span class="cal-num">5</span><span class="cal-dow">Tuesday, January 5</span></h3>
+<ul class="cal-events">
+<li class="cal-event" data-cat="episode"><span class="cal-tag">Linked Episodes</span>Koromaru episode 5 available until 1/30 (outside the dorm, daytime).</li>
+</ul>
+</article>
+<article class="cal-day is-empty">
+<h3 class="cal-date"><span class="cal-num">6</span><span class="cal-dow">Wednesday, January 6</span></h3>
+</article>
+<article class="cal-day is-empty">
+<h3 class="cal-date"><span class="cal-num">7</span><span class="cal-dow">Thursday, January 7</span></h3>
+</article>
+<article class="cal-day">
+<h3 class="cal-date"><span class="cal-num">8</span><span class="cal-dow">Friday, January 8</span></h3>
+<ul class="cal-events">
+<li class="cal-event" data-cat="school"><span class="cal-tag">School & holidays</span>Winter break ends.</li>
+<li class="cal-event" data-cat="sl"><span class="cal-tag">Social Links</span>Aeon: Aigis link starts.</li>
+</ul>
+</article>
+<article class="cal-day is-empty is-weekend">
+<h3 class="cal-date"><span class="cal-num">9</span><span class="cal-dow">Saturday, January 9</span></h3>
+</article>
+<article class="cal-day is-empty is-weekend">
+<h3 class="cal-date"><span class="cal-num">10</span><span class="cal-dow">Sunday, January 10</span></h3>
+</article>
+<article class="cal-day">
+<h3 class="cal-date"><span class="cal-num">11</span><span class="cal-dow">Monday, January 11</span></h3>
+<ul class="cal-events">
+<li class="cal-event" data-cat="school"><span class="cal-tag">School & holidays</span>Coming of Age Day (holiday).</li>
+</ul>
+</article>
+<article class="cal-day is-empty">
+<h3 class="cal-date"><span class="cal-num">12</span><span class="cal-dow">Tuesday, January 12</span></h3>
+</article>
+<article class="cal-day">
+<h3 class="cal-date"><span class="cal-num">13</span><span class="cal-dow">Wednesday, January 13</span></h3>
+<ul class="cal-events">
+<li class="cal-event" data-cat="episode"><span class="cal-tag">Linked Episodes</span>Takaya episode 4 available until 1/29 (Club Escapade (optional)).</li>
+</ul>
+</article>
+<article class="cal-day is-empty">
+<h3 class="cal-date"><span class="cal-num">14</span><span class="cal-dow">Thursday, January 14</span></h3>
+</article>
+<article class="cal-day is-new-moon">
+<h3 class="cal-date"><span class="cal-num">15</span><span class="cal-dow">Friday, January 15</span><span class="cal-moon is-new" title="New moon">New moon</span></h3>
+<ul class="cal-events">
+<li class="cal-event" data-cat="episode"><span class="cal-tag">Linked Episodes</span>Junpei episode 6 available until 1/29 (classroom).</li>
+</ul>
+</article>
+<article class="cal-day is-empty is-weekend">
+<h3 class="cal-date"><span class="cal-num">16</span><span class="cal-dow">Saturday, January 16</span></h3>
+</article>
+<article class="cal-day is-empty is-weekend">
+<h3 class="cal-date"><span class="cal-num">17</span><span class="cal-dow">Sunday, January 17</span></h3>
+</article>
+<article class="cal-day is-empty">
+<h3 class="cal-date"><span class="cal-num">18</span><span class="cal-dow">Monday, January 18</span></h3>
+</article>
+<article class="cal-day">
+<h3 class="cal-date"><span class="cal-num">19</span><span class="cal-dow">Tuesday, January 19</span></h3>
+<ul class="cal-events">
+<li class="cal-event" data-cat="episode"><span class="cal-tag">Linked Episodes</span>Ken episode 5 available until 1/27 (dorm 4F at night).</li>
+</ul>
+</article>
+<article class="cal-day is-empty">
+<h3 class="cal-date"><span class="cal-num">20</span><span class="cal-dow">Wednesday, January 20</span></h3>
+</article>
+<article class="cal-day">
+<h3 class="cal-date"><span class="cal-num">21</span><span class="cal-dow">Thursday, January 21</span></h3>
+<ul class="cal-events">
+<li class="cal-event" data-cat="story"><span class="cal-tag">Story</span>Chidori is revived (only if you gave Junpei the White Flowers).</li>
+</ul>
+</article>
+<article class="cal-day is-empty">
+<h3 class="cal-date"><span class="cal-num">22</span><span class="cal-dow">Friday, January 22</span></h3>
+</article>
+<article class="cal-day is-empty is-weekend">
+<h3 class="cal-date"><span class="cal-num">23</span><span class="cal-dow">Saturday, January 23</span></h3>
+</article>
+<article class="cal-day is-empty is-weekend">
+<h3 class="cal-date"><span class="cal-num">24</span><span class="cal-dow">Sunday, January 24</span></h3>
+</article>
+<article class="cal-day is-empty">
+<h3 class="cal-date"><span class="cal-num">25</span><span class="cal-dow">Monday, January 25</span></h3>
+</article>
+<article class="cal-day is-empty">
+<h3 class="cal-date"><span class="cal-num">26</span><span class="cal-dow">Tuesday, January 26</span></h3>
+</article>
+<article class="cal-day">
+<h3 class="cal-date"><span class="cal-num">27</span><span class="cal-dow">Wednesday, January 27</span></h3>
+<ul class="cal-events">
+<li class="cal-event" data-cat="episode"><span class="cal-tag">Linked Episodes</span>Last day: Ken episode 5.</li>
+</ul>
+</article>
+<article class="cal-day is-empty">
+<h3 class="cal-date"><span class="cal-num">28</span><span class="cal-dow">Thursday, January 28</span></h3>
+</article>
+<article class="cal-day">
+<h3 class="cal-date"><span class="cal-num">29</span><span class="cal-dow">Friday, January 29</span></h3>
+<ul class="cal-events">
+<li class="cal-event" data-cat="episode"><span class="cal-tag">Linked Episodes</span>Last day: Junpei episode 6.</li>
+<li class="cal-event" data-cat="episode"><span class="cal-tag">Linked Episodes</span>Last day: Akihiko episode 5.</li>
+<li class="cal-event" data-cat="episode"><span class="cal-tag">Linked Episodes</span>Last day: Takaya episode 4.</li>
+</ul>
+</article>
+<article class="cal-day is-weekend">
+<h3 class="cal-date"><span class="cal-num">30</span><span class="cal-dow">Saturday, January 30</span></h3>
+<ul class="cal-events">
+<li class="cal-event" data-cat="story"><span class="cal-tag">Story</span>Last chance to max evening Social Links.</li>
+<li class="cal-event" data-cat="episode"><span class="cal-tag">Linked Episodes</span>Last day: Koromaru episodes 1–5.</li>
+</ul>
+</article>
+<article class="cal-day is-weekend is-full-moon">
+<h3 class="cal-date"><span class="cal-num">31</span><span class="cal-dow">Sunday, January 31</span><span class="cal-moon is-full" title="Full moon">Full moon</span></h3>
+<ul class="cal-events">
+<li class="cal-event" data-cat="story"><span class="cal-tag">Story</span>The promised day. Last chance to max daytime Social Links.</li>
+<li class="cal-event" data-cat="moon"><span class="cal-tag">Full Moon</span>Jin &amp; Takaya (Lv 80), then the Nyx Avatar (Lv 81) at the top of Tartarus.</li>
+</ul>
+</article>
+</div></section>
+<section class="cal-month" data-month="feb" aria-labelledby="m-feb">
+<h2 id="m-feb">February 2010<span>No playable days: after January 31 the story picks up again on March 3.</span></h2>
+<div class="cal-grid">
+<div class="cal-weekday" aria-hidden="true">Sun</div>
+<div class="cal-weekday" aria-hidden="true">Mon</div>
+<div class="cal-weekday" aria-hidden="true">Tue</div>
+<div class="cal-weekday" aria-hidden="true">Wed</div>
+<div class="cal-weekday" aria-hidden="true">Thu</div>
+<div class="cal-weekday" aria-hidden="true">Fri</div>
+<div class="cal-weekday" aria-hidden="true">Sat</div>
+<div class="cal-pad" aria-hidden="true"></div>
+<article class="cal-day is-empty">
+<h3 class="cal-date"><span class="cal-num">1</span><span class="cal-dow">Monday, February 1</span></h3>
+</article>
+<article class="cal-day is-empty">
+<h3 class="cal-date"><span class="cal-num">2</span><span class="cal-dow">Tuesday, February 2</span></h3>
+</article>
+<article class="cal-day is-empty">
+<h3 class="cal-date"><span class="cal-num">3</span><span class="cal-dow">Wednesday, February 3</span></h3>
+</article>
+<article class="cal-day is-empty">
+<h3 class="cal-date"><span class="cal-num">4</span><span class="cal-dow">Thursday, February 4</span></h3>
+</article>
+<article class="cal-day is-empty">
+<h3 class="cal-date"><span class="cal-num">5</span><span class="cal-dow">Friday, February 5</span></h3>
+</article>
+<article class="cal-day is-empty is-weekend">
+<h3 class="cal-date"><span class="cal-num">6</span><span class="cal-dow">Saturday, February 6</span></h3>
+</article>
+<article class="cal-day is-empty is-weekend">
+<h3 class="cal-date"><span class="cal-num">7</span><span class="cal-dow">Sunday, February 7</span></h3>
+</article>
+<article class="cal-day is-empty">
+<h3 class="cal-date"><span class="cal-num">8</span><span class="cal-dow">Monday, February 8</span></h3>
+</article>
+<article class="cal-day is-empty">
+<h3 class="cal-date"><span class="cal-num">9</span><span class="cal-dow">Tuesday, February 9</span></h3>
+</article>
+<article class="cal-day is-empty">
+<h3 class="cal-date"><span class="cal-num">10</span><span class="cal-dow">Wednesday, February 10</span></h3>
+</article>
+<article class="cal-day is-empty">
+<h3 class="cal-date"><span class="cal-num">11</span><span class="cal-dow">Thursday, February 11</span></h3>
+</article>
+<article class="cal-day is-empty">
+<h3 class="cal-date"><span class="cal-num">12</span><span class="cal-dow">Friday, February 12</span></h3>
+</article>
+<article class="cal-day is-empty is-weekend">
+<h3 class="cal-date"><span class="cal-num">13</span><span class="cal-dow">Saturday, February 13</span></h3>
+</article>
+<article class="cal-day is-empty is-weekend is-new-moon">
+<h3 class="cal-date"><span class="cal-num">14</span><span class="cal-dow">Sunday, February 14</span><span class="cal-moon is-new" title="New moon">New moon</span></h3>
+</article>
+<article class="cal-day is-empty">
+<h3 class="cal-date"><span class="cal-num">15</span><span class="cal-dow">Monday, February 15</span></h3>
+</article>
+<article class="cal-day is-empty">
+<h3 class="cal-date"><span class="cal-num">16</span><span class="cal-dow">Tuesday, February 16</span></h3>
+</article>
+<article class="cal-day is-empty">
+<h3 class="cal-date"><span class="cal-num">17</span><span class="cal-dow">Wednesday, February 17</span></h3>
+</article>
+<article class="cal-day is-empty">
+<h3 class="cal-date"><span class="cal-num">18</span><span class="cal-dow">Thursday, February 18</span></h3>
+</article>
+<article class="cal-day is-empty">
+<h3 class="cal-date"><span class="cal-num">19</span><span class="cal-dow">Friday, February 19</span></h3>
+</article>
+<article class="cal-day is-empty is-weekend">
+<h3 class="cal-date"><span class="cal-num">20</span><span class="cal-dow">Saturday, February 20</span></h3>
+</article>
+<article class="cal-day is-empty is-weekend">
+<h3 class="cal-date"><span class="cal-num">21</span><span class="cal-dow">Sunday, February 21</span></h3>
+</article>
+<article class="cal-day is-empty">
+<h3 class="cal-date"><span class="cal-num">22</span><span class="cal-dow">Monday, February 22</span></h3>
+</article>
+<article class="cal-day is-empty">
+<h3 class="cal-date"><span class="cal-num">23</span><span class="cal-dow">Tuesday, February 23</span></h3>
+</article>
+<article class="cal-day is-empty">
+<h3 class="cal-date"><span class="cal-num">24</span><span class="cal-dow">Wednesday, February 24</span></h3>
+</article>
+<article class="cal-day is-empty">
+<h3 class="cal-date"><span class="cal-num">25</span><span class="cal-dow">Thursday, February 25</span></h3>
+</article>
+<article class="cal-day is-empty">
+<h3 class="cal-date"><span class="cal-num">26</span><span class="cal-dow">Friday, February 26</span></h3>
+</article>
+<article class="cal-day is-empty is-weekend">
+<h3 class="cal-date"><span class="cal-num">27</span><span class="cal-dow">Saturday, February 27</span></h3>
+</article>
+<article class="cal-day is-empty is-weekend is-full-moon">
+<h3 class="cal-date"><span class="cal-num">28</span><span class="cal-dow">Sunday, February 28</span><span class="cal-moon is-full" title="Full moon">Full moon</span></h3>
+</article>
+</div></section>
+<section class="cal-month" data-month="mar" aria-labelledby="m-mar">
+<h2 id="m-mar">March 2010<span>4 events</span></h2>
+<div class="cal-grid">
+<div class="cal-weekday" aria-hidden="true">Sun</div>
+<div class="cal-weekday" aria-hidden="true">Mon</div>
+<div class="cal-weekday" aria-hidden="true">Tue</div>
+<div class="cal-weekday" aria-hidden="true">Wed</div>
+<div class="cal-weekday" aria-hidden="true">Thu</div>
+<div class="cal-weekday" aria-hidden="true">Fri</div>
+<div class="cal-weekday" aria-hidden="true">Sat</div>
+<div class="cal-pad" aria-hidden="true"></div>
+<article class="cal-day is-empty">
+<h3 class="cal-date"><span class="cal-num">1</span><span class="cal-dow">Monday, March 1</span></h3>
+</article>
+<article class="cal-day is-empty">
+<h3 class="cal-date"><span class="cal-num">2</span><span class="cal-dow">Tuesday, March 2</span></h3>
+</article>
+<article class="cal-day">
+<h3 class="cal-date"><span class="cal-num">3</span><span class="cal-dow">Wednesday, March 3</span></h3>
+<ul class="cal-events">
+<li class="cal-event" data-cat="story"><span class="cal-tag">Story</span>Saying goodbye to friends.</li>
+</ul>
+</article>
+<article class="cal-day">
+<h3 class="cal-date"><span class="cal-num">4</span><span class="cal-dow">Thursday, March 4</span></h3>
+<ul class="cal-events">
+<li class="cal-event" data-cat="story"><span class="cal-tag">Story</span>Saying goodbye to friends.</li>
+</ul>
+</article>
+<article class="cal-day">
+<h3 class="cal-date"><span class="cal-num">5</span><span class="cal-dow">Friday, March 5</span></h3>
+<ul class="cal-events">
+<li class="cal-event" data-cat="story"><span class="cal-tag">Story</span>Graduation Day.</li>
+</ul>
+</article>
+<article class="cal-day is-empty is-weekend">
+<h3 class="cal-date"><span class="cal-num">6</span><span class="cal-dow">Saturday, March 6</span></h3>
+</article>
+<article class="cal-day is-empty is-weekend">
+<h3 class="cal-date"><span class="cal-num">7</span><span class="cal-dow">Sunday, March 7</span></h3>
+</article>
+<article class="cal-day is-empty">
+<h3 class="cal-date"><span class="cal-num">8</span><span class="cal-dow">Monday, March 8</span></h3>
+</article>
+<article class="cal-day is-empty">
+<h3 class="cal-date"><span class="cal-num">9</span><span class="cal-dow">Tuesday, March 9</span></h3>
+</article>
+<article class="cal-day is-empty">
+<h3 class="cal-date"><span class="cal-num">10</span><span class="cal-dow">Wednesday, March 10</span></h3>
+</article>
+<article class="cal-day is-empty">
+<h3 class="cal-date"><span class="cal-num">11</span><span class="cal-dow">Thursday, March 11</span></h3>
+</article>
+<article class="cal-day is-empty">
+<h3 class="cal-date"><span class="cal-num">12</span><span class="cal-dow">Friday, March 12</span></h3>
+</article>
+<article class="cal-day is-empty is-weekend">
+<h3 class="cal-date"><span class="cal-num">13</span><span class="cal-dow">Saturday, March 13</span></h3>
+</article>
+<article class="cal-day is-empty is-weekend">
+<h3 class="cal-date"><span class="cal-num">14</span><span class="cal-dow">Sunday, March 14</span></h3>
+</article>
+<article class="cal-day is-empty">
+<h3 class="cal-date"><span class="cal-num">15</span><span class="cal-dow">Monday, March 15</span></h3>
+</article>
+<article class="cal-day is-empty is-new-moon">
+<h3 class="cal-date"><span class="cal-num">16</span><span class="cal-dow">Tuesday, March 16</span><span class="cal-moon is-new" title="New moon">New moon</span></h3>
+</article>
+<article class="cal-day is-empty">
+<h3 class="cal-date"><span class="cal-num">17</span><span class="cal-dow">Wednesday, March 17</span></h3>
+</article>
+<article class="cal-day is-empty">
+<h3 class="cal-date"><span class="cal-num">18</span><span class="cal-dow">Thursday, March 18</span></h3>
+</article>
+<article class="cal-day is-empty">
+<h3 class="cal-date"><span class="cal-num">19</span><span class="cal-dow">Friday, March 19</span></h3>
+</article>
+<article class="cal-day is-empty is-weekend">
+<h3 class="cal-date"><span class="cal-num">20</span><span class="cal-dow">Saturday, March 20</span></h3>
+</article>
+<article class="cal-day is-empty is-weekend">
+<h3 class="cal-date"><span class="cal-num">21</span><span class="cal-dow">Sunday, March 21</span></h3>
+</article>
+<article class="cal-day is-empty">
+<h3 class="cal-date"><span class="cal-num">22</span><span class="cal-dow">Monday, March 22</span></h3>
+</article>
+<article class="cal-day is-empty">
+<h3 class="cal-date"><span class="cal-num">23</span><span class="cal-dow">Tuesday, March 23</span></h3>
+</article>
+<article class="cal-day is-empty">
+<h3 class="cal-date"><span class="cal-num">24</span><span class="cal-dow">Wednesday, March 24</span></h3>
+</article>
+<article class="cal-day is-empty">
+<h3 class="cal-date"><span class="cal-num">25</span><span class="cal-dow">Thursday, March 25</span></h3>
+</article>
+<article class="cal-day is-empty">
+<h3 class="cal-date"><span class="cal-num">26</span><span class="cal-dow">Friday, March 26</span></h3>
+</article>
+<article class="cal-day is-empty is-weekend">
+<h3 class="cal-date"><span class="cal-num">27</span><span class="cal-dow">Saturday, March 27</span></h3>
+</article>
+<article class="cal-day is-empty is-weekend">
+<h3 class="cal-date"><span class="cal-num">28</span><span class="cal-dow">Sunday, March 28</span></h3>
+</article>
+<article class="cal-day is-empty">
+<h3 class="cal-date"><span class="cal-num">29</span><span class="cal-dow">Monday, March 29</span></h3>
+</article>
+<article class="cal-day is-empty is-full-moon">
+<h3 class="cal-date"><span class="cal-num">30</span><span class="cal-dow">Tuesday, March 30</span><span class="cal-moon is-full" title="Full moon">Full moon</span></h3>
+</article>
+<article class="cal-day">
+<h3 class="cal-date"><span class="cal-num">31</span><span class="cal-dow">Wednesday, March 31</span></h3>
+<ul class="cal-events">
+<li class="cal-event" data-cat="story"><span class="cal-tag">Story</span>Episode Aigis: the Abyss of Time opens in the dorm; SEES fight Erebus.</li>
+</ul>
+</article>
+</div></section>
+      </div>
+
+      <p class="empty-results" id="cal-empty" hidden>No event matches this search.</p>
+
+      <footer class="items-footer">
+        <a href="https://megamitensei.fandom.com/wiki/Calendar/Persona_3" target="_blank" rel="noopener noreferrer">Data: Megami Tensei Wiki (Fandom, CC BY-SA)</a>
+      </footer>
     </section>
   </main>
 </body>
