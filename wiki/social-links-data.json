@@ -130,7 +130,7 @@
     },
     {
       "number": 18, "numeral": "XVIII", "arcana": "Moon", "person": "Nozomi Suemitsu",
-      "start": "May 29", "requirement": "Magician rank 3 and Charm rank 4; Kenji tells you about him.", "type": "requirement",
+      "start": "May 29", "requirement": "Magician rank 3 and Charm rank 2; Kenji tells you about him.", "type": "requirement",
       "availability": "Mon – Sat · Daytime", "location": "Paulownia Mall",
       "memento": "Gourmet License", "ultimate": "Sandalphon", "romance": false,
       "note": "Also available during school holidays."

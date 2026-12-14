@@ -3,20 +3,216 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#031f64">
   <title>Stats | Wiki Persona</title>
   <link rel="stylesheet" href="wiki-page.css">
   <script src="wiki-shell.js"></script>
+  <link rel="stylesheet" href="items-page.css">
+  <link rel="stylesheet" href="stats-page.css">
+  <script src="stats-page.js" defer></script>
 </head>
 <body>
   <video class="wallpaper-video" autoplay muted loop playsinline preload="auto" aria-hidden="true">
     <source src="../MakotoWallPaper.mp4" type="video/mp4">
   </video>
-  <main>
-    <section class="page-card" data-number="05">
-      <p class="eyebrow">Wiki Persona / 05</p>
-      <h1>Stats</h1>
-      <p class="description">Check your party's profiles and organize the members who will join you on your next outing.</p>
-      <a class="back-link" href="../index.html"><span aria-hidden="true">←</span> Back to home</a>
+  <main class="items-main">
+    <section class="items-panel" aria-labelledby="st-title">
+      <header class="items-header">
+        <div>
+          <p class="eyebrow">Wiki Persona / 05</p>
+          <h1 id="st-title">Stats</h1>
+          <p class="items-description">Academics, Charm and Courage: every way to raise your social stats in Persona 3 Reload, the fastest methods for each one, and the Social Links each rank unlocks.</p>
+        </div>
+        <a class="back-link" href="../index.html"><span aria-hidden="true">←</span> Back to home</a>
+      </header>
+
+      <div class="item-filter-group">
+        <h2 id="stat-label">Stat</h2>
+        <div class="item-chips" id="stat-chips" role="group" aria-labelledby="stat-label">
+          <button class="item-chip is-selected" type="button" data-filter="all" aria-pressed="true">All stats</button>
+          <button class="item-chip" type="button" data-filter="academics" aria-pressed="false">Academics</button>
+          <button class="item-chip" type="button" data-filter="charm" aria-pressed="false">Charm</button>
+          <button class="item-chip" type="button" data-filter="courage" aria-pressed="false">Courage</button>
+        </div>
+      </div>
+
+      <details class="st-tips">
+        <summary>General tips for raising stats</summary>
+        <ul>
+          <li><strong>Take every free boost.</strong> Class prompts (answering questions, listening, dozing off) cost no time at all. Always take them.</li>
+          <li><strong>Buy PC software early.</strong> The Manga Star Net Café sells one-use software for the dorm computer. Each gives a large boost (♪♪). Using the computer takes your evening, so it replaces a study session.</li>
+          <li><strong>No fatigue in Reload.</strong> Being Tired or Sick no longer exists, so you can study in your room every evening you have nothing better to do.</li>
+          <li><strong>Days off count double.</strong> Studying in the dorm during the daytime on Sundays and holidays uses the whole day but gives double notes.</li>
+          <li><strong>Part-time jobs give two stats plus money.</strong> Be Blue V (Academics + Charm), Screen Shot (Academics + Courage) and Chagall Café (Charm + Courage). The <em>Part-Time Master</em> software (¥8,000, sold from 10/4) raises your wages.</li>
+          <li><strong>Dorm activities with teammates</strong> (reading, DVDs) open on June 16. They give a small boost (♪). Doing the same activity three times with someone also unlocks that ally's combat traits.</li>
+          <li><strong>Plan for the stat gates.</strong> Rank 2 Courage early (Mutatsu). Charm rank 2 by late May (Nozomi), then Charm and Academics rank 4 by early August (Tanaka, Kamiki). Then max all three for Yukari, Fuuka and Mitsuru.</li>
+        </ul>
+      </details>
+
+      <div class="st-sections">
+        <!-- ============ ACADEMICS ============ -->
+        <section class="st-stat is-academics" data-stat="academics" aria-labelledby="st-academics">
+          <header class="st-stat-head">
+            <h2 id="st-academics">Academics</h2>
+            <p>The slowest stat to max. Needed by Bebe (rank 2), Kamiki (rank 4) and Mitsuru (max). Start early.</p>
+          </header>
+
+          <div class="st-best">
+            <h3>Best methods</h3>
+            <ol>
+              <li><strong>PC software</strong> <span>Digital Cram School (free), Language Made Easy (¥1,200) and Sage Brain Training (¥4,000, from 9/8). ♪♪ each, used at night on the dorm computer.</span></li>
+              <li><strong>Study in the dorm on days off</strong> <span>Daytime on Sundays and holidays gives double notes.</span></li>
+              <li><strong>Be Blue V part-time job</strong> <span>Academics + Charm every shift, plus up to ¥7,000 a shift.</span></li>
+              <li><strong>Study in your room every free night</strong> <span>No fatigue in Reload, so this is the best default way to use an evening.</span></li>
+            </ol>
+          </div>
+
+          <h3 class="st-subtitle">Ranks</h3>
+          <div class="items-table-wrap st-wrap">
+            <table class="items-table st-ranks">
+              <thead><tr><th>Rank</th><th>Title</th><th>Points (≈)</th><th>Unlocks</th></tr></thead>
+              <tbody>
+                <tr><td>1</td><td>Slacker</td><td class="is-number">0</td><td>—</td></tr>
+                <tr><td>2</td><td>Average</td><td class="is-number">20</td><td>Bebe (Temperance)</td></tr>
+                <tr><td>3</td><td>Above Average</td><td class="is-number">80</td><td>—</td></tr>
+                <tr><td>4</td><td>Smart</td><td class="is-number">140</td><td>Akinari Kamiki (Sun)</td></tr>
+                <tr><td>5</td><td>Intelligent</td><td class="is-number">200</td><td>—</td></tr>
+                <tr><td>6</td><td>Genius</td><td class="is-number">260</td><td>Mitsuru Kirijo (Empress)</td></tr>
+              </tbody>
+            </table>
+          </div>
+
+          <h3 class="st-subtitle">All methods</h3>
+          <div class="items-table-wrap st-wrap">
+            <table class="items-table st-methods">
+              <thead><tr><th>Method</th><th>Where / when</th><th>Cost</th><th>Notes</th></tr></thead>
+              <tbody>
+                <tr><td>PC software<span class="st-tag is-best">Best</span></td><td>Dorm computer, evening. Bought at Manga Star Net Café</td><td>Free / ¥1,200 / ¥4,000</td><td>Digital Cram School (first use of the PC), Language Made Easy, Sage Brain Training (after 9/8). ♪♪ each, single use.</td></tr>
+                <tr><td>Study in the dorm (day off)<span class="st-tag is-best">Best</span></td><td>Your room, daytime on Sundays and holidays</td><td>Free</td><td>Takes the whole day but gives double notes.</td></tr>
+                <tr><td>Study in your room</td><td>Dorm, evening</td><td>Free</td><td>Available every night now that Reload has no fatigue.</td></tr>
+                <tr><td>Library</td><td>Gekkoukan High, after school</td><td>Free</td><td>Uses your after-school slot. Usually better spent on a Social Link.</td></tr>
+                <tr><td>Listen in class</td><td>Classroom prompts</td><td>Free</td><td>Choose to listen when a lesson prompt appears. Costs no time.</td></tr>
+                <tr><td>Study group<span class="st-tag">Reload</span></td><td>Dorm, with teammates</td><td>Free</td><td>New in Reload. Studying together with party members.</td></tr>
+                <tr><td>Read with Mitsuru or Fuuka</td><td>Dorm, evening, from 6/16</td><td>Free</td><td>♪. Three sessions also unlock their combat traits.</td></tr>
+                <tr><td>Watch a DVD with Koromaru</td><td>Dorm, evening, from 6/16</td><td>Free</td><td>♪. Counts toward Koromaru's traits.</td></tr>
+                <tr><td>Prodigy Platter</td><td>Wakatsu Restaurant, Iwatodai Station strip mall</td><td>Meal price</td><td>Sushi set that boosts Academics.</td></tr>
+                <tr><td>Be Blue V job<span class="st-tag is-best">Best</span></td><td>Paulownia Mall, Mon–Fri after school or daytime on days off</td><td>Earns ¥3,500 → ¥7,000</td><td>Academics + Charm. Closed the day before a full moon.</td></tr>
+                <tr><td>Screen Shot job</td><td>Port Island Station cinema, daytime on days off</td><td>Earns ¥5,000 → ¥9,000</td><td>Academics + Courage.</td></tr>
+                <tr><td>Movies</td><td>Screen Shot, Port Island Station</td><td>Ticket</td><td>The Academics film plays on Fri, Sat and Sun.</td></tr>
+                <tr><td>Shrine offering</td><td>Naganaki Shrine</td><td>Small offering</td><td>Small Academics boost from praying at the offertory box.</td></tr>
+              </tbody>
+            </table>
+          </div>
+        </section>
+
+        <!-- ============ CHARM ============ -->
+        <section class="st-stat is-charm" data-stat="charm" aria-labelledby="st-charm">
+          <header class="st-stat-head">
+            <h2 id="st-charm">Charm</h2>
+            <p>Needed by Nozomi (rank 2), Tanaka (rank 4) and Yukari (max).</p>
+          </header>
+
+          <div class="st-best">
+            <h3>Best methods</h3>
+            <ol>
+              <li><strong>PC software</strong> <span>Lessons in Etiquette and Virtual Diet (¥1,200 each), and Pickup Line Master (¥4,000, from 9/8). ♪♪ each.</span></li>
+              <li><strong>Answer class questions correctly</strong> <span>Free Charm with no time cost. Look up the answer if you're unsure.</span></li>
+              <li><strong>Be Blue V or Chagall Café jobs</strong> <span>Charm with a second stat and money. Chagall runs Mon, Tue and Wed nights.</span></li>
+              <li><strong>Hagakure ramen / Pheromone Coffee</strong> <span>Quick after-school Charm when no Social Link is available.</span></li>
+            </ol>
+          </div>
+
+          <h3 class="st-subtitle">Ranks</h3>
+          <div class="items-table-wrap st-wrap">
+            <table class="items-table st-ranks">
+              <thead><tr><th>Rank</th><th>Title</th><th>Points (≈)</th><th>Unlocks</th></tr></thead>
+              <tbody>
+                <tr><td>1</td><td>Plain</td><td class="is-number">0</td><td>—</td></tr>
+                <tr><td>2</td><td>Unpolished</td><td class="is-number">15</td><td>Nozomi Suemitsu (Moon)</td></tr>
+                <tr><td>3</td><td>Confident</td><td class="is-number">30</td><td>—</td></tr>
+                <tr><td>4</td><td>Smooth</td><td class="is-number">45</td><td>President Tanaka (Devil)</td></tr>
+                <tr><td>5</td><td>Popular</td><td class="is-number">65</td><td>—</td></tr>
+                <tr><td>6</td><td>Charismatic</td><td class="is-number">80</td><td>Yukari Takeba (Lovers)</td></tr>
+              </tbody>
+            </table>
+          </div>
+
+          <h3 class="st-subtitle">All methods</h3>
+          <div class="items-table-wrap st-wrap">
+            <table class="items-table st-methods">
+              <thead><tr><th>Method</th><th>Where / when</th><th>Cost</th><th>Notes</th></tr></thead>
+              <tbody>
+                <tr><td>PC software<span class="st-tag is-best">Best</span></td><td>Dorm computer, evening. Bought at Manga Star Net Café</td><td>¥1,200 / ¥4,000</td><td>Lessons in Etiquette, Virtual Diet, Pickup Line Master (after 9/8). ♪♪ each, single use.</td></tr>
+                <tr><td>Answer class questions<span class="st-tag is-best">Best</span></td><td>Classroom, when a teacher asks you</td><td>Free</td><td>A correct answer gives Charm, with no time cost.</td></tr>
+                <tr><td>Pheromone Coffee</td><td>Chagall Café, Paulownia Mall</td><td>¥500</td><td>Classic after-school Charm boost.</td></tr>
+                <tr><td>Hagakure ramen</td><td>Hagakure, Iwatodai Station strip mall</td><td>Meal price</td><td>Tuna ramen with pork boosts Charm.</td></tr>
+                <tr><td>Be Blue V job<span class="st-tag is-best">Best</span></td><td>Paulownia Mall, Mon–Fri after school or daytime on days off</td><td>Earns ¥3,500 → ¥7,000</td><td>Academics + Charm. Closed the day before a full moon.</td></tr>
+                <tr><td>Chagall Café job</td><td>Paulownia Mall, Mon / Tue / Wed evenings</td><td>Earns ¥2,500 → ¥5,000</td><td>Charm + Courage. Uses an evening, not a daytime slot.</td></tr>
+                <tr><td>Read with Aigis</td><td>Dorm, evening</td><td>Free</td><td>♪. Three sessions also unlock her combat traits.</td></tr>
+                <tr><td>Watch a DVD with Yukari</td><td>Dorm, evening, from 6/16</td><td>Free</td><td>♪. Counts toward Yukari's traits.</td></tr>
+                <tr><td>Movies</td><td>Screen Shot, Port Island Station</td><td>Ticket</td><td>The Charm film plays on Wed and Thu.</td></tr>
+              </tbody>
+            </table>
+          </div>
+        </section>
+
+        <!-- ============ COURAGE ============ -->
+        <section class="st-stat is-courage" data-stat="courage" aria-labelledby="st-courage">
+          <header class="st-stat-head">
+            <h2 id="st-courage">Courage</h2>
+            <p>Needed by Mutatsu (rank 2), Mamoru (rank 4) and Fuuka (max).</p>
+          </header>
+
+          <div class="st-best">
+            <h3>Best methods</h3>
+            <ol>
+              <li><strong>PC software</strong> <span>Animal Othello and TypinGhoul (¥1,200 each), Sengoku Chronicles (¥4,000, from 9/8) and the Revenge Site Note (¥500, from the Informant). ♪♪ each.</span></li>
+              <li><strong>Doze off in class</strong> <span>In Reload, closing your eyes during a lesson gives Courage. Free, with no time cost.</span></li>
+              <li><strong>Mystery Burger / karaoke</strong> <span>Wild-Duck Burger's Mystery Burger, or Mandragora karaoke (¥800), after school.</span></li>
+              <li><strong>Chagall Café or Screen Shot jobs</strong> <span>Courage with a second stat and money.</span></li>
+            </ol>
+          </div>
+
+          <h3 class="st-subtitle">Ranks</h3>
+          <div class="items-table-wrap st-wrap">
+            <table class="items-table st-ranks">
+              <thead><tr><th>Rank</th><th>Title</th><th>Points (≈)</th><th>Unlocks</th></tr></thead>
+              <tbody>
+                <tr><td>1</td><td>Timid</td><td class="is-number">0</td><td>—</td></tr>
+                <tr><td>2</td><td>Ordinary</td><td class="is-number">15</td><td>Mutatsu (Tower)</td></tr>
+                <tr><td>3</td><td>Determined</td><td class="is-number">30</td><td>—</td></tr>
+                <tr><td>4</td><td>Tough</td><td class="is-number">45</td><td>Mamoru Hayase (Star)</td></tr>
+                <tr><td>5</td><td>Fearless</td><td class="is-number">65</td><td>—</td></tr>
+                <tr><td>6</td><td>Badass</td><td class="is-number">80</td><td>Fuuka Yamagishi (Priestess)</td></tr>
+              </tbody>
+            </table>
+          </div>
+
+          <h3 class="st-subtitle">All methods</h3>
+          <div class="items-table-wrap st-wrap">
+            <table class="items-table st-methods">
+              <thead><tr><th>Method</th><th>Where / when</th><th>Cost</th><th>Notes</th></tr></thead>
+              <tbody>
+                <tr><td>PC software<span class="st-tag is-best">Best</span></td><td>Dorm computer, evening. Bought at Manga Star Net Café or from the Informant (Club Escapade)</td><td>¥500 / ¥1,200 / ¥4,000</td><td>Animal Othello, TypinGhoul, Sengoku Chronicles (after 9/8), Revenge Site Note (after 7/7). ♪♪ each, single use.</td></tr>
+                <tr><td>Doze off in class<span class="st-tag is-best">Best</span><span class="st-tag">Reload</span></td><td>Classroom prompts</td><td>Free</td><td>Reload removed fatigue, so closing your eyes now raises Courage. Listening gives Academics instead.</td></tr>
+                <tr><td>Mystery Burger</td><td>Wild-Duck Burger, Iwatodai Station strip mall</td><td>Meal price</td><td>Eating the strange burger takes Courage.</td></tr>
+                <tr><td>Karaoke</td><td>Mandragora, Paulownia Mall</td><td>¥800</td><td>Singing solo boosts Courage. Closed on Saturdays.</td></tr>
+                <tr><td>Chagall Café job</td><td>Paulownia Mall, Mon / Tue / Wed evenings</td><td>Earns ¥2,500 → ¥5,000</td><td>Charm + Courage.</td></tr>
+                <tr><td>Screen Shot job</td><td>Port Island Station cinema, daytime on days off</td><td>Earns ¥5,000 → ¥9,000</td><td>Academics + Courage. The best-paying job.</td></tr>
+                <tr><td>Read with Junpei</td><td>Dorm, evening, from 6/16</td><td>Free</td><td>♪. Three sessions also unlock his combat traits.</td></tr>
+                <tr><td>Watch a DVD with Akihiko or Ken</td><td>Dorm, evening, from 6/16</td><td>Free</td><td>♪. Counts toward their traits.</td></tr>
+                <tr><td>Movies</td><td>Screen Shot, Port Island Station</td><td>Ticket</td><td>The Courage film plays on Mon and Tue.</td></tr>
+              </tbody>
+            </table>
+          </div>
+        </section>
+      </div>
+
+      <p class="st-disclaimer">Point thresholds come from the original Persona 3 tables and may differ slightly in Reload. ♪ = one note of stat gain.</p>
+
+      <footer class="items-footer">
+        <a href="https://megamitensei.fandom.com/wiki/Social_Stats" target="_blank" rel="noopener noreferrer">Data: Megami Tensei Wiki (Fandom, CC BY-SA)</a>
+      </footer>
     </section>
   </main>
 </body>
