@@ -239,13 +239,16 @@
       const portrait = document.createElement("span");
       addPortrait(portrait, persona, true);
       const name = document.createElement("span");
+      name.className = "persona-name";
       name.textContent = persona.name;
       link.append(portrait, name);
       personaCell.append(link);
 
       const arcanaCell = document.createElement("td");
+      arcanaCell.className = "persona-table-arcana";
       arcanaCell.textContent = persona.arcana;
       const levelCell = document.createElement("td");
+      levelCell.className = "persona-table-level";
       levelCell.textContent = String(persona.level);
       const elementsCell = document.createElement("td");
       const tags = document.createElement("div");

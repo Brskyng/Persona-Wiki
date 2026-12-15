@@ -56,6 +56,17 @@
 
       <p class="items-status" id="cal-status" role="status" aria-live="polite">242 events</p>
 
+      <div class="cal-nav" id="cal-nav" hidden>
+        <div class="cal-pager">
+          <button class="cal-step" id="cal-prev" type="button" aria-label="Previous month"><span aria-hidden="true">‹</span></button>
+          <div class="cal-tabs" id="cal-tabs" role="group" aria-label="Months"></div>
+          <button class="cal-step" id="cal-next" type="button" aria-label="Next month"><span aria-hidden="true">›</span></button>
+        </div>
+        <label class="filter-field cal-jump">Go to date
+          <input id="cal-date" type="date" min="2009-04-01" max="2010-03-31" value="2009-04-01">
+        </label>
+      </div>
+
       <div class="cal-list">
 <section class="cal-month" data-month="apr" aria-labelledby="m-apr">
 <h2 id="m-apr">April 2009<span>17 events</span></h2>

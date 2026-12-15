@@ -1300,6 +1300,56 @@ html.menu-already-entered:where(.home) main > div[class~="bg-bg/90"] {
   max-height: 60vh;
 }
 
+/* Rows look like the grid cards: cyan edge, blue gradient, slanted end,
+   and the same slide and white bar on hover. */
+:where(html.personas-layout) .persona-table {
+  border-spacing: 0 6px;
+}
+
+:where(html.personas-layout) .persona-table tbody tr,
+:where(html.personas-layout) .persona-table tbody tr:nth-child(even) {
+  background: linear-gradient(100deg, var(--p3-row) 0%, rgba(2, 14, 54, 0.78) 100%);
+  clip-path: polygon(0 0, 100% 0, calc(100% - 14px) 100%, 0 100%);
+  transition: transform 140ms ease, background 140ms ease;
+}
+
+:where(html.personas-layout) .persona-table tbody tr:hover,
+:where(html.personas-layout) .persona-table tbody tr:focus-within {
+  transform: translateX(4px);
+  background: linear-gradient(100deg, rgba(22, 207, 251, 0.42) 0%, rgba(1, 95, 204, 0.55) 55%, rgba(2, 14, 54, 0.8) 100%);
+}
+
+:where(html.personas-layout) .persona-table td {
+  vertical-align: middle;
+}
+
+:where(html.personas-layout) .persona-table tbody td:first-child {
+  border-left: 3px solid var(--p3-cyan);
+  transition: border-color 140ms ease, box-shadow 140ms ease;
+}
+
+:where(html.personas-layout) .persona-table tbody tr:hover td:first-child,
+:where(html.personas-layout) .persona-table tbody tr:focus-within td:first-child {
+  border-left-color: #fff;
+  box-shadow: inset 5px 0 0 #fff;
+}
+
+/* The hover selector keeps these colours when the row lights up, as on the cards. */
+:where(html.personas-layout) .persona-table td.persona-table-arcana,
+:where(html.personas-layout) .persona-table tbody tr:hover td.persona-table-arcana {
+  color: var(--p3-text-dim);
+  font-size: 12px;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+}
+
+:where(html.personas-layout) .persona-table td.persona-table-level,
+:where(html.personas-layout) .persona-table tbody tr:hover td.persona-table-level {
+  color: var(--p3-cyan);
+  font-family: var(--font-digit);
+  letter-spacing: 0.06em;
+}
+
 :where(html.personas-layout) .persona-table-persona {
   display: flex;
   align-items: center;
@@ -1816,11 +1866,252 @@ html.menu-already-entered:where(.home) main > div[class~="bg-bg/90"] {
 :where(html.page-calendar) .cal-event[data-cat="party"] { --cat: #82b8ff;
 }
 
+/* Month navigation: arrows, one tab per month and a date picker. */
+
+:where(html.page-calendar) .cal-nav {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(190px, 230px);
+  align-items: end;
+  gap: 14px 22px;
+  margin: 4px 0 26px;
+  padding: 8px 16px 14px;
+  border-left: 3px solid var(--p3-cyan);
+  background: linear-gradient(90deg, rgba(1, 95, 204, .32), rgba(2, 14, 54, .5));
+}
+
+:where(html.page-calendar) .cal-pager {
+  display: flex;
+  align-items: flex-end;
+  gap: 12px;
+  min-width: 0;
+}
+
+:where(html.page-calendar) .cal-tabs {
+  position: relative;
+  display: flex;
+  flex: 1;
+  gap: 7px;
+  min-width: 0;
+  padding: 20px 8px 6px;
+  overflow-x: auto;
+  scrollbar-color: var(--p3-cyan) transparent;
+  scrollbar-width: thin;
+}
+
+:where(html.page-calendar) .cal-step,
+:where(html.page-calendar) .cal-tab {
+  position: relative;
+  isolation: isolate;
+  flex: none;
+  border: 0;
+  background: transparent;
+  cursor: pointer;
+  transition: color .12s ease, opacity .12s ease;
+}
+
+:where(html.page-calendar) .cal-step::before,
+:where(html.page-calendar) .cal-tab::before {
+  position: absolute;
+  inset: 0;
+  z-index: -1;
+  content: "";
+  transition: background .12s ease, border-color .12s ease, box-shadow .12s ease;
+}
+
+:where(html.page-calendar) .cal-step {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 46px;
+  height: 46px;
+  margin-bottom: 6px;
+  padding: 0 0 3px;
+  color: #fff;
+  font-family: var(--font-digit);
+  font-size: 30px;
+  line-height: 1;
+  text-shadow: var(--p3-glow);
+}
+
+:where(html.page-calendar) .cal-step::before {
+  border: 1px solid rgba(125, 230, 253, .55);
+  background: rgba(3, 31, 100, .82);
+  transform: skewX(-16deg);
+}
+
+:where(html.page-calendar) .cal-step:not(:disabled):hover,
+:where(html.page-calendar) .cal-step:focus-visible {
+  color: var(--p3-navy);
+  outline: none;
+  text-shadow: none;
+}
+
+:where(html.page-calendar) .cal-step:not(:disabled):hover::before,
+:where(html.page-calendar) .cal-step:focus-visible::before {
+  border-color: #fff;
+  background: #fff;
+  box-shadow: 4px 4px 0 var(--p3-cyan);
+}
+
+:where(html.page-calendar) .cal-step:disabled {
+  cursor: default;
+  opacity: .3;
+}
+
+:where(html.page-calendar) .cal-tab {
+  display: grid;
+  justify-items: center;
+  gap: 2px;
+  min-width: 58px;
+  padding: 7px 10px 6px;
+  color: var(--p3-text-soft);
+  font-family: var(--font-label);
+  text-transform: uppercase;
+}
+
+:where(html.page-calendar) .cal-tab::before {
+  border: 1px solid rgba(125, 230, 253, .35);
+  background: rgba(3, 31, 100, .75);
+  transform: skewX(-14deg);
+}
+
+:where(html.page-calendar) .cal-tab:hover,
+:where(html.page-calendar) .cal-tab:focus-visible {
+  color: #fff;
+  outline: none;
+}
+
+:where(html.page-calendar) .cal-tab:hover::before,
+:where(html.page-calendar) .cal-tab:focus-visible::before {
+  border-color: var(--p3-cyan);
+  background: rgba(1, 95, 204, .85);
+}
+
+:where(html.page-calendar) .cal-tab.is-empty {
+  opacity: .45;
+}
+
+:where(html.page-calendar) .cal-tab.is-selected {
+  color: var(--p3-navy);
+  opacity: 1;
+}
+
+:where(html.page-calendar) .cal-tab.is-selected::before {
+  border-color: #fff;
+  background: #fff;
+  box-shadow: 3px 3px 0 var(--p3-cyan);
+}
+
+/* A small year marker above April 2009 and January 2010. */
+
+:where(html.page-calendar) .cal-tab.is-year-start {
+  margin-left: 10px;
+}
+
+:where(html.page-calendar) .cal-tab.is-year-start:first-child {
+  margin-left: 0;
+}
+
+:where(html.page-calendar) .cal-tab-year {
+  position: absolute;
+  top: -18px;
+  left: 2px;
+  color: var(--p3-cyan);
+  font-family: var(--font-digit);
+  font-size: 12px;
+  letter-spacing: .06em;
+}
+
+:where(html.page-calendar) .cal-tab-name {
+  font-size: 13px;
+  letter-spacing: .08em;
+  line-height: 1;
+}
+
+:where(html.page-calendar) .cal-tab-count {
+  font-family: var(--font-digit);
+  font-size: 12px;
+  line-height: 1;
+  opacity: .7;
+}
+
+:where(html.page-calendar) .cal-jump input {
+  color-scheme: dark;
+  font-family: var(--font-digit);
+  font-size: 16px;
+  letter-spacing: .04em;
+  cursor: pointer;
+}
+
+:where(html.page-calendar) .cal-jump input::-webkit-calendar-picker-indicator {
+  cursor: pointer;
+  filter: invert(78%) sepia(41%) saturate(1300%) hue-rotate(162deg);
+}
+
+/* Paged view: one month at a time, sliding in from the side it comes from. */
+
+:where(html.page-calendar) .cal-month.is-entering {
+  animation: cal-month-next .32s cubic-bezier(.2, .8, .2, 1) both;
+}
+
+:where(html.page-calendar) .cal-month.is-entering[data-dir="prev"] {
+  animation-name: cal-month-prev;
+}
+
+@keyframes cal-month-next {
+  from {
+    opacity: 0;
+    transform: translateX(32px);
+  }
+
+  to {
+    opacity: 1;
+    transform: none;
+  }
+}
+
+@keyframes cal-month-prev {
+  from {
+    opacity: 0;
+    transform: translateX(-32px);
+  }
+
+  to {
+    opacity: 1;
+    transform: none;
+  }
+}
+
+/* Day picked with the date input or a click. */
+
+:where(html.page-calendar) .cal-day {
+  cursor: pointer;
+}
+
+:where(html.page-calendar) .cal-day.is-selected {
+  border-left-color: #fff;
+  background: linear-gradient(160deg, rgba(1, 95, 204, .72), rgba(3, 31, 100, .92));
+  box-shadow: inset 0 0 0 2px var(--p3-cyan), 4px 4px 0 rgba(22, 207, 251, .3);
+  opacity: 1;
+}
+
+:where(html.page-calendar) .cal-day.is-selected .cal-num {
+  padding: 2px 7px 1px;
+  background: #fff;
+  color: var(--p3-navy);
+  box-shadow: 3px 3px 0 var(--p3-cyan);
+  text-shadow: none;
+}
+
 @media (prefers-reduced-motion: reduce) {
   :where(html.page-calendar) .cal-day,
   :where(html.page-calendar) .cal-day:not(.is-empty):hover {
       transition: none;
       transform: none;
+  }
+
+  :where(html.page-calendar) .cal-month.is-entering {
+      animation: none;
   }
 
 }
@@ -1866,11 +2157,35 @@ html.menu-already-entered:where(.home) main > div[class~="bg-bg/90"] {
       font-size: 14px;
   }
 
+  :where(html.page-calendar) .cal-nav {
+      grid-template-columns: 1fr;
+  }
+
+  /* The picked day stays listed even when it has nothing to show. */
+  :where(html.page-calendar) .cal-day.is-selected.is-empty,
+  :where(html.page-calendar) .cal-day.is-selected.is-dim {
+      display: block;
+  }
+
 }
 
 @media (max-width: 440px) {
   :where(html.page-calendar) .cal-month {
       padding-left: 12px;
+  }
+
+  :where(html.page-calendar) .cal-pager {
+      gap: 6px;
+  }
+
+  :where(html.page-calendar) .cal-step {
+      width: 38px;
+  }
+
+  :where(html.page-calendar) .cal-tabs {
+      gap: 5px;
+      padding-right: 4px;
+      padding-left: 4px;
   }
 
 }
