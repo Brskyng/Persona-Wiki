@@ -32,7 +32,7 @@ La page d’accueil du wiki est `index.html`, à la racine. GitHub Pages publie 
 | Fiche Persona | `persona-detail.html` | Fiche détaillée de chaque Persona (statistiques, affinités, compétences) |
 | Compétences | `skills.html` | Catalogue des 385 compétences de Persona 3 Reload |
 | Objets | `items.html` | Liste complète des objets de Persona 3 Reload (consommables, cartes de compétence, matériaux, objets clés, équipement) |
-| Équipement | `equipment.html` | Fiches des 9 personnages jouables de SEES (nom, résumé de la bio, image) |
+| Équipement | `equipment.html` | Fiches des 10 membres de SEES (nom, résumé de la bio, image) |
 | Statistiques | `stats.html` | Les 3 statistiques sociales (Academics, Charm, Courage) avec leurs rangs et les meilleurs moyens de les augmenter |
 | Requêtes | `requests.html` | Les 101 requêtes d’Elizabeth, chacune avec un guide dépliable pour la réaliser |
 | Social Links | `social-links.html` | Les 22 liens sociaux de Persona 3 Reload (déblocage, disponibilités, lieux, récompenses) |
@@ -47,7 +47,7 @@ La page d’accueil du wiki est `index.html`, à la racine. GitHub Pages publie 
 - **Compendium des Personas** avec une fiche dédiée pour chacune.
 - **Catalogue des compétences** présenté dans le style du jeu.
 - **Liste des objets** par catégorie, avec recherche et tri.
-- **Fiches personnages** : les 9 membres jouables de SEES, avec image et résumé de leur histoire.
+- **Fiches personnages** : les 10 membres de SEES, avec image et résumé de leur histoire.
 - **Social Links** : conditions de déblocage, jours et lieux de disponibilité, récompenses du rang max, filtres (romance, automatiques…) et astuces.
 - **Statistiques sociales** : rangs de chaque statistique et façons de les augmenter.
 - **Requêtes d’Elizabeth** : les 101 requêtes avec récompenses, échéances et guide pas à pas.
@@ -69,7 +69,7 @@ La page d’accueil du wiki est `index.html`, à la racine. GitHub Pages publie 
 | `js/wiki-shell.js` | Relie chaque rubrique à l’accueil (retour, titre, lien direct `index.html?wiki=…`) |
 | `data/` | Données JSON (Personas, fiches, compétences, objets, liens sociaux, personnages) |
 | `images/persona-images/` | Portraits des Personas (WebP) |
-| `images/character-images/` | Images des personnages jouables |
+| `images/character-images/` | Images des membres de SEES |
 | `autorisations/` | Droits et sources de chaque image, note RGPD |
 | `_app/`, `fonts/`, `background.mp4` | Ressources visuelles de l’accueil |
 | `MakotoWallPaper.mp4` | Fond vidéo de l’accueil et des rubriques |

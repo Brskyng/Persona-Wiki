@@ -41,7 +41,7 @@
         throw new Error("Les données des personnages ont un format invalide.");
       }
       grid.replaceChildren(...data.characters.map(renderProfile));
-      status.textContent = `${data.characters.length} playable characters`;
+      status.textContent = `${data.characters.length} SEES members`;
     } catch (error) {
       status.textContent = "Characters could not be loaded. Please try again later.";
       console.error("Impossible de charger les fiches personnages.", error);

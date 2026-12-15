@@ -32,6 +32,12 @@
       "bio": "The student council president and heiress of the Kirijo Group. She led SEES before Makoto arrived and carries the weight of her family's past."
     },
     {
+      "id": "fuuka",
+      "name": "Fuuka Yamagishi",
+      "image": "character-images/fuuka.webp",
+      "bio": "A shy second-year student who joins SEES after being trapped in Tartarus. She does not fight on the front line: as the team's navigator, she uses her Persona to scan Shadows and guide everyone through the tower."
+    },
+    {
       "id": "ken",
       "name": "Ken Amada",
       "image": "character-images/ken.webp",
