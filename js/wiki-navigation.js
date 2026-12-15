@@ -122,28 +122,6 @@
     openPage(page);
   });
 
-  // Menu de navigation commun (.site-nav) de l'accueil : même calque, musique continue.
-  document.addEventListener("click", (event) => {
-    if (event.defaultPrevented || event.button !== 0) return;
-    if (event.metaKey || event.ctrlKey || event.shiftKey || event.altKey) return;
-    if (!(event.target instanceof Element)) return;
-
-    const link = event.target.closest(".site-nav a[href], .site-footer a[href]");
-    if (!link || (link.target && link.target !== "_self")) return;
-
-    const page = link.getAttribute("href") || "";
-    if (page === "index.html" || page === "./") {
-      event.preventDefault();
-      goHome();
-      return;
-    }
-    if (!allowedPage.test(page)) return;
-
-    event.preventDefault();
-    lastOption = link;
-    openPage(page);
-  });
-
   // Messages envoyés par js/wiki-shell.js depuis la page affichée dans le calque.
   window.addEventListener("message", (event) => {
     if (!frame || event.source !== frame.contentWindow) return;

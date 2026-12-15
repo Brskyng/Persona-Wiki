@@ -3514,106 +3514,6 @@ html.home [data-style="s20"] { position: absolute; left: 0; top: 0; clip: rect(0
   text-underline-offset: 3px;
 }
 
-/* ---------- Home page: title, authors, intro, navigation, footer ---------- */
-
-html.home .site-intro,
-html.home .site-footer {
-  position: fixed;
-  left: 22px;
-  z-index: 2;
-  max-width: 320px;
-  color: rgba(255, 255, 255, .82);
-  font-family: "NewRodin Pro", "Rodin Pro Medium", sans-serif;
-  text-shadow: 0 1px 6px #00000080, 0 -1px 6px #00000080, 1px 0 6px #00000080, -1px 0 6px #00000080;
-  transition: opacity .3s ease;
-}
-
-html.home .site-intro {
-  top: 18px;
-}
-
-html.home .site-footer {
-  bottom: 14px;
-  font-size: 11px;
-}
-
-/* the entry screen ("press any key") stays as it was: the intro shows after it */
-html.home:not(.menu-already-entered):has(main > div[class~="bg-bg/90"]) .site-intro,
-html.home:not(.menu-already-entered):has(main > div[class~="bg-bg/90"]) .site-footer {
-  opacity: 0;
-  visibility: hidden;
-}
-
-html.home .site-intro h1 {
-  margin: 0;
-  color: #fff;
-  font-family: "Rodin Pro Bold", "Rodin Pro", "Arial Black", sans-serif;
-  font-size: 18px;
-  font-style: italic;
-  letter-spacing: -.02em;
-}
-
-html.home .site-intro .site-authors {
-  margin: 2px 0 6px;
-  color: #7de6fd;
-  font-family: "Rodin Pro", "Rodin Pro Bold", sans-serif;
-  font-size: 10px;
-  letter-spacing: .14em;
-  text-transform: uppercase;
-}
-
-html.home .site-intro p {
-  margin: 0 0 8px;
-  font-size: 11px;
-  line-height: 1.5;
-}
-
-html.home .site-nav ul {
-  display: flex;
-  flex-wrap: wrap;
-  gap: 2px 4px;
-  margin: 0;
-  padding: 0;
-  list-style: none;
-}
-
-html.home .site-nav a,
-html.home .site-footer a {
-  color: #7de6fd;
-  font-family: "Rodin Pro", "Rodin Pro Bold", sans-serif;
-  text-decoration: none;
-}
-
-html.home .site-nav a {
-  display: inline-block;
-  padding: 2px 6px;
-  font-size: 10px;
-  letter-spacing: .12em;
-  text-transform: uppercase;
-}
-
-html.home .site-nav a[aria-current="page"] {
-  background: #fff;
-  box-shadow: 2px 2px 0 #16cffb;
-  color: #031f64;
-  text-shadow: none;
-}
-
-html.home .site-nav a:hover,
-html.home .site-nav a:focus-visible,
-html.home .site-footer a:hover,
-html.home .site-footer a:focus-visible {
-  color: #fff;
-  outline: none;
-  text-decoration: underline;
-  text-decoration-color: #16cffb;
-  text-underline-offset: 3px;
-}
-
-html.home .site-footer p {
-  margin: 0;
-}
-
 /* ---------- Contact form ---------- */
 
 :where(html.page-contact) .contact-form {
@@ -3730,9 +3630,7 @@ html.home .site-footer p {
 }
 
 @media (prefers-reduced-motion: reduce) {
-  :where(html.wiki) .site-nav a::before,
-  html.home .site-intro,
-  html.home .site-footer {
+  :where(html.wiki) .site-nav a::before {
     transition: none;
   }
 }
