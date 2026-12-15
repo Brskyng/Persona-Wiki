@@ -21,7 +21,7 @@
 
   const ALL = "__all__";
   const longColumns = /^(info|effect|location|equipment)/i;
-  const dataUrl = new URL("items-data.json", document.currentScript.src);
+  const dataUrl = new URL("../data/items-data.json", document.currentScript.src);
 
   let categories = [];
   let categoryIndex = 0;

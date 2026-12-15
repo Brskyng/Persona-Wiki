@@ -28,21 +28,22 @@ La page d’accueil du wiki est `index.html`, à la racine. GitHub Pages publie 
 
 | Rubrique | Page | Contenu |
 | --- | --- | --- |
-| Personas | `wiki/personas.html` | Compendium des 194 Personas avec portraits |
-| Fiche Persona | `wiki/persona-detail.html` | Fiche détaillée de chaque Persona (statistiques, affinités, compétences) |
-| Compétences | `wiki/skills.html` | Catalogue des 385 compétences de Persona 3 Reload |
-| Objets | `wiki/items.html` | Liste complète des objets de Persona 3 Reload (consommables, cartes de compétence, matériaux, objets clés, équipement) |
-| Équipement | `wiki/equipment.html` | Fiches des 9 personnages jouables de SEES (nom, résumé de la bio, image) |
-| Statistiques | `wiki/stats.html` | Les 3 statistiques sociales (Academics, Charm, Courage) avec leurs rangs et les meilleurs moyens de les augmenter |
-| Requêtes | `wiki/requests.html` | Les 101 requêtes d’Elizabeth, chacune avec un guide dépliable pour la réaliser |
-| Social Links | `wiki/social-links.html` | Les 22 liens sociaux de Persona 3 Reload (déblocage, disponibilités, lieux, récompenses) |
-| Calendrier | `wiki/calendar.html` | Calendrier d’avril 2009 à mars 2010 : événements de l’histoire, échéances des requêtes et rencontres de personnages |
-| Système | `wiki/settings.html` | Crédits et sources du wiki |
+| Personas | `personas.html` | Compendium des 194 Personas avec portraits |
+| Fiche Persona | `persona-detail.html` | Fiche détaillée de chaque Persona (statistiques, affinités, compétences) |
+| Compétences | `skills.html` | Catalogue des 385 compétences de Persona 3 Reload |
+| Objets | `items.html` | Liste complète des objets de Persona 3 Reload (consommables, cartes de compétence, matériaux, objets clés, équipement) |
+| Équipement | `equipment.html` | Fiches des 9 personnages jouables de SEES (nom, résumé de la bio, image) |
+| Statistiques | `stats.html` | Les 3 statistiques sociales (Academics, Charm, Courage) avec leurs rangs et les meilleurs moyens de les augmenter |
+| Requêtes | `requests.html` | Les 101 requêtes d’Elizabeth, chacune avec un guide dépliable pour la réaliser |
+| Social Links | `social-links.html` | Les 22 liens sociaux de Persona 3 Reload (déblocage, disponibilités, lieux, récompenses) |
+| Calendrier | `calendar.html` | Calendrier d’avril 2009 à mars 2010 : événements de l’histoire, échéances des requêtes et rencontres de personnages |
+| Crédits | `credits.html` | Crédits et sources du wiki (dont le tableau des crédits images) |
+| Contact | `contact.html` | Formulaire de contact (nom, email, message), sans envoi ni stockage de données |
 
 ## Fonctionnalités
 
 - **Page d’accueil animée** dans le style de Persona 3 Reload, avec fond vidéo (`MakotoWallPaper.mp4`).
-- **Navigation** : chaque entrée de l’accueil ouvre sa rubrique du wiki (`wiki-navigation.js`).
+- **Navigation** : chaque entrée de l’accueil ouvre sa rubrique du wiki (`js/wiki-navigation.js`).
 - **Compendium des Personas** avec une fiche dédiée pour chacune.
 - **Catalogue des compétences** présenté dans le style du jeu.
 - **Liste des objets** par catégorie, avec recherche et tri.
@@ -51,33 +52,29 @@ La page d’accueil du wiki est `index.html`, à la racine. GitHub Pages publie 
 - **Statistiques sociales** : rangs de chaque statistique et façons de les augmenter.
 - **Requêtes d’Elizabeth** : les 101 requêtes avec récompenses, échéances et guide pas à pas.
 - **Calendrier** interactif de l’année scolaire avec événements, échéances et rencontres.
-- **Crédits et sources** regroupés dans la rubrique Système.
-- **Musique et effets sonores** activables, avec mémorisation des choix pendant la session (`entry-persistence.js`).
+- **Crédits et sources** regroupés dans la rubrique Credits.
+- **Menu et pied de page communs** sur toutes les pages, avec la page active signalée.
+- **Formulaire de contact** vérifié dans le navigateur, sans envoi ni stockage (RGPD).
+- **Musique et effets sonores** activables, avec mémorisation des choix pendant la session (`js/entry-persistence.js`).
 
 ## Contenu du projet
 
 | Element | Description |
 | --- | --- |
-| `index.html` | Page d’accueil du wiki |
+| `index.html` | Page d’accueil du wiki (titre, auteurs, menu, introduction) |
+| `*.html` (racine) | Pages des rubriques du wiki (voir le tableau ci-dessus) |
+| `style.css` | Feuille de style unique, commune à toutes les pages |
+| `js/` | Scripts : navigation, musique, sons, persistance de session et script de chaque rubrique |
+| `js/wiki-navigation.js` | Ouvre les rubriques dans un calque au-dessus de l’accueil, pour que la musique continue sans coupure |
+| `js/wiki-shell.js` | Relie chaque rubrique à l’accueil (retour, titre, lien direct `index.html?wiki=…`) |
+| `data/` | Données JSON (Personas, fiches, compétences, objets, liens sociaux, personnages) |
+| `images/persona-images/` | Portraits des Personas (WebP) |
+| `images/character-images/` | Images des personnages jouables |
+| `autorisations/` | Droits et sources de chaque image, note RGPD |
 | `_app/`, `fonts/`, `background.mp4` | Ressources visuelles de l’accueil |
-| `MakotoWallPaper.mp4`, `wallpaper.css` | Fond vidéo de l’accueil et des rubriques |
+| `MakotoWallPaper.mp4` | Fond vidéo de l’accueil et des rubriques |
 | `sfx/navigation.wav` | Son de navigation au survol et avec les flèches |
-| `background-music.js`, `category-hover.js` | Relient les toggles de l’accueil à la musique et aux effets sonores |
 | `color-your-night.mp3` | Musique de fond (bouton d’activation si l’autoplay est bloqué) |
-| `entry-persistence.js`, `entry-persistence.css` | Mémorisent l’entrée sur le site et les préférences son pendant la session |
-| `wiki-navigation.js` | Ouvre les pages de `wiki/` dans un calque au-dessus de l’accueil, pour que la musique continue sans coupure |
-| `wiki/wiki-shell.js` | Relie chaque page du wiki à l’accueil (retour, titre, lien direct `index.html?wiki=…`) |
-| `branding.js` | Affiche les crédits de l’accueil (Brskyng et deltea) |
-| `wiki/` | Pages des rubriques du wiki (voir le tableau ci-dessus) |
-| `wiki/persona-images/` | Portraits des Personas (WebP) |
-| `wiki/personas-data.json`, `wiki/persona-details-data.json` | Données du compendium et détails des fiches |
-| `wiki/skills-data.json` | Données des compétences |
-| `wiki/items-data.json` | Données des objets |
-| `wiki/social-links-data.json` | Données des liens sociaux |
-| `wiki/equipment-data.json`, `wiki/character-images/` | Fiches et images des personnages jouables |
-| `wiki/stats-page.*`, `wiki/requests-page.*`, `wiki/calendar-page.*` | Contenu et style des statistiques, requêtes et calendrier |
-| `wiki/settings-page.css` | Style de la page Crédits et sources |
-| `wiki/wiki-page.css` | Style commun des pages du wiki |
 | `legacy-home/` | Ancienne version de la page d’accueil |
 | `README.md` | Présentation du projet |
 
@@ -90,47 +87,25 @@ La page d’accueil du wiki est `index.html`, à la racine. GitHub Pages publie 
 ## Structure
 
 ```text
-Persona Site/
+Persona-Wiki/
 ├── index.html
-├── background.mp4
-├── MakotoWallPaper.mp4
-├── color-your-night.mp3
-├── background-music.js
-├── category-hover.js
-├── entry-persistence.js
-├── wiki-navigation.js
-├── branding.js
-├── wallpaper.css
-├── sfx/
-│   └── navigation.wav
-├── _app/
-├── fonts/
-├── legacy-home/
-├── wiki/
-│   ├── personas.html
-│   ├── persona-detail.html
+├── skills.html, items.html, equipment.html
+├── personas.html, persona-detail.html
+├── stats.html, requests.html, social-links.html, calendar.html
+├── credits.html, contact.html
+├── style.css
+├── images/
 │   ├── persona-images/
-│   ├── personas-data.json
-│   ├── persona-details-data.json
-│   ├── skills.html
-│   ├── skills-data.json
-│   ├── items.html
-│   ├── items-data.json
-│   ├── social-links.html
-│   ├── social-links-data.json
-│   ├── social-links-page.css
-│   ├── social-links-page.js
-│   ├── equipment.html
-│   ├── equipment-data.json
-│   ├── equipment-page.css
-│   ├── equipment-page.js
-│   ├── character-images/
-│   ├── stats.html, stats-page.css, stats-page.js
-│   ├── requests.html, requests-page.css, requests-page.js
-│   ├── calendar.html, calendar-page.css, calendar-page.js
-│   ├── settings.html, settings-page.css
-│   ├── wiki-page.css
-│   └── wiki-shell.js
+│   └── character-images/
+├── autorisations/
+│   └── README.txt
+├── js/
+├── data/
+├── fonts/
+├── sfx/
+├── _app/
+├── legacy-home/
+├── background.mp4, MakotoWallPaper.mp4, color-your-night.mp3
 └── README.md
 ```
 
@@ -150,7 +125,7 @@ Persona Site/
 - Calendrier : [Megami Tensei Wiki](https://megamitensei.fandom.com/wiki/Calendar/Persona_3) (Fandom, CC BY-SA)
 - Persona, Persona 3 Reload et tout ce qui s’y rattache (personnages, illustrations, musique « Color Your Night », polices) appartiennent à ATLUS et SEGA. Projet fan non officiel et non commercial.
 
-La liste complète est aussi visible sur le wiki, dans la rubrique **Système**.
+La liste complète est aussi visible sur le wiki, dans la rubrique **Credits** (`credits.html`).
 
 ---
 

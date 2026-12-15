@@ -139,7 +139,7 @@
   }
 
   async function loadSkills() {
-    const dataUrl = new URL("skills-data.json", document.currentScript.src);
+    const dataUrl = new URL("../data/skills-data.json", document.currentScript.src);
 
     try {
       const response = await fetch(dataUrl);

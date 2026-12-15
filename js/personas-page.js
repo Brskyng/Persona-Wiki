@@ -61,7 +61,7 @@
     alm: "#ffb8ed",
   };
   const skillElementOrder = ["sla", "str", "pie", "fir", "ice", "ele", "win", "lig", "dar", "alm"];
-  const personaRoot = new URL(".", scriptUrl);
+  const personaRoot = new URL("../images/", scriptUrl);
   let personas = [];
   let selectedArcana = "";
   let selectedSkillElement = "";
@@ -296,7 +296,7 @@
   }
 
   async function loadPersonas() {
-    const root = new URL(".", scriptUrl);
+    const root = new URL("../data/", scriptUrl);
     try {
       const [personasResponse, skillsResponse] = await Promise.all([
         fetch(new URL("personas-data.json", root)),

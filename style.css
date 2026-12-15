@@ -1,0 +1,3738 @@
+/* ==========================================================================
+   Wiki Persona — style.css
+   The site's only stylesheet, shared by every page. Each section is scoped to
+   the pages that use it through a class on <html> (home, wiki, items-layout,
+   personas-layout, page-*), wrapped in :where() so it adds no specificity.
+   ========================================================================== */
+
+@font-face {
+  font-family: "Rodin Pro";
+  src: url("fonts/Rodin%20Pro%20EB.otf") format("opentype");
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Rodin Pro Medium";
+  src: url("fonts/Rodin%20Pro%20DB.otf") format("opentype");
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Rodin Pro Bold";
+  src: url("fonts/Rodin%20Pro%20UB.otf") format("opentype");
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "NewRodin Pro";
+  src: url("fonts/NewRodin%20Pro%20DB.otf") format("opentype");
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Skip Std B";
+  src: url("fonts/Skip%20Std%20B.otf") format("opentype");
+  font-display: swap;
+}
+
+/* ==========================================================================
+   Home page: wallpaper video layer (was wallpaper.css)
+   Scope: html.home
+   ========================================================================== */
+
+:where(html.home) .wallpaper-background {
+  position: fixed;
+  inset: 0;
+  z-index: 0;
+  display: block;
+  width: 100vw;
+  height: 100vh;
+  object-fit: cover;
+  pointer-events: none;
+}
+
+:where(html.home) main {
+  position: relative;
+  z-index: 1;
+}
+
+:where(html.home) main > video {
+  display: none !important;
+}
+
+/* ==========================================================================
+   Home page: skip the entry screen after the first visit (was entry-persistence.css)
+   Scope: html.home
+   ========================================================================== */
+
+html.menu-already-entered:where(.home) main > div[class~="bg-bg/90"] {
+  display: none !important;
+}
+
+/* ==========================================================================
+   Wiki pages: base layer (was wiki/wiki-page.css)
+   Scope: html.wiki
+   ========================================================================== */
+
+/* ==========================================================================
+   P3R wiki — base layer
+   Fonts, colour tokens and the components every wiki page shares.
+   ========================================================================== */
+
+:root:where(.wiki) {
+  --p3-navy: #031f64;
+  --p3-deep: #020e36;
+  --p3-blue: #015fcc;
+  --p3-cyan: #16cffb;
+  --p3-sky: #7de6fd;
+  --p3-aqua: #77fefc;
+  --p3-pink: #fd77d9;
+  --p3-line: #5d6a88;
+  --p3-red: #ff0000;
+  --p3-gold: #ffe14d;
+
+  --p3-text: #fff;
+  --p3-text-soft: rgba(255, 255, 255, .82);
+  --p3-text-dim: rgba(255, 255, 255, .6);
+
+  --p3-row: rgba(3, 31, 100, .72);
+  --p3-row-alt: rgba(1, 44, 128, .62);
+  --p3-glow: 0 1px 6px #00000080, 0 -1px 6px #00000080, 1px 0 6px #00000080, -1px 0 6px #00000080;
+
+  --font-title: "Rodin Pro Bold", "Rodin Pro", "Arial Black", sans-serif;
+  --font-label: "Rodin Pro", "Rodin Pro Bold", sans-serif;
+  --font-body: "NewRodin Pro", "Rodin Pro Medium", sans-serif;
+  --font-digit: "Skip Std B", "Rodin Pro", sans-serif;
+
+  color-scheme: dark;
+  font-family: var(--font-body);
+  font-synthesis: style;
+  color: var(--p3-text);
+  background: var(--p3-blue);
+  scrollbar-color: var(--p3-cyan) rgba(2, 14, 54, .6);
+}
+
+:where(html.wiki),
+:where(html.wiki) * {
+  box-sizing: border-box;
+}
+
+:where(html.wiki) [hidden] {
+  display: none !important;
+}
+
+:where(html.wiki)::selection,
+:where(html.wiki) ::selection {
+  background: var(--p3-cyan);
+  color: var(--p3-navy);
+}
+
+:where(html.wiki)::-webkit-scrollbar,
+:where(html.wiki) ::-webkit-scrollbar {
+  width: 10px;
+  height: 10px;
+}
+
+:where(html.wiki)::-webkit-scrollbar-track,
+:where(html.wiki) ::-webkit-scrollbar-track {
+  background: rgba(2, 14, 54, .6);
+}
+
+:where(html.wiki)::-webkit-scrollbar-thumb,
+:where(html.wiki) ::-webkit-scrollbar-thumb {
+  border: 2px solid rgba(2, 14, 54, .6);
+  background: var(--p3-cyan);
+}
+
+:where(html.wiki)::-webkit-scrollbar-thumb:hover,
+:where(html.wiki) ::-webkit-scrollbar-thumb:hover {
+  background: var(--p3-aqua);
+}
+
+:where(html.wiki)::-webkit-scrollbar-corner,
+:where(html.wiki) ::-webkit-scrollbar-corner {
+  background: transparent;
+}
+
+:where(html.wiki) body {
+  position: relative;
+  min-height: 100vh;
+  margin: 0;
+  overflow: hidden;
+  isolation: isolate;
+  background: linear-gradient(160deg, #0a8bf0 0%, var(--p3-blue) 45%, var(--p3-navy) 100%);
+}
+
+:where(html.wiki) .wallpaper-video {
+  position: fixed;
+  inset: 0;
+  z-index: -2;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  pointer-events: none;
+}
+
+/* Navy tint over the wallpaper plus a diagonal beam of light, like the
+   reflections that sweep across the P3R menus. */
+
+:where(html.wiki) body::after {
+  position: fixed;
+  inset: 0;
+  z-index: -1;
+  background:
+    linear-gradient(112deg, transparent 0 58%, rgba(125, 230, 253, .10) 58% 64%, transparent 64% 67%, rgba(125, 230, 253, .06) 67% 69%, transparent 69%),
+    linear-gradient(180deg, rgba(2, 14, 54, .35), rgba(2, 14, 54, .62));
+  content: "";
+  pointer-events: none;
+}
+
+:where(html.wiki) main {
+  position: relative;
+  z-index: 1;
+  min-height: 100vh;
+  display: grid;
+  place-items: center;
+  padding: 32px;
+}
+
+:where(html.wiki) a {
+  color: var(--p3-sky);
+}
+
+/* --------------------------------------------------------------------------
+   Typography
+   -------------------------------------------------------------------------- */
+
+:where(html.wiki) .eyebrow {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin: 0 0 12px;
+  color: var(--p3-sky);
+  font-family: var(--font-digit);
+  font-size: 15px;
+  letter-spacing: .18em;
+  text-transform: uppercase;
+  text-shadow: var(--p3-glow);
+}
+
+:where(html.wiki) .eyebrow::before {
+  width: 26px;
+  height: 6px;
+  flex: 0 0 auto;
+  background: var(--p3-cyan);
+  clip-path: polygon(4px 0, 100% 0, calc(100% - 4px) 100%, 0 100%);
+  content: "";
+}
+
+:where(html.wiki) h1 {
+  margin: 0;
+  font-family: var(--font-title);
+  font-size: clamp(48px, 10vw, 92px);
+  font-style: italic;
+  font-weight: 400;
+  line-height: .95;
+  letter-spacing: -.04em;
+  text-transform: uppercase;
+  text-shadow: 3px 3px 0 var(--p3-blue), var(--p3-glow);
+}
+
+:where(html.wiki) h2,
+:where(html.wiki) h3 {
+  font-weight: 400;
+}
+
+:where(html.wiki) .description {
+  max-width: 470px;
+  margin: 28px 0 34px;
+  color: var(--p3-text-soft);
+  font-size: 17px;
+  line-height: 1.7;
+}
+
+/* --------------------------------------------------------------------------
+   Slanted buttons — the parallelogram shape used all over the P3R menus.
+   The shape lives on ::before so the label itself stays upright.
+   -------------------------------------------------------------------------- */
+
+:where(html.wiki) .back-link,
+:where(html.wiki) .reset-button,
+:where(html.wiki) .persona-reset,
+:where(html.wiki) .sort-direction,
+:where(html.wiki) .persona-view-toggle button {
+  position: relative;
+  isolation: isolate;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  padding: 11px 24px;
+  border: 0;
+  background: transparent;
+  color: #fff;
+  cursor: pointer;
+  font-family: var(--font-label);
+  font-size: 13px;
+  letter-spacing: .08em;
+  text-decoration: none;
+  text-transform: uppercase;
+  text-shadow: var(--p3-glow);
+  transition: color .12s ease, transform .12s ease;
+}
+
+:where(html.wiki) .back-link::before,
+:where(html.wiki) .reset-button::before,
+:where(html.wiki) .persona-reset::before,
+:where(html.wiki) .sort-direction::before,
+:where(html.wiki) .persona-view-toggle button::before {
+  position: absolute;
+  inset: 0;
+  z-index: -1;
+  border: 1px solid rgba(125, 230, 253, .55);
+  background: rgba(3, 31, 100, .82);
+  content: "";
+  transform: skewX(-16deg);
+  transition: background .12s ease, border-color .12s ease, box-shadow .12s ease;
+}
+
+:where(html.wiki) .back-link:hover,
+:where(html.wiki) .back-link:focus-visible,
+:where(html.wiki) .reset-button:hover,
+:where(html.wiki) .reset-button:focus-visible,
+:where(html.wiki) .persona-reset:hover,
+:where(html.wiki) .persona-reset:focus-visible,
+:where(html.wiki) .sort-direction:hover,
+:where(html.wiki) .sort-direction:focus-visible,
+:where(html.wiki) .persona-view-toggle button:hover,
+:where(html.wiki) .persona-view-toggle button:focus-visible {
+  color: var(--p3-navy);
+  outline: none;
+  text-shadow: none;
+}
+
+:where(html.wiki) .back-link:hover::before,
+:where(html.wiki) .back-link:focus-visible::before,
+:where(html.wiki) .reset-button:hover::before,
+:where(html.wiki) .reset-button:focus-visible::before,
+:where(html.wiki) .persona-reset:hover::before,
+:where(html.wiki) .persona-reset:focus-visible::before,
+:where(html.wiki) .sort-direction:hover::before,
+:where(html.wiki) .sort-direction:focus-visible::before,
+:where(html.wiki) .persona-view-toggle button:hover::before,
+:where(html.wiki) .persona-view-toggle button:focus-visible::before {
+  border-color: #fff;
+  background: #fff;
+  box-shadow: 4px 4px 0 var(--p3-cyan);
+}
+
+:where(html.wiki) .back-link:hover,
+:where(html.wiki) .back-link:focus-visible {
+  transform: translateX(-4px);
+}
+
+/* --------------------------------------------------------------------------
+   Page shell shared by every list page
+   -------------------------------------------------------------------------- */
+
+:where(html.wiki) body:has(.items-main, .skills-main, .personas-main) {
+  height: 100vh;
+}
+
+:where(html.wiki) .items-main,
+:where(html.wiki) .skills-main,
+:where(html.wiki) .personas-main {
+  display: block;
+  height: 100vh;
+  min-height: 0;
+  padding: clamp(14px, 2.4vw, 36px);
+  overflow: auto;
+}
+
+:where(html.wiki) .items-panel,
+:where(html.wiki) .skills-panel,
+:where(html.wiki) .personas-panel {
+  position: relative;
+  isolation: isolate;
+  display: flex;
+  width: min(1540px, 100%);
+  min-height: calc(100vh - clamp(28px, 4.8vw, 72px));
+  margin: 0 auto;
+  padding: clamp(20px, 2.8vw, 40px);
+  flex-direction: column;
+  border-left: 3px solid var(--p3-cyan);
+  background:
+    linear-gradient(160deg, rgba(1, 95, 204, .38) 0%, rgba(3, 31, 100, .9) 32%, rgba(2, 14, 54, .93) 100%);
+  backdrop-filter: blur(6px);
+}
+
+/* cyan wedge on the top-left corner */
+
+:where(html.wiki) .items-panel::before,
+:where(html.wiki) .skills-panel::before,
+:where(html.wiki) .personas-panel::before {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: min(240px, 40%);
+  height: 7px;
+  background: var(--p3-cyan);
+  clip-path: polygon(0 0, 100% 0, calc(100% - 14px) 100%, 0 100%);
+  content: "";
+}
+
+/* faint diagonal sheen in the top-right corner */
+
+:where(html.wiki) .items-panel::after,
+:where(html.wiki) .skills-panel::after,
+:where(html.wiki) .personas-panel::after {
+  position: absolute;
+  top: 0;
+  right: 0;
+  z-index: -1;
+  width: min(520px, 55%);
+  height: 260px;
+  background: linear-gradient(115deg, transparent 0 30%, rgba(125, 230, 253, .09) 30% 52%, transparent 52% 58%, rgba(125, 230, 253, .05) 58% 64%, transparent 64%);
+  content: "";
+  pointer-events: none;
+}
+
+:where(html.wiki) .items-header,
+:where(html.wiki) .skills-header,
+:where(html.wiki) .personas-header {
+  display: flex;
+  align-items: flex-end;
+  justify-content: space-between;
+  gap: 24px;
+  margin-bottom: 24px;
+  padding-bottom: 20px;
+  border-bottom: 1px solid rgba(255, 255, 255, .7);
+  box-shadow: 0 1px 0 rgba(22, 207, 251, .35);
+}
+
+:where(html.wiki) .items-header .eyebrow,
+:where(html.wiki) .skills-header .eyebrow,
+:where(html.wiki) .personas-header .eyebrow {
+  margin-bottom: 10px;
+}
+
+:where(html.wiki) .items-header h1,
+:where(html.wiki) .skills-header h1 {
+  font-size: clamp(46px, 7vw, 78px);
+}
+
+:where(html.wiki) .items-description,
+:where(html.wiki) .skills-description,
+:where(html.wiki) .personas-description {
+  max-width: 680px;
+  margin: 14px 0 0;
+  color: var(--p3-text-soft);
+  font-size: 15px;
+  line-height: 1.65;
+}
+
+:where(html.wiki) .items-header .back-link,
+:where(html.wiki) .skills-header .back-link,
+:where(html.wiki) .personas-header .back-link {
+  flex: 0 0 auto;
+  margin-bottom: 4px;
+}
+
+/* --------------------------------------------------------------------------
+   Form fields
+   -------------------------------------------------------------------------- */
+
+:where(html.wiki) .filter-field {
+  display: grid;
+  gap: 7px;
+  color: var(--p3-sky);
+  font-family: var(--font-label);
+  font-size: 11px;
+  letter-spacing: .14em;
+  text-transform: uppercase;
+}
+
+:where(html.wiki) .filter-field input,
+:where(html.wiki) .filter-field select,
+:where(html.wiki) .persona-search input,
+:where(html.wiki) .persona-sort select {
+  width: 100%;
+  min-height: 42px;
+  padding: 9px 18px;
+  border: 0;
+  border-bottom: 2px solid var(--p3-cyan);
+  border-radius: 0;
+  outline: none;
+  background: rgba(2, 14, 54, .78);
+  color: #fff;
+  clip-path: polygon(10px 0, 100% 0, calc(100% - 10px) 100%, 0 100%);
+  font-family: var(--font-body);
+  font-size: 15px;
+  letter-spacing: 0;
+  text-transform: none;
+  transition: background .12s ease, border-color .12s ease;
+}
+
+:where(html.wiki) .filter-field select,
+:where(html.wiki) .persona-sort select {
+  cursor: pointer;
+}
+
+:where(html.wiki) .filter-field option,
+:where(html.wiki) .persona-sort option {
+  background: var(--p3-navy);
+  color: #fff;
+}
+
+:where(html.wiki) .filter-field input:focus,
+:where(html.wiki) .filter-field select:focus,
+:where(html.wiki) .persona-search input:focus,
+:where(html.wiki) .persona-sort select:focus {
+  border-bottom-color: #fff;
+  background: rgba(1, 95, 204, .55);
+}
+
+:where(html.wiki) .filter-field input::placeholder,
+:where(html.wiki) .persona-search input::placeholder {
+  color: rgba(255, 255, 255, .45);
+}
+
+:where(html.wiki) .reset-button {
+  min-height: 42px;
+  padding: 0 26px;
+}
+
+/* --------------------------------------------------------------------------
+   Status line, empty state and footer
+   -------------------------------------------------------------------------- */
+
+:where(html.wiki) .items-status,
+:where(html.wiki) .skills-status,
+:where(html.wiki) .personas-status {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin: 6px 0 12px;
+  color: var(--p3-sky);
+  font-family: var(--font-digit);
+  font-size: 13px;
+  letter-spacing: .12em;
+  text-transform: uppercase;
+  text-shadow: var(--p3-glow);
+}
+
+:where(html.wiki) .items-status::before,
+:where(html.wiki) .skills-status::before,
+:where(html.wiki) .personas-status::before {
+  width: 0;
+  height: 0;
+  border-top: 5px solid transparent;
+  border-bottom: 5px solid transparent;
+  border-left: 8px solid var(--p3-cyan);
+  content: "";
+}
+
+:where(html.wiki) .empty-results,
+:where(html.wiki) .persona-empty {
+  color: var(--p3-text-dim);
+  font-family: var(--font-label);
+  letter-spacing: .08em;
+  text-align: center;
+  text-transform: uppercase;
+}
+
+:where(html.wiki) .items-footer,
+:where(html.wiki) .skills-footer,
+:where(html.wiki) .personas-footer {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 6px 14px;
+  margin-top: 18px;
+  padding-top: 14px;
+  border-top: 1px solid rgba(255, 255, 255, .25);
+  color: var(--p3-text-dim);
+  font-size: 12px;
+  line-height: 1.6;
+}
+
+:where(html.wiki) .items-footer a,
+:where(html.wiki) .skills-footer a,
+:where(html.wiki) .personas-footer a {
+  color: var(--p3-sky);
+  font-family: var(--font-label);
+  text-decoration: none;
+}
+
+:where(html.wiki) .items-footer a:hover,
+:where(html.wiki) .skills-footer a:hover,
+:where(html.wiki) .personas-footer a:hover,
+:where(html.wiki) .items-footer a:focus-visible,
+:where(html.wiki) .skills-footer a:focus-visible,
+:where(html.wiki) .personas-footer a:focus-visible {
+  color: #fff;
+  text-decoration: underline;
+  text-decoration-color: var(--p3-cyan);
+  text-underline-offset: 3px;
+}
+
+/* --------------------------------------------------------------------------
+   Data tables — rows are separate slats, the hovered one lights up in cyan
+   like the cursor in the in-game lists.
+   -------------------------------------------------------------------------- */
+
+:where(html.wiki) .items-table-wrap,
+:where(html.wiki) .skills-table-wrap,
+:where(html.wiki) .persona-table-wrap {
+  min-height: 0;
+  overflow: auto;
+  border-top: 2px solid var(--p3-cyan);
+  background: rgba(2, 14, 54, .45);
+}
+
+:where(html.wiki) .items-table,
+:where(html.wiki) .skills-table,
+:where(html.wiki) .persona-table {
+  width: 100%;
+  border-collapse: separate;
+  border-spacing: 0 3px;
+  font-size: 13px;
+}
+
+:where(html.wiki) .items-table th,
+:where(html.wiki) .skills-table th,
+:where(html.wiki) .persona-table th {
+  position: sticky;
+  top: 0;
+  z-index: 2;
+  padding: 11px 12px;
+  border-bottom: 2px solid var(--p3-cyan);
+  background: var(--p3-navy);
+  color: var(--p3-sky);
+  font-family: var(--font-label);
+  font-size: 11px;
+  font-weight: 400;
+  letter-spacing: .12em;
+  text-align: left;
+  text-transform: uppercase;
+  white-space: nowrap;
+}
+
+:where(html.wiki) .items-table th button,
+:where(html.wiki) .skills-table th button,
+:where(html.wiki) .persona-table th button {
+  display: flex;
+  width: calc(100% + 24px);
+  align-items: center;
+  gap: 6px;
+  margin: -11px -12px;
+  padding: 11px 12px;
+  border: 0;
+  background: none;
+  color: inherit;
+  cursor: pointer;
+  font: inherit;
+  letter-spacing: inherit;
+  text-transform: inherit;
+}
+
+:where(html.wiki) .items-table th button:hover,
+:where(html.wiki) .skills-table th button:hover,
+:where(html.wiki) .persona-table th button:hover,
+:where(html.wiki) .items-table th button:focus-visible,
+:where(html.wiki) .skills-table th button:focus-visible,
+:where(html.wiki) .persona-table th button:focus-visible {
+  color: #fff;
+  outline: none;
+}
+
+:where(html.wiki) .items-table th[aria-sort="ascending"],
+:where(html.wiki) .items-table th[aria-sort="descending"],
+:where(html.wiki) .skills-table th[aria-sort="ascending"],
+:where(html.wiki) .skills-table th[aria-sort="descending"],
+:where(html.wiki) .persona-table th[aria-sort="ascending"],
+:where(html.wiki) .persona-table th[aria-sort="descending"] {
+  color: #fff;
+}
+
+:where(html.wiki) .items-table th[aria-sort="ascending"] button::after,
+:where(html.wiki) .skills-table th[aria-sort="ascending"] button::after,
+:where(html.wiki) .persona-table th[aria-sort="ascending"] button::after {
+  color: var(--p3-cyan);
+  content: "▲";
+  font-size: 9px;
+}
+
+:where(html.wiki) .items-table th[aria-sort="descending"] button::after,
+:where(html.wiki) .skills-table th[aria-sort="descending"] button::after,
+:where(html.wiki) .persona-table th[aria-sort="descending"] button::after {
+  color: var(--p3-cyan);
+  content: "▼";
+  font-size: 9px;
+}
+
+:where(html.wiki) .items-table tbody tr,
+:where(html.wiki) .skills-table tbody tr,
+:where(html.wiki) .persona-table tbody tr {
+  background: var(--p3-row);
+  transition: background .1s ease;
+}
+
+:where(html.wiki) .items-table tbody tr:nth-child(even),
+:where(html.wiki) .skills-table tbody tr:nth-child(even),
+:where(html.wiki) .persona-table tbody tr:nth-child(even) {
+  background: var(--p3-row-alt);
+}
+
+:where(html.wiki) .items-table tbody tr:hover,
+:where(html.wiki) .skills-table tbody tr:hover,
+:where(html.wiki) .persona-table tbody tr:hover {
+  background: linear-gradient(90deg, rgba(22, 207, 251, .38), rgba(22, 207, 251, .08) 70%);
+}
+
+:where(html.wiki) .items-table td,
+:where(html.wiki) .skills-table td,
+:where(html.wiki) .persona-table td {
+  padding: 10px 12px;
+  color: var(--p3-text-soft);
+  line-height: 1.5;
+  vertical-align: top;
+}
+
+:where(html.wiki) .items-table tbody tr:hover td,
+:where(html.wiki) .skills-table tbody tr:hover td,
+:where(html.wiki) .persona-table tbody tr:hover td {
+  color: #fff;
+}
+
+:where(html.wiki) .items-table tbody tr:hover td:first-child,
+:where(html.wiki) .skills-table tbody tr:hover td:first-child,
+:where(html.wiki) .persona-table tbody tr:hover td:first-child {
+  box-shadow: inset 4px 0 0 #fff;
+}
+
+@media (max-width: 760px) {
+  :where(html.wiki) .items-header,
+  :where(html.wiki) .skills-header,
+  :where(html.wiki) .personas-header {
+      align-items: flex-start;
+      flex-direction: column;
+  }
+
+}
+
+@media (max-width: 520px) {
+  :where(html.wiki) main { padding: 20px;
+  }
+
+  :where(html.wiki) .description { font-size: 16px;
+  }
+
+}
+
+/* Legacy card layout, kept for older pages. */
+
+:where(html.wiki) .page-card {
+  position: relative;
+  width: min(760px, 100%);
+  min-height: 400px;
+  padding: clamp(30px, 7vw, 72px);
+  overflow: hidden;
+  border-left: 3px solid var(--p3-cyan);
+  background: rgba(3, 31, 100, .86);
+  transform: skewY(-2deg);
+}
+
+:where(html.wiki) .page-card > * {
+  position: relative;
+  z-index: 1;
+  transform: skewY(2deg);
+}
+
+:where(html.wiki) .page-card::after {
+  content: attr(data-number);
+  position: absolute;
+  right: -16px;
+  bottom: -96px;
+  color: rgba(255, 255, 255, .08);
+  font-family: var(--font-digit);
+  font-size: clamp(180px, 35vw, 320px);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  :where(html.wiki),
+  :where(html.wiki) *,
+  :where(html.wiki)::before,
+  :where(html.wiki) *::before,
+  :where(html.wiki)::after,
+  :where(html.wiki) *::after {
+      transition: none !important;
+  }
+
+}
+
+/* ==========================================================================
+   Panel layout shared by items, equipment, stats, requests, social links, calendar, credits, contact (was wiki/items-page.css)
+   Scope: html.items-layout
+   ========================================================================== */
+
+/* Items page + list widgets shared by the other list pages (chips, search
+   bar, table columns). Panel, header, fields and table base: wiki-page.css. */
+
+/* --------------------------------------------------------------------------
+   Category chips
+   -------------------------------------------------------------------------- */
+
+:where(html.items-layout) .item-filter-group {
+  margin: 0 0 16px;
+}
+
+:where(html.items-layout) .item-filter-group h2 {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin: 0 0 10px;
+  color: var(--p3-sky);
+  font-family: var(--font-label);
+  font-size: 11px;
+  letter-spacing: .16em;
+  text-transform: uppercase;
+}
+
+:where(html.items-layout) .item-filter-group h2::after {
+  height: 1px;
+  flex: 1 1 auto;
+  background: linear-gradient(90deg, rgba(125, 230, 253, .5), transparent);
+  content: "";
+}
+
+:where(html.items-layout) .item-chips {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px 10px;
+  padding-left: 6px;
+}
+
+:where(html.items-layout) .item-chip {
+  position: relative;
+  isolation: isolate;
+  min-height: 30px;
+  padding: 6px 15px;
+  border: 0;
+  background: transparent;
+  color: var(--p3-text-soft);
+  cursor: pointer;
+  font-family: var(--font-label);
+  font-size: 11px;
+  letter-spacing: .06em;
+  line-height: 1.2;
+  text-transform: uppercase;
+  transition: color .12s ease;
+}
+
+:where(html.items-layout) .item-chip::before {
+  position: absolute;
+  inset: 0;
+  z-index: -1;
+  border: 1px solid rgba(125, 230, 253, .35);
+  background: rgba(3, 31, 100, .75);
+  content: "";
+  transform: skewX(-14deg);
+  transition: background .12s ease, border-color .12s ease, box-shadow .12s ease;
+}
+
+:where(html.items-layout) .item-chip:hover,
+:where(html.items-layout) .item-chip:focus-visible {
+  color: #fff;
+  outline: none;
+}
+
+:where(html.items-layout) .item-chip:hover::before,
+:where(html.items-layout) .item-chip:focus-visible::before {
+  border-color: var(--p3-cyan);
+  background: rgba(1, 95, 204, .85);
+}
+
+:where(html.items-layout) .item-chip.is-selected {
+  color: var(--p3-navy);
+}
+
+:where(html.items-layout) .item-chip.is-selected::before {
+  border-color: #fff;
+  background: #fff;
+  box-shadow: 3px 3px 0 var(--p3-cyan);
+}
+
+:where(html.items-layout) .item-chip-count {
+  margin-left: 7px;
+  font-family: var(--font-digit);
+  font-size: 12px;
+  opacity: .65;
+}
+
+/* --------------------------------------------------------------------------
+   Search bar
+   -------------------------------------------------------------------------- */
+
+:where(html.items-layout) .item-filters {
+  display: grid;
+  grid-template-columns: minmax(220px, 1fr) auto;
+  align-items: end;
+  gap: 14px;
+  margin: 4px 0 14px;
+  padding: 14px 16px;
+  border-left: 3px solid var(--p3-cyan);
+  background: linear-gradient(90deg, rgba(1, 95, 204, .32), rgba(2, 14, 54, .5));
+}
+
+:where(html.items-layout) .items-status {
+  min-height: 20px;
+}
+
+/* --------------------------------------------------------------------------
+   Table columns
+   -------------------------------------------------------------------------- */
+
+:where(html.items-layout) .items-table-wrap {
+  min-height: 220px;
+  flex: 1 1 auto;
+}
+
+:where(html.items-layout) .items-table {
+  min-width: 900px;
+  line-height: 1.45;
+}
+
+:where(html.items-layout) .items-table td {
+  white-space: pre-line;
+}
+
+:where(html.items-layout) .items-table td:first-child {
+  min-width: 170px;
+  color: #fff;
+  font-family: var(--font-label);
+}
+
+:where(html.items-layout) .items-table td.is-long {
+  min-width: 240px;
+}
+
+:where(html.items-layout) .items-table td.is-number {
+  color: #fff;
+  font-family: var(--font-digit);
+  font-size: 14px;
+  font-variant-numeric: tabular-nums;
+  white-space: nowrap;
+}
+
+:where(html.items-layout) .item-section-tag {
+  display: block;
+  margin-top: 5px;
+  color: var(--p3-cyan);
+  font-family: var(--font-label);
+  font-size: 10px;
+  letter-spacing: .1em;
+  text-transform: uppercase;
+}
+
+:where(html.items-layout) .empty-results {
+  padding: 36px 16px !important;
+}
+
+:where(html.items-layout) .items-footer {
+  justify-content: flex-end;
+}
+
+@media (max-width: 760px) {
+  :where(html.items-layout) .items-table-wrap {
+      max-height: 58vh;
+  }
+
+}
+
+@media (max-width: 440px) {
+  :where(html.items-layout) .item-filters {
+      grid-template-columns: 1fr;
+  }
+
+}
+
+/* ==========================================================================
+   Persona compendium and detail layout (was wiki/personas-page.css)
+   Scope: html.personas-layout
+   ========================================================================== */
+
+/* Personas compendium — page-specific rules.
+   Shared panel / header / table / button styling lives in wiki-page.css. */
+
+:where(html.personas-layout) .personas-header h1 {
+  max-width: 900px;
+  font-size: clamp(42px, 6vw, 72px);
+}
+
+:where(html.personas-layout) .personas-description {
+  max-width: 700px;
+}
+
+/* ---------- Toolbar ---------- */
+
+:where(html.personas-layout) .personas-toolbar {
+  display: flex;
+  align-items: flex-end;
+  gap: 12px;
+  margin-bottom: 18px;
+}
+
+:where(html.personas-layout) .persona-search,
+:where(html.personas-layout) .persona-range,
+:where(html.personas-layout) .persona-sort {
+  display: grid;
+  gap: 7px;
+  color: var(--p3-sky);
+  font-family: var(--font-label);
+  font-size: 11px;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+}
+
+:where(html.personas-layout) .persona-search {
+  flex: 1 1 auto;
+}
+
+:where(html.personas-layout) .persona-view-toggle {
+  display: flex;
+  gap: 10px;
+  min-height: 43px;
+  padding-left: 6px;
+}
+
+:where(html.personas-layout) .persona-view-toggle button {
+  min-width: 72px;
+  padding: 0 14px;
+}
+
+:where(html.personas-layout) .persona-view-toggle button.is-selected {
+  color: var(--p3-navy);
+}
+
+:where(html.personas-layout) .persona-view-toggle button.is-selected::before {
+  background: #fff;
+  border-color: #fff;
+  box-shadow: 4px 4px 0 var(--p3-cyan);
+}
+
+/* ---------- Filter chips ---------- */
+
+:where(html.personas-layout) .persona-filter-group {
+  margin: 0 0 14px;
+}
+
+:where(html.personas-layout) .persona-filter-group h2 {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin: 0 0 9px;
+  color: var(--p3-sky);
+  font-family: var(--font-label);
+  font-size: 12px;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+}
+
+:where(html.personas-layout) .persona-filter-group h2::after {
+  content: "";
+  flex: 1 1 auto;
+  height: 1px;
+  background: linear-gradient(90deg, rgba(125, 230, 253, 0.55), transparent);
+}
+
+:where(html.personas-layout) .persona-chips {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px 10px;
+  padding-left: 6px;
+}
+
+:where(html.personas-layout) .persona-chip {
+  position: relative;
+  isolation: isolate;
+  display: inline-flex;
+  align-items: center;
+  min-height: 30px;
+  padding: 0 14px;
+  border: 0;
+  background: transparent;
+  color: #fff;
+  font-family: var(--font-label);
+  font-size: 12px;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+  cursor: pointer;
+  transition: color 120ms ease, transform 120ms ease;
+}
+
+:where(html.personas-layout) .persona-chip::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  z-index: -1;
+  border: 1px solid rgba(125, 230, 253, 0.35);
+  background: rgba(3, 31, 100, 0.75);
+  transform: skewX(-14deg);
+  transition: background 120ms ease, border-color 120ms ease, box-shadow 120ms ease;
+}
+
+:where(html.personas-layout) .persona-chip:hover::before,
+:where(html.personas-layout) .persona-chip:focus-visible::before {
+  border-color: var(--p3-cyan);
+  background: var(--p3-blue);
+}
+
+:where(html.personas-layout) .persona-chip:focus-visible {
+  outline: none;
+}
+
+:where(html.personas-layout) .persona-chip.is-selected {
+  color: var(--p3-navy);
+}
+
+:where(html.personas-layout) .persona-chip.is-selected::before {
+  border-color: #fff;
+  background: #fff;
+  box-shadow: 3px 3px 0 var(--p3-cyan);
+}
+
+/* Element marker for skill-element chips (diamond, keeps element colour). */
+
+:where(html.personas-layout) .skill-element-chip::after {
+  content: "";
+  display: inline-block;
+  width: 7px;
+  height: 7px;
+  margin-left: 8px;
+  background: var(--element-color, var(--p3-cyan));
+  transform: rotate(45deg);
+  box-shadow: 0 0 0 1px rgba(2, 14, 54, 0.6);
+}
+
+/* ---------- Options strip ---------- */
+
+:where(html.personas-layout) .persona-options {
+  display: grid;
+  grid-template-columns: minmax(280px, 1.6fr) minmax(150px, 1fr) minmax(130px, 0.7fr) 44px auto;
+  align-items: end;
+  gap: 14px;
+  padding: 14px 16px;
+  border-left: 3px solid var(--p3-cyan);
+  background: linear-gradient(90deg, rgba(1, 95, 204, 0.32), rgba(2, 14, 54, 0.5));
+}
+
+:where(html.personas-layout) .persona-options .persona-filter-group {
+  margin: 0;
+}
+
+:where(html.personas-layout) .persona-range > span {
+  display: flex;
+  justify-content: space-between;
+  gap: 8px;
+}
+
+:where(html.personas-layout) .persona-range output {
+  color: #fff;
+  font-family: var(--font-digit);
+  font-size: 14px;
+  letter-spacing: 0.04em;
+}
+
+:where(html.personas-layout) .persona-range input {
+  width: 100%;
+  accent-color: var(--p3-cyan);
+}
+
+:where(html.personas-layout) .persona-sort select {
+  min-height: 36px;
+}
+
+:where(html.personas-layout) .sort-direction,
+:where(html.personas-layout) .persona-reset {
+  min-height: 36px;
+  padding: 0 12px;
+}
+
+:where(html.personas-layout) .sort-direction {
+  font-size: 20px;
+  line-height: 1;
+}
+
+:where(html.personas-layout) .personas-status {
+  min-height: 20px;
+  margin: 14px 0 10px;
+}
+
+/* ---------- Grid view: slat cards ---------- */
+
+:where(html.personas-layout) .persona-grid {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 10px;
+  padding-right: 4px;
+}
+
+:where(html.personas-layout) .persona-card {
+  position: relative;
+  display: grid;
+  grid-template-columns: 66px minmax(0, 1fr) auto;
+  align-items: center;
+  gap: 12px;
+  min-height: 94px;
+  padding: 12px 14px 12px 12px;
+  border-left: 3px solid var(--p3-cyan);
+  background: linear-gradient(100deg, var(--p3-row) 0%, rgba(2, 14, 54, 0.78) 100%);
+  color: #fff;
+  text-decoration: none;
+  clip-path: polygon(0 0, 100% 0, calc(100% - 14px) 100%, 0 100%);
+  transition: transform 140ms ease, background 140ms ease, border-color 140ms ease;
+}
+
+:where(html.personas-layout) .persona-card::after {
+  content: "";
+  position: absolute;
+  top: 0;
+  bottom: 0;
+  left: 0;
+  width: 0;
+  background: #fff;
+  transition: width 140ms ease;
+}
+
+:where(html.personas-layout) .persona-card:hover,
+:where(html.personas-layout) .persona-card:focus-visible {
+  outline: none;
+  transform: translateX(4px);
+  border-left-color: #fff;
+  background: linear-gradient(100deg, rgba(22, 207, 251, 0.42) 0%, rgba(1, 95, 204, 0.55) 55%, rgba(2, 14, 54, 0.8) 100%);
+}
+
+:where(html.personas-layout) .persona-card:hover::after,
+:where(html.personas-layout) .persona-card:focus-visible::after {
+  width: 5px;
+}
+
+:where(html.personas-layout) .persona-portrait {
+  display: grid;
+  place-items: center;
+  width: 64px;
+  height: 64px;
+  overflow: hidden;
+  border: 1px solid rgba(22, 207, 251, 0.55);
+  background:
+    linear-gradient(135deg, rgba(22, 207, 251, 0.22), transparent 60%),
+    var(--p3-deep);
+}
+
+:where(html.personas-layout) .persona-portrait img {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+}
+
+:where(html.personas-layout) .persona-portrait-fallback {
+  color: var(--p3-cyan);
+  font-family: var(--font-title);
+  font-size: 24px;
+  font-style: italic;
+  text-shadow: 2px 2px 0 var(--p3-blue);
+}
+
+:where(html.personas-layout) .persona-card-copy {
+  min-width: 0;
+}
+
+:where(html.personas-layout) .persona-name {
+  display: block;
+  overflow: hidden;
+  font-family: var(--font-label);
+  font-size: 15px;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+  text-shadow: var(--p3-glow);
+}
+
+:where(html.personas-layout) .persona-arcana {
+  display: block;
+  margin-top: 3px;
+  color: var(--p3-text-dim);
+  font-size: 12px;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+}
+
+:where(html.personas-layout) .persona-level {
+  align-self: start;
+  color: var(--p3-cyan);
+  font-family: var(--font-digit);
+  font-size: 13px;
+  letter-spacing: 0.06em;
+  white-space: nowrap;
+}
+
+/* ---------- Table view ---------- */
+
+:where(html.personas-layout) .persona-table-wrap {
+  max-height: 60vh;
+}
+
+:where(html.personas-layout) .persona-table-persona {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  color: #fff;
+  font-family: var(--font-label);
+  text-decoration: none;
+}
+
+:where(html.personas-layout) .persona-table-persona:hover,
+:where(html.personas-layout) .persona-table-persona:focus-visible {
+  color: var(--p3-sky);
+}
+
+:where(html.personas-layout) .persona-table .persona-portrait {
+  width: 42px;
+  height: 42px;
+  flex: 0 0 auto;
+}
+
+:where(html.personas-layout) .persona-table .persona-portrait-fallback {
+  font-size: 17px;
+}
+
+:where(html.personas-layout) .persona-skill-tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 5px 8px;
+  padding-left: 4px;
+}
+
+:where(html.personas-layout) .persona-skill-tag {
+  position: relative;
+  isolation: isolate;
+  display: inline-block;
+  padding: 2px 8px;
+  color: var(--p3-sky);
+  font-family: var(--font-label);
+  font-size: 10px;
+  letter-spacing: 0.04em;
+  white-space: nowrap;
+}
+
+:where(html.personas-layout) .persona-skill-tag::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  z-index: -1;
+  border: 1px solid rgba(125, 230, 253, 0.3);
+  background: rgba(2, 14, 54, 0.7);
+  transform: skewX(-14deg);
+}
+
+:where(html.personas-layout) .persona-empty {
+  padding: 28px !important;
+}
+
+:where(html.personas-layout) .personas-footer {
+  justify-content: flex-end;
+}
+
+/* ---------- Responsive ---------- */
+
+@media (max-width: 1050px) {
+  :where(html.personas-layout) .persona-grid {
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+
+  :where(html.personas-layout) .persona-options {
+      grid-template-columns: minmax(260px, 1fr) minmax(150px, 0.75fr) minmax(130px, 0.75fr) 44px auto;
+  }
+
+}
+
+@media (max-width: 760px) {
+  :where(html.personas-layout) .persona-options {
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  :where(html.personas-layout) .skill-element-filter,
+  :where(html.personas-layout) .persona-reset {
+      grid-column: 1 / -1;
+  }
+
+  :where(html.personas-layout) .persona-grid {
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+}
+
+@media (max-width: 480px) {
+  :where(html.personas-layout) .personas-toolbar {
+      flex-direction: column;
+      align-items: stretch;
+  }
+
+  :where(html.personas-layout) .persona-view-toggle button {
+      flex: 1;
+  }
+
+  :where(html.personas-layout) .persona-grid {
+      grid-template-columns: 1fr;
+  }
+
+  :where(html.personas-layout) .persona-card {
+      min-height: 80px;
+  }
+
+  :where(html.personas-layout) .persona-table {
+      min-width: 620px;
+  }
+
+}
+
+/* ==========================================================================
+   Skills page (was wiki/skills-page.css)
+   Scope: html.page-skills
+   ========================================================================== */
+
+/* Skills page. Panel, header, fields and table base live in wiki-page.css. */
+
+:where(html.page-skills) .skill-filters {
+  display: grid;
+  grid-template-columns: minmax(220px, 1.8fr) minmax(150px, 1fr) minmax(150px, 1fr) auto;
+  align-items: end;
+  gap: 14px;
+  margin-bottom: 14px;
+  padding: 14px 16px;
+  border-left: 3px solid var(--p3-cyan);
+  background: linear-gradient(90deg, rgba(1, 95, 204, .32), rgba(2, 14, 54, .5));
+}
+
+:where(html.page-skills) .skills-status {
+  min-height: 20px;
+}
+
+:where(html.page-skills) .skills-table-wrap {
+  min-height: 220px;
+  flex: 1 1 auto;
+}
+
+:where(html.page-skills) .skills-table {
+  min-width: 1040px;
+  line-height: 1.45;
+}
+
+:where(html.page-skills) .skills-table td:nth-child(2) {
+  min-width: 170px;
+  color: #fff;
+  font-family: var(--font-label);
+}
+
+:where(html.page-skills) .skills-table td:nth-child(4),
+:where(html.page-skills) .skills-table td:nth-child(7) {
+  min-width: 230px;
+}
+
+:where(html.page-skills) .skills-table td:nth-child(3),
+:where(html.page-skills) .skills-table td:nth-child(5),
+:where(html.page-skills) .skills-table td:nth-child(6) {
+  white-space: nowrap;
+}
+
+/* Element tag: a slanted plate in the element's colour, like the affinity
+   icons in the skill menu. */
+
+:where(html.page-skills) .element-tag {
+  position: relative;
+  isolation: isolate;
+  display: inline-block;
+  min-width: 78px;
+  padding: 4px 10px;
+  color: #b8c5d9;
+  font-family: var(--font-label);
+  font-size: 10px;
+  letter-spacing: .08em;
+  text-align: center;
+  text-transform: uppercase;
+}
+
+:where(html.page-skills) .element-tag::before {
+  position: absolute;
+  inset: 0;
+  z-index: -1;
+  border: 1px solid currentColor;
+  border-left-width: 4px;
+  background: rgba(2, 14, 54, .7);
+  content: "";
+  transform: skewX(-14deg);
+}
+
+:where(html.page-skills) .element-fir { color: #ff887d;
+}
+
+:where(html.page-skills) .element-ice { color: #86e8ff;
+}
+
+:where(html.page-skills) .element-ele { color: #ffe66d;
+}
+
+:where(html.page-skills) .element-win { color: #9af4c4;
+}
+
+:where(html.page-skills) .element-lig { color: #fff4a8;
+}
+
+:where(html.page-skills) .element-dar { color: #d3a4ff;
+}
+
+:where(html.page-skills) .element-ail { color: #ff92b8;
+}
+
+:where(html.page-skills) .element-rec { color: #86ffcf;
+}
+
+:where(html.page-skills) .element-sup { color: #76ddff;
+}
+
+:where(html.page-skills) .element-pas { color: #ffe38a;
+}
+
+:where(html.page-skills) .element-alm { color: #ffb8ed;
+}
+
+:where(html.page-skills) .empty-results {
+  padding: 36px 16px !important;
+}
+
+:where(html.page-skills) .skills-footer {
+  justify-content: flex-end;
+}
+
+@media (max-width: 760px) {
+  :where(html.page-skills) .skill-filters {
+      grid-template-columns: 1fr 1fr;
+  }
+
+  :where(html.page-skills) .search-field,
+  :where(html.page-skills) .reset-button {
+      grid-column: 1 / -1;
+  }
+
+  :where(html.page-skills) .skills-table-wrap {
+      max-height: 58vh;
+  }
+
+}
+
+@media (max-width: 440px) {
+  :where(html.page-skills) .skill-filters {
+      grid-template-columns: 1fr;
+  }
+
+  :where(html.page-skills) .search-field,
+  :where(html.page-skills) .reset-button {
+      grid-column: auto;
+  }
+
+}
+
+/* ==========================================================================
+   Calendar page (was wiki/calendar-page.css)
+   Scope: html.page-calendar
+   ========================================================================== */
+
+/* Calendar — P3R date-panel look: navy slats, slanted tags, Skip digits. */
+
+:where(html.page-calendar) .cal-list {
+  display: grid;
+  gap: 42px;
+  margin-top: 10px;
+}
+
+:where(html.page-calendar) .cal-month {
+  position: relative;
+  padding-left: 20px;
+  border-left: 3px solid var(--p3-cyan);
+}
+
+:where(html.page-calendar) .cal-month::before {
+  content: "";
+  position: absolute;
+  top: -6px;
+  left: -8px;
+  width: 13px;
+  height: 13px;
+  background: var(--p3-cyan);
+  transform: rotate(45deg);
+}
+
+:where(html.page-calendar) .cal-month h2 {
+  margin: 0 0 18px;
+  font-family: var(--font-title);
+  font-size: clamp(28px, 3.4vw, 42px);
+  font-style: italic;
+  font-weight: normal;
+  letter-spacing: -.01em;
+  line-height: 1;
+  text-transform: uppercase;
+  text-shadow: 3px 3px 0 var(--p3-blue);
+}
+
+:where(html.page-calendar) .cal-month h2::after {
+  content: "";
+  display: block;
+  width: min(320px, 60%);
+  height: 4px;
+  margin-top: 10px;
+  background: linear-gradient(90deg, var(--p3-cyan), rgba(22, 207, 251, 0));
+  transform: skewX(-30deg);
+  transform-origin: left;
+}
+
+:where(html.page-calendar) .cal-month h2 span {
+  display: block;
+  margin-top: 6px;
+  color: var(--p3-text-dim);
+  font-family: var(--font-label);
+  font-size: 13px;
+  font-style: normal;
+  letter-spacing: .04em;
+  text-shadow: none;
+  text-transform: none;
+}
+
+:where(html.page-calendar) .cal-grid {
+  display: grid;
+  grid-template-columns: repeat(7, minmax(0, 1fr));
+  gap: 5px;
+}
+
+:where(html.page-calendar) .cal-weekday {
+  position: relative;
+  isolation: isolate;
+  padding: 5px 10px;
+  color: var(--p3-navy);
+  font-family: var(--font-label);
+  font-size: 12px;
+  letter-spacing: .12em;
+  text-transform: uppercase;
+}
+
+:where(html.page-calendar) .cal-weekday::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  z-index: -1;
+  background: var(--p3-sky);
+  transform: skewX(-14deg);
+}
+
+/* Weeks start on Sunday: the 1st and 7th headers are the weekend. */
+
+:where(html.page-calendar) .cal-weekday:nth-child(1)::before,
+:where(html.page-calendar) .cal-weekday:nth-child(7)::before {
+  background: var(--p3-pink);
+}
+
+:where(html.page-calendar) .cal-day {
+  position: relative;
+  min-width: 0;
+  min-height: 112px;
+  padding: 8px 8px 8px 10px;
+  border-left: 3px solid var(--p3-line);
+  background: linear-gradient(160deg, var(--p3-row), rgba(2, 14, 54, .78));
+  transition: border-color .15s ease, background .15s ease, transform .15s ease, opacity .15s ease;
+}
+
+:where(html.page-calendar) .cal-day:not(.is-empty):hover {
+  border-left-color: var(--p3-cyan);
+  background: linear-gradient(160deg, rgba(1, 95, 204, .55), rgba(3, 31, 100, .85));
+  transform: translateX(3px);
+}
+
+:where(html.page-calendar) .cal-day.is-weekend {
+  background: linear-gradient(160deg, rgba(40, 10, 84, .72), rgba(2, 14, 54, .8));
+}
+
+:where(html.page-calendar) .cal-day.is-weekend .cal-num {
+  color: var(--p3-pink);
+}
+
+:where(html.page-calendar) .cal-day.is-empty {
+  background: rgba(2, 14, 54, .38);
+  opacity: .5;
+}
+
+:where(html.page-calendar) .cal-day.is-dim {
+  opacity: .32;
+}
+
+:where(html.page-calendar) .cal-day.is-full-moon {
+  border-left-color: var(--p3-gold);
+  box-shadow: inset 0 0 0 1px rgba(255, 225, 77, .32);
+}
+
+:where(html.page-calendar) .cal-day.is-new-moon {
+  border-left-color: var(--p3-text-dim);
+}
+
+:where(html.page-calendar) .cal-date {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  margin: 0 0 8px;
+  line-height: 1;
+}
+
+:where(html.page-calendar) .cal-num {
+  color: var(--p3-text);
+  font-family: var(--font-digit);
+  font-size: 22px;
+  font-weight: normal;
+  text-shadow: 2px 2px 0 var(--p3-blue);
+}
+
+:where(html.page-calendar) .cal-dow {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip: rect(0 0 0 0);
+  white-space: nowrap;
+}
+
+:where(html.page-calendar) .cal-moon {
+  position: relative;
+  isolation: isolate;
+  margin-left: auto;
+  padding: 2px 7px;
+  font-family: var(--font-label);
+  font-size: 10px;
+  letter-spacing: .06em;
+  text-transform: uppercase;
+  white-space: nowrap;
+}
+
+:where(html.page-calendar) .cal-moon::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  z-index: -1;
+  transform: skewX(-14deg);
+}
+
+:where(html.page-calendar) .cal-moon.is-full {
+  color: var(--p3-navy);
+}
+
+:where(html.page-calendar) .cal-moon.is-full::before {
+  background: var(--p3-gold);
+  box-shadow: 2px 2px 0 rgba(255, 225, 77, .35);
+}
+
+:where(html.page-calendar) .cal-moon.is-new {
+  color: var(--p3-text-soft);
+}
+
+:where(html.page-calendar) .cal-moon.is-new::before {
+  border: 1px solid var(--p3-text-dim);
+}
+
+:where(html.page-calendar) .cal-events {
+  display: grid;
+  gap: 4px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+:where(html.page-calendar) .cal-event {
+  --cat: var(--p3-cyan);
+  padding: 3px 6px 4px 7px;
+  border-left: 3px solid var(--cat);
+  background: linear-gradient(90deg, rgba(255, 255, 255, .1), rgba(255, 255, 255, .02));
+  color: var(--p3-text-soft);
+  font-family: var(--font-body);
+  font-size: 12px;
+  line-height: 1.35;
+  overflow-wrap: anywhere;
+}
+
+:where(html.page-calendar) .cal-tag {
+  display: block;
+  margin-bottom: 1px;
+  color: var(--cat);
+  font-family: var(--font-label);
+  font-size: 10px;
+  letter-spacing: .08em;
+  text-transform: uppercase;
+}
+
+:where(html.page-calendar) .cal-event[data-cat="story"] { --cat: var(--p3-pink);
+}
+
+:where(html.page-calendar) .cal-event[data-cat="moon"] { --cat: var(--p3-gold);
+}
+
+:where(html.page-calendar) .cal-event[data-cat="tartarus"] { --cat: #b18cff;
+}
+
+:where(html.page-calendar) .cal-event[data-cat="school"] { --cat: var(--p3-sky);
+}
+
+:where(html.page-calendar) .cal-event[data-cat="request"] { --cat: #ff9d42;
+}
+
+:where(html.page-calendar) .cal-event[data-cat="sl"] { --cat: #63f2a0;
+}
+
+:where(html.page-calendar) .cal-event[data-cat="episode"] { --cat: #ff86e6;
+}
+
+:where(html.page-calendar) .cal-event[data-cat="party"] { --cat: #82b8ff;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  :where(html.page-calendar) .cal-day,
+  :where(html.page-calendar) .cal-day:not(.is-empty):hover {
+      transition: none;
+      transform: none;
+  }
+
+}
+
+/* Below this width a 7-column grid is too narrow: switch to a list of days with events. */
+
+@media (max-width: 980px) {
+  :where(html.page-calendar) .cal-grid {
+      grid-template-columns: 1fr;
+  }
+
+  :where(html.page-calendar) .cal-weekday,
+  :where(html.page-calendar) .cal-pad,
+  :where(html.page-calendar) .cal-day.is-empty,
+  :where(html.page-calendar) .cal-day.is-dim {
+      display: none;
+  }
+
+  :where(html.page-calendar) .cal-day {
+      min-height: 0;
+  }
+
+  :where(html.page-calendar) .cal-day:not(.is-empty):hover {
+      transform: none;
+  }
+
+  :where(html.page-calendar) .cal-date {
+      gap: 10px;
+  }
+
+  :where(html.page-calendar) .cal-dow {
+      position: static;
+      width: auto;
+      height: auto;
+      overflow: visible;
+      clip: auto;
+      color: var(--p3-text-dim);
+      font-family: var(--font-label);
+      font-size: 13px;
+  }
+
+  :where(html.page-calendar) .cal-event {
+      font-size: 14px;
+  }
+
+}
+
+@media (max-width: 440px) {
+  :where(html.page-calendar) .cal-month {
+      padding-left: 12px;
+  }
+
+}
+
+/* ==========================================================================
+   Equipment page (was wiki/equipment-page.css)
+   Scope: html.page-equipment
+   ========================================================================== */
+
+/* Equip page: builds on items-page.css */
+
+:where(html.page-equipment) .eq-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+  gap: 18px 20px;
+  margin: 0 0 18px;
+  padding: 0 8px 8px 0;
+}
+
+/* Party member card — portrait on a slanted cyan backdrop, name plate below. */
+
+:where(html.page-equipment) .eq-profile {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  margin: 0;
+  overflow: hidden;
+  border-left: 3px solid var(--p3-cyan);
+  background: linear-gradient(180deg, var(--p3-row) 0%, rgba(2, 14, 54, 0.88) 100%);
+  transition: box-shadow 160ms ease, border-color 160ms ease;
+}
+
+:where(html.page-equipment) .eq-profile:hover,
+:where(html.page-equipment) .eq-profile:focus-within {
+  border-left-color: #fff;
+  box-shadow: 6px 6px 0 var(--p3-cyan);
+}
+
+:where(html.page-equipment) .eq-profile-image {
+  display: block;
+  width: 100%;
+  height: 320px;
+  padding: 14px 0 0;
+  box-sizing: border-box;
+  object-fit: contain;
+  object-position: center bottom;
+  background:
+    linear-gradient(115deg, transparent 0 46%, rgba(22, 207, 251, 0.28) 46% 58%, transparent 58%),
+    linear-gradient(115deg, transparent 0 62%, rgba(255, 255, 255, 0.1) 62% 66%, transparent 66%),
+    linear-gradient(180deg, var(--p3-blue) 0%, var(--p3-navy) 70%, var(--p3-deep) 100%);
+  border-bottom: 2px solid var(--p3-cyan);
+  transition: filter 160ms ease;
+}
+
+:where(html.page-equipment) .eq-profile:hover .eq-profile-image {
+  filter: drop-shadow(0 0 14px rgba(22, 207, 251, 0.45));
+}
+
+:where(html.page-equipment) .eq-profile-text {
+  position: relative;
+  padding: 14px 16px 16px;
+}
+
+:where(html.page-equipment) .eq-profile h2 {
+  display: inline-block;
+  position: relative;
+  isolation: isolate;
+  margin: -32px 0 10px -6px;
+  padding: 4px 18px 4px 12px;
+  color: var(--p3-navy);
+  font-family: var(--font-title);
+  font-size: clamp(20px, 2.4vw, 26px);
+  font-style: italic;
+  font-weight: 400;
+  letter-spacing: 0.01em;
+  text-transform: uppercase;
+}
+
+:where(html.page-equipment) .eq-profile h2::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  z-index: -1;
+  background: #fff;
+  box-shadow: 4px 4px 0 var(--p3-cyan);
+  transform: skewX(-14deg);
+}
+
+:where(html.page-equipment) .eq-profile-bio {
+  margin: 0;
+  color: var(--p3-text-soft);
+  font-size: 14px;
+  line-height: 1.55;
+}
+
+:where(html.page-equipment) .items-footer {
+  gap: 18px;
+  flex-wrap: wrap;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  :where(html.page-equipment) .eq-profile,
+  :where(html.page-equipment) .eq-profile-image {
+      transition: none;
+  }
+
+}
+
+/* ==========================================================================
+   Persona detail page (was wiki/persona-detail-page.css)
+   Scope: html.page-persona-detail
+   ========================================================================== */
+
+/* Persona detail — page-specific rules (loaded after personas-page.css). */
+
+:where(html.page-persona-detail) .persona-detail-panel {
+  gap: 18px;
+}
+
+:where(html.page-persona-detail) .persona-detail-panel .personas-header {
+  margin-bottom: 0;
+}
+
+:where(html.page-persona-detail) .persona-detail-panel .personas-header h1 {
+  overflow-wrap: anywhere;
+}
+
+:where(html.page-persona-detail) .persona-detail-content {
+  display: grid;
+  gap: 16px;
+}
+
+/* ---------- Blocks ---------- */
+
+:where(html.page-persona-detail) .persona-detail-hero,
+:where(html.page-persona-detail) .persona-detail-section {
+  position: relative;
+  border-left: 3px solid var(--p3-cyan);
+  background: linear-gradient(100deg, rgba(3, 31, 100, 0.72) 0%, rgba(2, 14, 54, 0.82) 100%);
+}
+
+:where(html.page-persona-detail) .persona-detail-hero {
+  display: grid;
+  grid-template-columns: minmax(150px, 230px) minmax(0, 1fr);
+  align-items: center;
+  gap: 24px;
+  padding: clamp(16px, 2.4vw, 28px);
+  overflow: hidden;
+}
+
+/* Big diagonal sheen behind the hero, like the P3R status screen. */
+
+:where(html.page-persona-detail) .persona-detail-hero::after {
+  content: "";
+  position: absolute;
+  top: -40%;
+  right: -10%;
+  width: 55%;
+  height: 180%;
+  background: linear-gradient(90deg, transparent, rgba(22, 207, 251, 0.12));
+  transform: skewX(-18deg);
+  pointer-events: none;
+}
+
+:where(html.page-persona-detail) .persona-detail-hero > * {
+  position: relative;
+  z-index: 1;
+}
+
+:where(html.page-persona-detail) .persona-detail-portrait {
+  display: grid;
+  width: 100%;
+  aspect-ratio: 1;
+  place-items: center;
+  overflow: hidden;
+  border: 1px solid rgba(22, 207, 251, 0.55);
+  background:
+    linear-gradient(135deg, rgba(22, 207, 251, 0.25), transparent 55%),
+    linear-gradient(160deg, var(--p3-blue), var(--p3-deep));
+  box-shadow: 6px 6px 0 rgba(22, 207, 251, 0.35);
+}
+
+:where(html.page-persona-detail) .persona-detail-portrait img {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+}
+
+:where(html.page-persona-detail) .persona-detail-portrait .persona-portrait-fallback {
+  font-size: clamp(64px, 12vw, 110px);
+}
+
+:where(html.page-persona-detail) .persona-detail-meta {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px 12px;
+  margin-bottom: 14px;
+  padding-left: 6px;
+}
+
+:where(html.page-persona-detail) .persona-detail-badge {
+  position: relative;
+  isolation: isolate;
+  padding: 5px 12px;
+  color: var(--p3-navy);
+  font-family: var(--font-label);
+  font-size: 11px;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+}
+
+:where(html.page-persona-detail) .persona-detail-badge::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  z-index: -1;
+  background: var(--p3-sky);
+  transform: skewX(-14deg);
+}
+
+:where(html.page-persona-detail) .persona-detail-badge:first-child::before {
+  background: #fff;
+  box-shadow: 3px 3px 0 var(--p3-cyan);
+}
+
+:where(html.page-persona-detail) .persona-detail-description {
+  margin: 0;
+  color: var(--p3-text-soft);
+  font-size: 15px;
+  line-height: 1.65;
+}
+
+:where(html.page-persona-detail) .persona-detail-section {
+  min-width: 0;
+  padding: clamp(16px, 2.2vw, 24px);
+}
+
+:where(html.page-persona-detail) .persona-detail-section h2 {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin: 0 0 14px;
+  color: #fff;
+  font-family: var(--font-title);
+  font-size: clamp(20px, 2.6vw, 28px);
+  font-style: italic;
+  letter-spacing: 0.01em;
+  text-transform: uppercase;
+  text-shadow: 2px 2px 0 var(--p3-blue), var(--p3-glow);
+}
+
+:where(html.page-persona-detail) .persona-detail-section h2::after {
+  content: "";
+  flex: 1 1 auto;
+  height: 2px;
+  background: linear-gradient(90deg, var(--p3-cyan), transparent);
+}
+
+:where(html.page-persona-detail) .persona-detail-section h3 {
+  margin: 18px 0 9px;
+  color: var(--p3-sky);
+  font-family: var(--font-label);
+  font-size: 12px;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+}
+
+:where(html.page-persona-detail) .persona-detail-columns {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 14px;
+}
+
+/* ---------- Affinities ---------- */
+
+:where(html.page-persona-detail) .persona-affinity-grid {
+  display: grid;
+  grid-template-columns: repeat(5, minmax(0, 1fr));
+  gap: 4px;
+}
+
+:where(html.page-persona-detail) .persona-affinity {
+  display: flex;
+  min-height: 54px;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  padding: 8px 10px;
+  border-bottom: 2px solid rgba(125, 230, 253, 0.3);
+  background: var(--p3-row);
+  color: var(--p3-text-soft);
+  font-family: var(--font-label);
+  font-size: 12px;
+  text-transform: uppercase;
+}
+
+:where(html.page-persona-detail) .persona-affinity:nth-child(even) {
+  background: var(--p3-row-alt);
+}
+
+:where(html.page-persona-detail) .persona-affinity strong {
+  color: var(--p3-text-dim);
+  font-family: var(--font-digit);
+  font-size: 15px;
+  font-weight: 400;
+  letter-spacing: 0.04em;
+}
+
+:where(html.page-persona-detail) .persona-affinity[data-value="Wk"] {
+  border-bottom-color: var(--p3-pink);
+}
+
+:where(html.page-persona-detail) .persona-affinity[data-value="Wk"] strong {
+  color: var(--p3-pink);
+}
+
+:where(html.page-persona-detail) .persona-affinity[data-value="Rs"],
+:where(html.page-persona-detail) .persona-affinity[data-value="Nu"],
+:where(html.page-persona-detail) .persona-affinity[data-value="Dr"],
+:where(html.page-persona-detail) .persona-affinity[data-value="Rp"] {
+  border-bottom-color: var(--p3-cyan);
+}
+
+:where(html.page-persona-detail) .persona-affinity[data-value="Rs"] strong,
+:where(html.page-persona-detail) .persona-affinity[data-value="Nu"] strong,
+:where(html.page-persona-detail) .persona-affinity[data-value="Dr"] strong,
+:where(html.page-persona-detail) .persona-affinity[data-value="Rp"] strong {
+  color: var(--p3-aqua);
+}
+
+/* ---------- Stats ---------- */
+
+:where(html.page-persona-detail) .persona-stat-list,
+:where(html.page-persona-detail) .persona-skill-list,
+:where(html.page-persona-detail) .persona-fusion-list {
+  display: grid;
+  gap: 4px;
+}
+
+:where(html.page-persona-detail) .persona-stat-list {
+  gap: 9px;
+}
+
+:where(html.page-persona-detail) .persona-stat-row {
+  display: grid;
+  grid-template-columns: 34px minmax(0, 1fr) 32px;
+  align-items: center;
+  gap: 10px;
+  color: var(--p3-sky);
+  font-family: var(--font-label);
+  font-size: 12px;
+  text-transform: uppercase;
+}
+
+:where(html.page-persona-detail) .persona-stat-track {
+  height: 10px;
+  overflow: hidden;
+  background: rgba(2, 14, 54, 0.9);
+  box-shadow: inset 0 0 0 1px rgba(125, 230, 253, 0.25);
+  transform: skewX(-20deg);
+}
+
+:where(html.page-persona-detail) .persona-stat-fill {
+  height: 100%;
+  background: linear-gradient(90deg, var(--p3-blue), var(--p3-cyan) 85%, #fff);
+}
+
+:where(html.page-persona-detail) .persona-stat-value {
+  color: #fff;
+  font-family: var(--font-digit);
+  font-size: 14px;
+  text-align: right;
+}
+
+:where(html.page-persona-detail) .persona-detail-total,
+:where(html.page-persona-detail) .persona-detail-note {
+  margin: 12px 0 0;
+  color: var(--p3-text-dim);
+  font-size: 12px;
+  line-height: 1.6;
+}
+
+:where(html.page-persona-detail) .persona-detail-total {
+  font-family: var(--font-digit);
+  font-size: 13px;
+  letter-spacing: 0.06em;
+  color: var(--p3-sky);
+}
+
+/* ---------- Skill / fusion slats ---------- */
+
+:where(html.page-persona-detail) .persona-skill-row,
+:where(html.page-persona-detail) .persona-fusion-row {
+  position: relative;
+  display: flex;
+  flex-wrap: wrap;
+  min-height: 38px;
+  align-items: center;
+  justify-content: space-between;
+  gap: 6px 12px;
+  padding: 7px 12px;
+  background: var(--p3-row);
+  color: #fff;
+  font-size: 13px;
+  transition: background 120ms ease, transform 120ms ease;
+}
+
+:where(html.page-persona-detail) .persona-skill-row:nth-child(even),
+:where(html.page-persona-detail) .persona-fusion-row:nth-child(even) {
+  background: var(--p3-row-alt);
+}
+
+:where(html.page-persona-detail) .persona-skill-row::before,
+:where(html.page-persona-detail) .persona-fusion-row::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  bottom: 0;
+  left: 0;
+  width: 3px;
+  background: rgba(125, 230, 253, 0.45);
+}
+
+:where(html.page-persona-detail) .persona-skill-row:hover,
+:where(html.page-persona-detail) .persona-fusion-row:hover {
+  background: linear-gradient(90deg, rgba(22, 207, 251, 0.35), rgba(1, 95, 204, 0.45));
+  transform: translateX(3px);
+}
+
+:where(html.page-persona-detail) .persona-skill-row:hover::before,
+:where(html.page-persona-detail) .persona-fusion-row:hover::before {
+  background: #fff;
+}
+
+:where(html.page-persona-detail) .persona-fusion-row {
+  justify-content: flex-start;
+}
+
+:where(html.page-persona-detail) .persona-skill-row span:first-child {
+  font-family: var(--font-label);
+}
+
+:where(html.page-persona-detail) .persona-skill-row span + span {
+  color: var(--p3-cyan);
+  font-family: var(--font-digit);
+  font-size: 12px;
+  letter-spacing: 0.04em;
+  white-space: nowrap;
+}
+
+:where(html.page-persona-detail) .persona-detail-link {
+  color: var(--p3-sky);
+  font-family: var(--font-label);
+  text-decoration: none;
+}
+
+:where(html.page-persona-detail) .persona-detail-link:hover,
+:where(html.page-persona-detail) .persona-detail-link:focus-visible {
+  color: #fff;
+  text-decoration: underline;
+  text-decoration-color: var(--p3-cyan);
+  text-underline-offset: 3px;
+}
+
+:where(html.page-persona-detail) .persona-fusion-plus,
+:where(html.page-persona-detail) .persona-fusion-arrow {
+  color: var(--p3-cyan);
+  font-family: var(--font-title);
+  font-style: italic;
+}
+
+/* ---------- Tags & sources ---------- */
+
+:where(html.page-persona-detail) .persona-detail-tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 7px 10px;
+  padding-left: 6px;
+}
+
+:where(html.page-persona-detail) .persona-detail-tag {
+  position: relative;
+  isolation: isolate;
+  padding: 5px 11px;
+  color: var(--p3-sky);
+  font-family: var(--font-label);
+  font-size: 12px;
+}
+
+:where(html.page-persona-detail) .persona-detail-tag::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  z-index: -1;
+  border: 1px solid rgba(125, 230, 253, 0.35);
+  background: rgba(2, 14, 54, 0.75);
+  transform: skewX(-14deg);
+}
+
+:where(html.page-persona-detail) .persona-source-details {
+  margin-top: 14px;
+  padding-top: 12px;
+  border-top: 1px solid rgba(255, 255, 255, 0.16);
+}
+
+:where(html.page-persona-detail) .persona-source-details summary {
+  color: var(--p3-sky);
+  cursor: pointer;
+  font-family: var(--font-label);
+  font-size: 12px;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+}
+
+:where(html.page-persona-detail) .persona-source-details summary:hover {
+  color: #fff;
+}
+
+:where(html.page-persona-detail) .persona-source-details p {
+  margin: 10px 0 0;
+  color: var(--p3-text-dim);
+  font-size: 12px;
+  line-height: 1.7;
+}
+
+:where(html.page-persona-detail) .persona-detail-footer {
+  justify-content: space-between;
+  gap: 12px;
+}
+
+:where(html.page-persona-detail) .persona-detail-footer a {
+  color: var(--p3-sky);
+}
+
+/* ---------- Responsive ---------- */
+
+@media (max-width: 760px) {
+  :where(html.page-persona-detail) .persona-detail-hero {
+      grid-template-columns: minmax(100px, 150px) minmax(0, 1fr);
+      gap: 16px;
+  }
+
+  :where(html.page-persona-detail) .persona-affinity-grid {
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+}
+
+@media (max-width: 520px) {
+  :where(html.page-persona-detail) .persona-detail-hero,
+  :where(html.page-persona-detail) .persona-detail-columns {
+      grid-template-columns: 1fr;
+  }
+
+  :where(html.page-persona-detail) .persona-detail-portrait {
+      width: min(220px, 100%);
+      margin: 0 auto;
+  }
+
+}
+
+/* ==========================================================================
+   Requests page (was wiki/requests-page.css)
+   Scope: html.page-requests
+   ========================================================================== */
+
+/* Requests page: Elizabeth's requests as collapsible quest slats. */
+
+:where(html.page-requests) .rq-list {
+  display: grid;
+  gap: 34px;
+}
+
+/* ---- Period blocks ----------------------------------------------------- */
+
+:where(html.page-requests) .rq-period {
+  --rq-accent: var(--p3-cyan);
+  display: grid;
+  gap: 6px;
+}
+
+:where(html.page-requests) .rq-period[data-period="dates"] {
+  --rq-accent: var(--p3-pink);
+}
+
+:where(html.page-requests) .rq-period h2 {
+  position: relative;
+  margin: 0 0 10px;
+  padding-left: 18px;
+  color: #fff;
+  font-family: var(--font-title);
+  font-size: clamp(26px, 3vw, 38px);
+  font-style: italic;
+  font-weight: normal;
+  letter-spacing: -.01em;
+  line-height: 1;
+  text-shadow: 3px 3px 0 var(--p3-blue);
+  text-transform: uppercase;
+}
+
+:where(html.page-requests) .rq-period h2::before {
+  content: "";
+  position: absolute;
+  top: .12em;
+  left: 0;
+  width: 8px;
+  height: .8em;
+  background: var(--rq-accent);
+  transform: skewX(-18deg);
+}
+
+:where(html.page-requests) .rq-period h2 span {
+  display: block;
+  margin-top: 8px;
+  color: var(--p3-text-dim);
+  font-family: var(--font-label);
+  font-size: 13px;
+  font-style: normal;
+  letter-spacing: .04em;
+  text-shadow: none;
+  text-transform: none;
+}
+
+/* ---- Quest slats ------------------------------------------------------- */
+
+:where(html.page-requests) .rq-quest {
+  position: relative;
+  border-left: 3px solid var(--rq-accent);
+  background: linear-gradient(90deg, var(--p3-row), rgba(2, 14, 54, .5));
+  transition: transform .15s ease, background .15s ease;
+}
+
+:where(html.page-requests) .rq-quest:nth-of-type(even) {
+  background: linear-gradient(90deg, var(--p3-row-alt), rgba(2, 14, 54, .5));
+}
+
+:where(html.page-requests) .rq-quest:hover {
+  background: linear-gradient(90deg, rgba(22, 207, 251, .3), rgba(2, 14, 54, .55));
+  transform: translateX(4px);
+}
+
+:where(html.page-requests) .rq-quest[open] {
+  border-left-color: #fff;
+  background: linear-gradient(90deg, rgba(1, 95, 204, .45), rgba(2, 14, 54, .62));
+  box-shadow: 5px 5px 0 rgba(22, 207, 251, .35);
+  transform: none;
+}
+
+:where(html.page-requests) .rq-quest summary {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 4px 14px;
+  padding: 11px 14px;
+  cursor: pointer;
+  list-style: none;
+}
+
+:where(html.page-requests) .rq-quest summary::-webkit-details-marker {
+  display: none;
+}
+
+/* Triangle cursor that turns when the quest opens */
+
+:where(html.page-requests) .rq-quest summary::before {
+  content: "";
+  flex: none;
+  width: 0;
+  height: 0;
+  border-top: 5px solid transparent;
+  border-bottom: 5px solid transparent;
+  border-left: 8px solid var(--rq-accent);
+  transition: transform .15s ease;
+}
+
+:where(html.page-requests) .rq-quest[open] summary::before {
+  border-left-color: #fff;
+  transform: rotate(90deg);
+}
+
+:where(html.page-requests) .rq-quest summary:focus-visible {
+  outline: 2px solid var(--p3-gold);
+  outline-offset: -2px;
+}
+
+:where(html.page-requests) .rq-no {
+  flex: none;
+  min-width: 34px;
+  color: var(--rq-accent);
+  font-family: var(--font-digit);
+  font-size: 16px;
+  text-shadow: var(--p3-glow);
+}
+
+:where(html.page-requests) .rq-name {
+  flex: 1 1 260px;
+  color: #fff;
+  font-family: var(--font-label);
+  font-size: 15px;
+}
+
+:where(html.page-requests) .rq-reward {
+  color: var(--p3-text-soft);
+  font-size: 12px;
+}
+
+:where(html.page-requests) .rq-reward::before {
+  content: "Reward ";
+  margin-right: 4px;
+  color: var(--p3-sky);
+  font-family: var(--font-label);
+  font-size: 10px;
+  letter-spacing: .12em;
+  text-transform: uppercase;
+}
+
+:where(html.page-requests) .rq-tag {
+  position: relative;
+  isolation: isolate;
+  padding: 2px 8px;
+  color: var(--p3-navy);
+  font-family: var(--font-label);
+  font-size: 9px;
+  letter-spacing: .12em;
+  text-transform: uppercase;
+}
+
+:where(html.page-requests) .rq-tag::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  z-index: -1;
+  background: var(--p3-gold);
+  transform: skewX(-14deg);
+}
+
+/* ---- Opened body ------------------------------------------------------- */
+
+:where(html.page-requests) .rq-body {
+  padding: 4px 18px 16px 40px;
+  border-top: 1px solid rgba(125, 230, 253, .2);
+}
+
+:where(html.page-requests) .rq-meta {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px 30px;
+  margin: 12px 0 16px;
+}
+
+:where(html.page-requests) .rq-meta dt {
+  color: var(--p3-sky);
+  font-family: var(--font-label);
+  font-size: 10px;
+  letter-spacing: .14em;
+  text-transform: uppercase;
+}
+
+:where(html.page-requests) .rq-meta dd {
+  margin: 2px 0 0;
+  color: #fff;
+  font-size: 13px;
+}
+
+:where(html.page-requests) .rq-body h3 {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin: 0 0 8px;
+  color: var(--p3-pink);
+  font-family: var(--font-label);
+  font-size: 12px;
+  font-weight: normal;
+  letter-spacing: .14em;
+  text-transform: uppercase;
+}
+
+:where(html.page-requests) .rq-body h3::before {
+  content: "";
+  width: 7px;
+  height: 7px;
+  background: currentColor;
+  transform: rotate(45deg);
+}
+
+:where(html.page-requests) .rq-steps {
+  display: grid;
+  gap: 6px;
+  margin: 0;
+  padding-left: 24px;
+  color: var(--p3-text-soft);
+  font-size: 13px;
+  line-height: 1.55;
+}
+
+:where(html.page-requests) .rq-steps li::marker {
+  color: var(--p3-cyan);
+  font-family: var(--font-digit);
+}
+
+/* Option lines under a step: not numbered. */
+
+:where(html.page-requests) .rq-steps .rq-sub {
+  display: block;
+  padding-left: 16px;
+  color: var(--p3-text-soft);
+}
+
+:where(html.page-requests) .rq-steps .rq-sub::before {
+  content: "";
+  display: inline-block;
+  width: 5px;
+  height: 5px;
+  margin-right: 8px;
+  background: var(--p3-cyan);
+  vertical-align: middle;
+  transform: rotate(45deg);
+}
+
+:where(html.page-requests) .rq-note {
+  margin: 14px 0 0;
+  padding: 8px 12px;
+  border-left: 3px solid var(--p3-gold);
+  background: linear-gradient(90deg, rgba(255, 225, 77, .14), transparent);
+  color: var(--p3-text-soft);
+  font-size: 12px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  :where(html.page-requests) .rq-quest,
+  :where(html.page-requests) .rq-quest summary::before {
+      transition: none;
+  }
+
+  :where(html.page-requests) .rq-quest:hover {
+      transform: none;
+  }
+
+}
+
+@media (max-width: 760px) {
+  :where(html.page-requests) .rq-body {
+      padding: 4px 14px 14px 18px;
+  }
+
+  :where(html.page-requests) .rq-quest:hover {
+      transform: none;
+  }
+
+}
+
+/* ==========================================================================
+   Credits & sources page (was wiki/settings-page.css)
+   Scope: html.page-credits
+   ========================================================================== */
+
+/* Credits & Sources — P3R system-menu look: slanted tabs, slat rows, offset-shadow cards. */
+
+:where(html.page-credits) .sys-block {
+  margin: 0 0 38px;
+}
+
+:where(html.page-credits) .sys-heading {
+  position: relative;
+  isolation: isolate;
+  display: inline-block;
+  margin: 0 0 18px 6px;
+  padding: 5px 26px 5px 14px;
+  color: var(--p3-navy);
+  font-family: var(--font-title);
+  font-size: 22px;
+  font-style: italic;
+  font-weight: normal;
+  letter-spacing: .03em;
+  text-transform: uppercase;
+}
+
+:where(html.page-credits) .sys-heading::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  z-index: -1;
+  background: var(--p3-text);
+  box-shadow: 5px 5px 0 var(--p3-cyan);
+  transform: skewX(-14deg);
+}
+
+:where(html.page-credits) .sys-cards {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+  gap: 18px;
+}
+
+:where(html.page-credits) .sys-card {
+  position: relative;
+  padding: 18px 20px 20px;
+  border-left: 3px solid var(--p3-pink);
+  background: linear-gradient(135deg, rgba(1, 95, 204, .42), rgba(2, 14, 54, .86) 70%);
+  box-shadow: 5px 5px 0 rgba(253, 119, 217, .28);
+  transition: transform .15s ease, box-shadow .15s ease;
+}
+
+:where(html.page-credits) .sys-card::before {
+  content: "";
+  position: absolute;
+  top: -6px;
+  left: -8px;
+  width: 13px;
+  height: 13px;
+  background: var(--p3-pink);
+  transform: rotate(45deg);
+}
+
+:where(html.page-credits) .sys-card:hover {
+  box-shadow: 7px 7px 0 var(--p3-pink);
+  transform: translateX(4px);
+}
+
+:where(html.page-credits) .sys-role {
+  margin: 0 0 6px;
+  color: var(--p3-pink);
+  font-family: var(--font-label);
+  font-size: 12px;
+  letter-spacing: .14em;
+  text-transform: uppercase;
+}
+
+:where(html.page-credits) .sys-card h3 {
+  margin: 0 0 10px;
+  color: var(--p3-text);
+  font-family: var(--font-title);
+  font-size: 28px;
+  font-style: italic;
+  font-weight: normal;
+  line-height: 1.05;
+  text-shadow: 3px 3px 0 var(--p3-blue);
+}
+
+:where(html.page-credits) .sys-card p:not(.sys-role) {
+  margin: 0 0 10px;
+  color: var(--p3-text-soft);
+  font-family: var(--font-body);
+  line-height: 1.55;
+}
+
+:where(html.page-credits) .sys-block a,
+:where(html.page-credits) .sys-disclaimer a {
+  color: var(--p3-sky);
+  text-decoration: none;
+  overflow-wrap: anywhere;
+  border-bottom: 1px solid rgba(125, 230, 253, .4);
+  transition: color .12s ease, border-color .12s ease;
+}
+
+:where(html.page-credits) .sys-block a:hover,
+:where(html.page-credits) .sys-block a:focus-visible,
+:where(html.page-credits) .sys-disclaimer a:hover,
+:where(html.page-credits) .sys-disclaimer a:focus-visible {
+  color: var(--p3-gold);
+  border-bottom-color: var(--p3-gold);
+}
+
+:where(html.page-credits) .sys-sources {
+  display: grid;
+  gap: 4px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+:where(html.page-credits) .sys-sources > li {
+  display: grid;
+  grid-template-columns: 180px 1fr;
+  gap: 18px;
+  padding: 14px 16px;
+  border-left: 3px solid var(--p3-cyan);
+  background: linear-gradient(90deg, var(--p3-row), rgba(3, 31, 100, .2));
+  transition: background .15s ease, transform .15s ease;
+}
+
+:where(html.page-credits) .sys-sources > li:nth-child(even) {
+  background: linear-gradient(90deg, var(--p3-row-alt), rgba(1, 44, 128, .18));
+}
+
+:where(html.page-credits) .sys-sources > li:hover {
+  background: linear-gradient(90deg, rgba(22, 207, 251, .3), rgba(3, 31, 100, .25));
+  transform: translateX(4px);
+}
+
+:where(html.page-credits) .sys-page {
+  align-self: start;
+  color: var(--p3-cyan);
+  font-family: var(--font-title);
+  font-size: 18px;
+  font-style: italic;
+  letter-spacing: .02em;
+  text-transform: uppercase;
+  text-shadow: var(--p3-glow);
+}
+
+:where(html.page-credits) .sys-sources p {
+  margin: 0 0 6px;
+  color: var(--p3-text-soft);
+  font-family: var(--font-body);
+  line-height: 1.55;
+}
+
+:where(html.page-credits) .sys-sources p:last-child {
+  margin-bottom: 0;
+}
+
+:where(html.page-credits) .sys-sub {
+  margin: 6px 0 0;
+  padding-left: 0;
+  color: var(--p3-text-soft);
+  line-height: 1.6;
+  list-style: none;
+}
+
+:where(html.page-credits) .sys-sub li {
+  position: relative;
+  padding-left: 18px;
+}
+
+:where(html.page-credits) .sys-sub li::before {
+  content: "";
+  position: absolute;
+  top: .6em;
+  left: 2px;
+  width: 7px;
+  height: 7px;
+  background: var(--p3-pink);
+  transform: rotate(45deg);
+}
+
+:where(html.page-credits) .sys-note {
+  margin: 14px 0 0;
+  padding-left: 12px;
+  border-left: 2px solid var(--p3-line);
+  color: var(--p3-text-dim);
+  font-size: 13px;
+  line-height: 1.5;
+}
+
+:where(html.page-credits) .sys-disclaimer {
+  margin: auto 0 0;
+  padding: 14px 18px;
+  border-left: 3px solid var(--p3-line);
+  background: linear-gradient(90deg, rgba(2, 14, 54, .7), rgba(2, 14, 54, .2));
+  color: var(--p3-text-dim);
+  font-size: 13px;
+  line-height: 1.55;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  :where(html.page-credits) .sys-card,
+  :where(html.page-credits) .sys-sources > li {
+      transition: none;
+  }
+
+  :where(html.page-credits) .sys-card:hover,
+  :where(html.page-credits) .sys-sources > li:hover {
+      transform: none;
+  }
+
+}
+
+@media (max-width: 760px) {
+  :where(html.page-credits) .sys-sources > li {
+      grid-template-columns: 1fr;
+      gap: 6px;
+  }
+
+  :where(html.page-credits) .sys-card:hover,
+  :where(html.page-credits) .sys-sources > li:hover {
+      transform: none;
+  }
+
+}
+
+/* ==========================================================================
+   Social links page (was wiki/social-links-page.css)
+   Scope: html.page-social-links
+   ========================================================================== */
+
+/* Social Links page: builds on wiki-page.css + items-page.css */
+
+/* ---- Tips drawer ------------------------------------------------------- */
+
+:where(html.page-social-links) .sl-tips {
+  margin: 0 0 16px;
+  border-left: 3px solid var(--p3-pink);
+  background: linear-gradient(90deg, rgba(253, 119, 217, .16), rgba(2, 14, 54, .55) 60%);
+}
+
+:where(html.page-social-links) .sl-tips summary {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 11px 14px;
+  color: var(--p3-pink);
+  cursor: pointer;
+  font-family: var(--font-label);
+  font-size: 12px;
+  letter-spacing: .14em;
+  list-style: none;
+  text-transform: uppercase;
+}
+
+:where(html.page-social-links) .sl-tips summary::-webkit-details-marker {
+  display: none;
+}
+
+:where(html.page-social-links) .sl-tips summary::before {
+  content: "";
+  width: 0;
+  height: 0;
+  border-top: 5px solid transparent;
+  border-bottom: 5px solid transparent;
+  border-left: 8px solid currentColor;
+  transition: transform .15s ease;
+}
+
+:where(html.page-social-links) .sl-tips[open] summary::before {
+  transform: rotate(90deg);
+}
+
+:where(html.page-social-links) .sl-tips summary:hover,
+:where(html.page-social-links) .sl-tips summary:focus-visible {
+  color: #fff;
+  outline: none;
+}
+
+:where(html.page-social-links) .sl-tips ul {
+  display: grid;
+  gap: 6px;
+  margin: 0;
+  padding: 0 18px 14px 34px;
+  color: var(--p3-text-soft);
+  font-size: 13px;
+  line-height: 1.55;
+}
+
+:where(html.page-social-links) .sl-tips li::marker {
+  color: var(--p3-pink);
+}
+
+/* ---- Table ------------------------------------------------------------- */
+
+:where(html.page-social-links) .sl-table {
+  min-width: 1180px;
+}
+
+:where(html.page-social-links) .sl-table td:first-child {
+  min-width: 56px;
+  color: var(--p3-cyan);
+  font-family: var(--font-digit);
+  font-size: 15px;
+  text-align: center;
+  text-shadow: var(--p3-glow);
+}
+
+:where(html.page-social-links) .sl-table td.sl-arcana {
+  min-width: 110px;
+  color: #fff;
+  font-family: var(--font-title);
+  font-style: italic;
+  letter-spacing: .02em;
+  text-transform: uppercase;
+}
+
+:where(html.page-social-links) .sl-table td.sl-person {
+  min-width: 170px;
+  color: #fff;
+  font-family: var(--font-label);
+}
+
+:where(html.page-social-links) .sl-table td.sl-start {
+  white-space: nowrap;
+}
+
+:where(html.page-social-links) .sl-note {
+  display: block;
+  margin-top: 6px;
+  color: var(--p3-text-dim);
+  font-size: 12px;
+}
+
+/* ---- Slanted tags ------------------------------------------------------ */
+
+:where(html.page-social-links) .sl-tag {
+  position: relative;
+  isolation: isolate;
+  display: inline-block;
+  margin: 6px 8px 0 2px;
+  padding: 2px 8px;
+  color: var(--p3-cyan);
+  font-family: var(--font-label);
+  font-size: 9px;
+  letter-spacing: .12em;
+  text-transform: uppercase;
+  vertical-align: middle;
+}
+
+:where(html.page-social-links) .sl-tag::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  z-index: -1;
+  border: 1px solid currentColor;
+  background: rgba(2, 14, 54, .6);
+  transform: skewX(-14deg);
+}
+
+:where(html.page-social-links) .sl-tag.is-romance {
+  color: #fff;
+}
+
+:where(html.page-social-links) .sl-tag.is-romance::before {
+  border-color: var(--p3-pink);
+  background: var(--p3-pink);
+}
+
+/* ---- Rewards ----------------------------------------------------------- */
+
+:where(html.page-social-links) .sl-reward-ultimate {
+  display: block;
+  color: #fff;
+  font-family: var(--font-label);
+}
+
+:where(html.page-social-links) .sl-reward-memento {
+  display: block;
+  margin-top: 4px;
+  color: var(--p3-text-dim);
+  font-size: 12px;
+}
+
+/* ==========================================================================
+   Stats page (was wiki/stats-page.css)
+   Scope: html.page-stats
+   ========================================================================== */
+
+/* Stats page: builds on wiki-page.css + items-page.css */
+
+/* ---- Tips drawer ------------------------------------------------------- */
+
+:where(html.page-stats) .st-tips {
+  margin: 0 0 20px;
+  border-left: 3px solid var(--p3-pink);
+  background: linear-gradient(90deg, rgba(253, 119, 217, .16), rgba(2, 14, 54, .55) 60%);
+}
+
+:where(html.page-stats) .st-tips summary {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 11px 14px;
+  color: var(--p3-pink);
+  cursor: pointer;
+  font-family: var(--font-label);
+  font-size: 12px;
+  letter-spacing: .14em;
+  list-style: none;
+  text-transform: uppercase;
+}
+
+:where(html.page-stats) .st-tips summary::-webkit-details-marker {
+  display: none;
+}
+
+:where(html.page-stats) .st-tips summary::before {
+  content: "";
+  width: 0;
+  height: 0;
+  border-top: 5px solid transparent;
+  border-bottom: 5px solid transparent;
+  border-left: 8px solid currentColor;
+  transition: transform .15s ease;
+}
+
+:where(html.page-stats) .st-tips[open] summary::before {
+  transform: rotate(90deg);
+}
+
+:where(html.page-stats) .st-tips summary:hover,
+:where(html.page-stats) .st-tips summary:focus-visible {
+  color: #fff;
+  outline: none;
+}
+
+:where(html.page-stats) .st-tips ul {
+  display: grid;
+  gap: 6px;
+  margin: 0;
+  padding: 0 18px 14px 34px;
+  color: var(--p3-text-soft);
+  font-size: 13px;
+  line-height: 1.55;
+}
+
+:where(html.page-stats) .st-tips li::marker {
+  color: var(--p3-pink);
+}
+
+:where(html.page-stats) .st-tips strong {
+  color: #fff;
+  font-family: var(--font-label);
+  font-weight: normal;
+}
+
+/* ---- Stat sections ----------------------------------------------------- */
+
+:where(html.page-stats) .st-sections {
+  display: grid;
+  gap: 40px;
+}
+
+:where(html.page-stats) .st-stat {
+  --st-accent: var(--p3-cyan);
+  position: relative;
+  padding: 4px 0 0 20px;
+  border-left: 3px solid var(--st-accent);
+}
+
+:where(html.page-stats) .st-stat.is-charm {
+  --st-accent: var(--p3-pink);
+}
+
+:where(html.page-stats) .st-stat.is-courage {
+  --st-accent: var(--p3-gold);
+}
+
+/* Diamond cap on the accent rail, like the P3R menu cursor */
+
+:where(html.page-stats) .st-stat::before {
+  content: "";
+  position: absolute;
+  top: -6px;
+  left: -8px;
+  width: 13px;
+  height: 13px;
+  background: var(--st-accent);
+  transform: rotate(45deg);
+}
+
+:where(html.page-stats) .st-stat-head h2 {
+  position: relative;
+  display: inline-block;
+  margin: 0;
+  color: #fff;
+  font-family: var(--font-title);
+  font-size: clamp(30px, 3.6vw, 46px);
+  font-style: italic;
+  font-weight: normal;
+  letter-spacing: -.01em;
+  line-height: 1;
+  text-shadow: 3px 3px 0 var(--p3-blue);
+  text-transform: uppercase;
+}
+
+:where(html.page-stats) .st-stat-head h2::after {
+  content: "";
+  display: block;
+  width: 70%;
+  height: 3px;
+  margin-top: 8px;
+  background: linear-gradient(90deg, var(--st-accent), transparent);
+  transform: skewX(-30deg);
+  transform-origin: left;
+}
+
+:where(html.page-stats) .st-stat-head p {
+  margin: 10px 0 18px;
+  color: var(--p3-text-soft);
+  font-size: 14px;
+}
+
+/* ---- "Best ways" box --------------------------------------------------- */
+
+:where(html.page-stats) .st-best {
+  position: relative;
+  margin-bottom: 20px;
+  padding: 14px 18px 16px;
+  border-left: 3px solid var(--st-accent);
+  background: linear-gradient(90deg, rgba(1, 95, 204, .34), rgba(2, 14, 54, .55));
+  box-shadow: 5px 5px 0 rgba(2, 14, 54, .7);
+}
+
+:where(html.page-stats) .st-best h3,
+:where(html.page-stats) .st-subtitle {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin: 0 0 10px;
+  color: var(--st-accent);
+  font-family: var(--font-label);
+  font-size: 12px;
+  font-weight: normal;
+  letter-spacing: .14em;
+  text-transform: uppercase;
+}
+
+:where(html.page-stats) .st-best h3::before,
+:where(html.page-stats) .st-subtitle::before {
+  content: "";
+  width: 7px;
+  height: 7px;
+  background: currentColor;
+  transform: rotate(45deg);
+}
+
+:where(html.page-stats) .st-subtitle {
+  margin-top: 20px;
+}
+
+:where(html.page-stats) .st-best ol {
+  display: grid;
+  gap: 8px;
+  margin: 0;
+  padding-left: 24px;
+  color: var(--p3-text-soft);
+  font-size: 13px;
+  line-height: 1.5;
+}
+
+:where(html.page-stats) .st-best li::marker {
+  color: var(--st-accent);
+  font-family: var(--font-digit);
+}
+
+:where(html.page-stats) .st-best li strong {
+  color: #fff;
+  font-family: var(--font-label);
+  font-weight: normal;
+}
+
+:where(html.page-stats) .st-best li span {
+  display: block;
+  color: var(--p3-text-dim);
+}
+
+/* ---- Tables ------------------------------------------------------------ */
+
+:where(html.page-stats) .st-wrap {
+  flex: none;
+  min-height: 0;
+}
+
+:where(html.page-stats) .st-ranks {
+  min-width: 620px;
+}
+
+:where(html.page-stats) .st-ranks td:first-child {
+  min-width: 56px;
+  color: var(--st-accent);
+  font-family: var(--font-digit);
+  font-size: 15px;
+  text-align: center;
+  text-shadow: var(--p3-glow);
+}
+
+:where(html.page-stats) .st-ranks td:nth-child(2) {
+  color: #fff;
+  font-family: var(--font-title);
+  font-style: italic;
+  text-transform: uppercase;
+}
+
+:where(html.page-stats) .st-methods td:nth-child(4) {
+  min-width: 280px;
+}
+
+/* ---- Slanted tags ------------------------------------------------------ */
+
+:where(html.page-stats) .st-tag {
+  position: relative;
+  isolation: isolate;
+  display: inline-block;
+  margin: 5px 0 0 8px;
+  padding: 2px 8px;
+  color: var(--p3-cyan);
+  font-family: var(--font-label);
+  font-size: 9px;
+  letter-spacing: .12em;
+  text-transform: uppercase;
+  vertical-align: middle;
+}
+
+:where(html.page-stats) .st-tag::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  z-index: -1;
+  border: 1px solid currentColor;
+  background: rgba(2, 14, 54, .6);
+  transform: skewX(-14deg);
+}
+
+:where(html.page-stats) .st-tag.is-best {
+  color: var(--p3-navy);
+}
+
+:where(html.page-stats) .st-tag.is-best::before {
+  border-color: var(--st-accent);
+  background: var(--st-accent);
+}
+
+:where(html.page-stats) .st-disclaimer {
+  margin: 26px 0 0;
+  padding-left: 12px;
+  border-left: 2px solid var(--p3-line);
+  color: var(--p3-text-dim);
+  font-size: 12px;
+}
+
+@media (max-width: 760px) {
+  :where(html.page-stats) .st-stat {
+      padding-left: 13px;
+  }
+
+  :where(html.page-stats) .st-wrap {
+      max-height: none;
+  }
+
+}
+
+/* ==========================================================================
+   Home page: initial states of the menu elements (were inline style="" attributes
+   of index.html). The menu script then animates these elements as before.
+   ========================================================================== */
+
+html.home [data-style="s1"] { display: contents; }
+html.home [data-style="s2"] { z-index: 1; }
+html.home [data-style="s3"] { transform: translateX(-60px) translateY(55px) rotate(-25deg); }
+html.home [data-style="s4"] { transform: scale(1); }
+html.home [data-style="s5"] { display: none; }
+html.home [data-style="s6"] { z-index: 0; }
+html.home [data-style="s7"] { transform: translateX(0px) translateY(30px) rotate(-15deg); }
+html.home [data-style="s8"] { z-index: 5; }
+html.home [data-style="s9"] { transform: translateX(-50px) translateY(35px) rotate(-20deg); }
+html.home [data-style="s10"] { display: block; }
+html.home [data-style="s11"] { transform: scale(1.5); }
+html.home [data-style="s12"] { z-index: 2; }
+html.home [data-style="s13"] { transform: translateX(-80px) translateY(40px) rotate(-15deg); }
+html.home [data-style="s14"] { transform: translateX(0px) translateY(15px) rotate(0deg); }
+html.home [data-style="s15"] { transform: translateX(-40px) translateY(20px) rotate(-14deg); }
+html.home [data-style="s16"] { transform: translateX(-20px) translateY(20px) rotate(-8deg); }
+html.home [data-style="s17"] { transform: translateX(-60px) translateY(10px) rotate(-5deg); }
+html.home [data-style="s18"] { transform: translateX(0px) translateY(0px) rotate(8deg); }
+html.home [data-style="s19"] { left: -4.5rem; top: -18rem; font-size: 37vh; }
+html.home [data-style="s20"] { position: absolute; left: 0; top: 0; clip: rect(0 0 0 0); clip-path: inset(50%); overflow: hidden; white-space: nowrap; width: 1px; height: 1px; }
+
+/* ==========================================================================
+   Shared site navigation, footer, contact form and credits table.
+   Same P3R components as the rest of the wiki (slanted cyan accents,
+   Rodin labels, navy panels).
+   ========================================================================== */
+
+/* ---------- Main navigation (wiki pages) ---------- */
+
+:where(html.wiki) .site-nav {
+  margin: 0 0 18px;
+  padding: 0 0 12px;
+  border-bottom: 1px solid rgba(255, 255, 255, .16);
+}
+
+:where(html.wiki) .site-nav ul {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 4px 6px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+:where(html.wiki) .site-nav a {
+  position: relative;
+  isolation: isolate;
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 5px 12px;
+  color: var(--p3-sky);
+  font-family: var(--font-label);
+  font-size: 11px;
+  letter-spacing: .14em;
+  text-decoration: none;
+  text-transform: uppercase;
+}
+
+:where(html.wiki) .site-nav a::before {
+  position: absolute;
+  inset: 0;
+  z-index: -1;
+  background: transparent;
+  transform: skewX(-16deg);
+  transition: background .12s ease, box-shadow .12s ease;
+  content: "";
+}
+
+:where(html.wiki) .site-nav a:hover,
+:where(html.wiki) .site-nav a:focus-visible {
+  color: #fff;
+  outline: none;
+}
+
+:where(html.wiki) .site-nav a:hover::before,
+:where(html.wiki) .site-nav a:focus-visible::before {
+  background: rgba(1, 95, 204, .55);
+}
+
+/* active page: white slanted plate with the cyan drop shadow */
+:where(html.wiki) .site-nav a[aria-current="page"] {
+  color: var(--p3-navy);
+}
+
+:where(html.wiki) .site-nav a[aria-current="page"]::before {
+  background: #fff;
+  box-shadow: 3px 3px 0 var(--p3-cyan);
+}
+
+/* ---------- Site footer (wiki pages) ---------- */
+
+:where(html.wiki) .site-footer {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: flex-end;
+  gap: 4px 12px;
+  margin-top: 8px;
+  color: var(--p3-text-dim);
+  font-size: 11px;
+  line-height: 1.6;
+}
+
+/* on pages that have no page footer, the site footer takes its divider */
+:where(html.wiki) footer.site-footer:first-of-type {
+  margin-top: 18px;
+  padding-top: 14px;
+  border-top: 1px solid rgba(255, 255, 255, .25);
+}
+
+:where(html.wiki) .site-footer p {
+  margin: 0;
+}
+
+:where(html.wiki) .site-footer a {
+  color: var(--p3-sky);
+  font-family: var(--font-label);
+  text-decoration: none;
+}
+
+:where(html.wiki) .site-footer a:hover,
+:where(html.wiki) .site-footer a:focus-visible {
+  color: #fff;
+  text-decoration: underline;
+  text-decoration-color: var(--p3-cyan);
+  text-underline-offset: 3px;
+}
+
+/* ---------- Home page: title, authors, intro, navigation, footer ---------- */
+
+html.home .site-intro,
+html.home .site-footer {
+  position: fixed;
+  left: 22px;
+  z-index: 2;
+  max-width: 320px;
+  color: rgba(255, 255, 255, .82);
+  font-family: "NewRodin Pro", "Rodin Pro Medium", sans-serif;
+  text-shadow: 0 1px 6px #00000080, 0 -1px 6px #00000080, 1px 0 6px #00000080, -1px 0 6px #00000080;
+  transition: opacity .3s ease;
+}
+
+html.home .site-intro {
+  top: 18px;
+}
+
+html.home .site-footer {
+  bottom: 14px;
+  font-size: 11px;
+}
+
+/* the entry screen ("press any key") stays as it was: the intro shows after it */
+html.home:not(.menu-already-entered):has(main > div[class~="bg-bg/90"]) .site-intro,
+html.home:not(.menu-already-entered):has(main > div[class~="bg-bg/90"]) .site-footer {
+  opacity: 0;
+  visibility: hidden;
+}
+
+html.home .site-intro h1 {
+  margin: 0;
+  color: #fff;
+  font-family: "Rodin Pro Bold", "Rodin Pro", "Arial Black", sans-serif;
+  font-size: 18px;
+  font-style: italic;
+  letter-spacing: -.02em;
+}
+
+html.home .site-intro .site-authors {
+  margin: 2px 0 6px;
+  color: #7de6fd;
+  font-family: "Rodin Pro", "Rodin Pro Bold", sans-serif;
+  font-size: 10px;
+  letter-spacing: .14em;
+  text-transform: uppercase;
+}
+
+html.home .site-intro p {
+  margin: 0 0 8px;
+  font-size: 11px;
+  line-height: 1.5;
+}
+
+html.home .site-nav ul {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 2px 4px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+html.home .site-nav a,
+html.home .site-footer a {
+  color: #7de6fd;
+  font-family: "Rodin Pro", "Rodin Pro Bold", sans-serif;
+  text-decoration: none;
+}
+
+html.home .site-nav a {
+  display: inline-block;
+  padding: 2px 6px;
+  font-size: 10px;
+  letter-spacing: .12em;
+  text-transform: uppercase;
+}
+
+html.home .site-nav a[aria-current="page"] {
+  background: #fff;
+  box-shadow: 2px 2px 0 #16cffb;
+  color: #031f64;
+  text-shadow: none;
+}
+
+html.home .site-nav a:hover,
+html.home .site-nav a:focus-visible,
+html.home .site-footer a:hover,
+html.home .site-footer a:focus-visible {
+  color: #fff;
+  outline: none;
+  text-decoration: underline;
+  text-decoration-color: #16cffb;
+  text-underline-offset: 3px;
+}
+
+html.home .site-footer p {
+  margin: 0;
+}
+
+/* ---------- Contact form ---------- */
+
+:where(html.page-contact) .contact-form {
+  display: grid;
+  gap: 16px;
+  width: min(720px, 100%);
+}
+
+:where(html.page-contact) .contact-form .filter-field textarea {
+  width: 100%;
+  min-height: 160px;
+  padding: 12px 18px;
+  border: 0;
+  border-bottom: 2px solid var(--p3-cyan);
+  border-radius: 0;
+  background: rgba(2, 14, 54, .78);
+  color: #fff;
+  font-family: var(--font-body);
+  font-size: 15px;
+  letter-spacing: normal;
+  line-height: 1.5;
+  text-transform: none;
+  resize: vertical;
+  clip-path: polygon(10px 0, 100% 0, calc(100% - 10px) 100%, 0 100%);
+}
+
+:where(html.page-contact) .contact-form .filter-field textarea:focus {
+  border-bottom-color: #fff;
+  background: rgba(1, 95, 204, .55);
+  outline: none;
+}
+
+:where(html.page-contact) .contact-form .filter-field textarea::placeholder {
+  color: rgba(255, 255, 255, .45);
+}
+
+:where(html.page-contact) .contact-consent {
+  display: flex;
+  align-items: flex-start;
+  gap: 10px;
+  color: var(--p3-text-soft);
+  font-size: 13px;
+  line-height: 1.5;
+}
+
+:where(html.page-contact) .contact-consent input {
+  width: 16px;
+  height: 16px;
+  margin: 2px 0 0;
+  flex: none;
+  accent-color: var(--p3-cyan);
+}
+
+:where(html.page-contact) .contact-actions {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 14px;
+}
+
+:where(html.page-contact) .contact-status {
+  margin: 0;
+  color: var(--p3-sky);
+  font-family: var(--font-label);
+  font-size: 12px;
+  letter-spacing: .1em;
+  text-transform: uppercase;
+}
+
+:where(html.page-contact) .contact-note {
+  max-width: 720px;
+  margin: 22px 0 0;
+  color: var(--p3-text-dim);
+  font-size: 12px;
+  line-height: 1.6;
+}
+
+/* ---------- Credits: image credits table ---------- */
+
+:where(html.page-credits) .credits-table-wrap {
+  overflow: auto;
+  border-top: 2px solid var(--p3-cyan);
+  background: rgba(2, 14, 54, .45);
+}
+
+:where(html.page-credits) .credits-table {
+  min-width: 640px;
+}
+
+:where(html.page-credits) .credits-table td:first-child {
+  color: #fff;
+  font-family: var(--font-label);
+  white-space: nowrap;
+}
+
+:where(html.page-credits) .credits-table a {
+  color: var(--p3-sky);
+}
+
+:where(html.page-credits) .credits-table a:hover,
+:where(html.page-credits) .credits-table a:focus-visible {
+  color: #fff;
+}
+
+@media (max-width: 760px) {
+  :where(html.wiki) .site-nav a {
+    padding: 4px 9px;
+    font-size: 10px;
+  }
+
+  :where(html.wiki) .site-footer {
+    justify-content: flex-start;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  :where(html.wiki) .site-nav a::before,
+  html.home .site-intro,
+  html.home .site-footer {
+    transition: none;
+  }
+}

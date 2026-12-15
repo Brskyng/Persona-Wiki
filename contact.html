@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en" class="wiki items-layout page-contact">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#031f64">
+  <title>Contact | Wiki Persona</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="js/wiki-shell.js"></script>
+  <script src="js/contact-page.js" defer></script>
+</head>
+<body>
+  <video class="wallpaper-video" autoplay muted loop playsinline preload="auto" aria-hidden="true">
+    <source src="MakotoWallPaper.mp4" type="video/mp4">
+  </video>
+  <main class="items-main">
+    <section class="items-panel" aria-labelledby="contact-title">
+      <nav class="site-nav" aria-label="Main">
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="skills.html">Skills</a></li>
+          <li><a href="items.html">Items</a></li>
+          <li><a href="equipment.html">Equipment</a></li>
+          <li><a href="personas.html">Personas</a></li>
+          <li><a href="stats.html">Stats</a></li>
+          <li><a href="requests.html">Requests</a></li>
+          <li><a href="social-links.html">Social Links</a></li>
+          <li><a href="calendar.html">Calendar</a></li>
+          <li><a href="credits.html">Credits</a></li>
+          <li><a href="contact.html" aria-current="page">Contact</a></li>
+        </ul>
+      </nav>
+      <header class="items-header">
+        <div>
+          <p class="eyebrow">Wiki Persona / 10</p>
+          <h1 id="contact-title">Contact</h1>
+          <p class="items-description">A question, a mistake in the data or an idea for the wiki? Send us a message.</p>
+        </div>
+        <a class="back-link" href="index.html"><span aria-hidden="true">←</span> Back to home</a>
+      </header>
+
+      <form class="contact-form" id="contact-form" novalidate>
+        <label class="filter-field">
+          Name
+          <input id="contact-name" name="name" type="text" autocomplete="name" required>
+        </label>
+        <label class="filter-field">
+          Email
+          <input id="contact-email" name="email" type="email" autocomplete="email" required>
+        </label>
+        <label class="filter-field">
+          Message
+          <textarea id="contact-message" name="message" rows="6" required></textarea>
+        </label>
+        <label class="contact-consent">
+          <input id="contact-consent" name="consent" type="checkbox" required>
+          <span>I agree that my name and email are used only to answer this message.</span>
+        </label>
+        <div class="contact-actions">
+          <button class="reset-button" type="submit">Send</button>
+          <p class="contact-status" id="contact-status" role="status" aria-live="polite"></p>
+        </div>
+      </form>
+
+      <p class="contact-note">Privacy: this school project has no server. The form is checked in your browser only; nothing is sent, saved or shared, and no cookies are used.</p>
+
+      <footer class="site-footer">
+        <p>Wiki Persona — Brskyng &amp; Malefikosse · Class: [CLASS] · 2026 · <a href="index.html">Home</a></p>
+      </footer>
+    </section>
+  </main>
+</body>
+</html>

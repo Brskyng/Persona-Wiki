@@ -1,6 +1,6 @@
 (() => {
   const categoryHoverSound = new Audio(
-    new URL("./sfx/navigation.wav", document.currentScript.src).href,
+    new URL("../sfx/navigation.wav", document.currentScript.src).href,
   );
   categoryHoverSound.preload = "auto";
   categoryHoverSound.volume = 0.5;

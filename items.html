@@ -1,28 +1,42 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en" class="wiki items-layout">
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="theme-color" content="#031f64">
   <title>Items | Wiki Persona</title>
-  <link rel="stylesheet" href="wiki-page.css">
-  <script src="wiki-shell.js"></script>
-  <link rel="stylesheet" href="items-page.css">
-  <script src="items-page.js" defer></script>
+  <link rel="stylesheet" href="style.css">
+  <script src="js/wiki-shell.js"></script>
+  <script src="js/items-page.js" defer></script>
 </head>
 <body>
   <video class="wallpaper-video" autoplay muted loop playsinline preload="auto" aria-hidden="true">
-    <source src="../MakotoWallPaper.mp4" type="video/mp4">
+    <source src="MakotoWallPaper.mp4" type="video/mp4">
   </video>
   <main class="items-main">
     <section class="items-panel" aria-labelledby="items-title">
+      <nav class="site-nav" aria-label="Main">
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="skills.html">Skills</a></li>
+          <li><a href="items.html" aria-current="page">Items</a></li>
+          <li><a href="equipment.html">Equipment</a></li>
+          <li><a href="personas.html">Personas</a></li>
+          <li><a href="stats.html">Stats</a></li>
+          <li><a href="requests.html">Requests</a></li>
+          <li><a href="social-links.html">Social Links</a></li>
+          <li><a href="calendar.html">Calendar</a></li>
+          <li><a href="credits.html">Credits</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </nav>
       <header class="items-header">
         <div>
           <p class="eyebrow">Wiki Persona / 02</p>
           <h1 id="items-title">Items</h1>
           <p class="items-description">Every item of Persona 3 Reload: consumables, skill cards, materials, key items and equipment, with prices and locations.</p>
         </div>
-        <a class="back-link" href="../index.html"><span aria-hidden="true">←</span> Back to home</a>
+        <a class="back-link" href="index.html"><span aria-hidden="true">←</span> Back to home</a>
       </header>
 
       <div class="item-filter-group">
@@ -54,6 +68,9 @@
 
       <footer class="items-footer">
         <a href="https://megamitensei.fandom.com/wiki/List_of_Persona_3_Reload_Items" target="_blank" rel="noopener noreferrer">Data: Megami Tensei Wiki (Fandom, CC BY-SA)</a>
+      </footer>
+      <footer class="site-footer">
+        <p>Wiki Persona — Brskyng &amp; Malefikosse · Class: [CLASS] · 2026 · <a href="index.html">Home</a></p>
       </footer>
     </section>
   </main>

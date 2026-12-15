@@ -6,7 +6,7 @@
     throw new Error("Les éléments de la page Équipement sont introuvables.");
   }
 
-  const dataUrl = new URL("equipment-data.json", document.currentScript.src);
+  const dataUrl = new URL("../data/equipment-data.json", document.currentScript.src);
 
   function renderProfile(member) {
     const card = document.createElement("article");
@@ -14,7 +14,7 @@
 
     const image = document.createElement("img");
     image.className = "eq-profile-image";
-    image.src = new URL(member.image, dataUrl).href;
+    image.src = new URL(member.image, new URL("../images/", dataUrl)).href;
     image.alt = member.name;
     image.loading = "lazy";
     image.decoding = "async";

@@ -1,28 +1,41 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en" class="wiki items-layout page-credits">
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="theme-color" content="#031f64">
   <title>System | Wiki Persona</title>
-  <link rel="stylesheet" href="wiki-page.css">
-  <script src="wiki-shell.js"></script>
-  <link rel="stylesheet" href="items-page.css">
-  <link rel="stylesheet" href="settings-page.css">
+  <link rel="stylesheet" href="style.css">
+  <script src="js/wiki-shell.js"></script>
 </head>
 <body>
   <video class="wallpaper-video" autoplay muted loop playsinline preload="auto" aria-hidden="true">
-    <source src="../MakotoWallPaper.mp4" type="video/mp4">
+    <source src="MakotoWallPaper.mp4" type="video/mp4">
   </video>
   <main class="items-main">
     <section class="items-panel" aria-labelledby="sys-title">
+      <nav class="site-nav" aria-label="Main">
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="skills.html">Skills</a></li>
+          <li><a href="items.html">Items</a></li>
+          <li><a href="equipment.html">Equipment</a></li>
+          <li><a href="personas.html">Personas</a></li>
+          <li><a href="stats.html">Stats</a></li>
+          <li><a href="requests.html">Requests</a></li>
+          <li><a href="social-links.html">Social Links</a></li>
+          <li><a href="calendar.html">Calendar</a></li>
+          <li><a href="credits.html" aria-current="page">Credits</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </nav>
       <header class="items-header">
         <div>
           <p class="eyebrow">Wiki Persona / 09</p>
           <h1 id="sys-title">System</h1>
           <p class="items-description">Credits and sources: who made Wiki Persona, and where every piece of data, image and sound on the site comes from.</p>
         </div>
-        <a class="back-link" href="../index.html"><span aria-hidden="true">←</span> Back to home</a>
+        <a class="back-link" href="index.html"><span aria-hidden="true">←</span> Back to home</a>
       </header>
 
       <section class="sys-block" aria-labelledby="credits-title">
@@ -141,7 +154,28 @@
         </ul>
       </section>
 
+      <section class="sys-block" aria-labelledby="images-title">
+        <h2 id="images-title" class="sys-heading">Image credits</h2>
+        <div class="credits-table-wrap">
+          <table class="items-table credits-table">
+            <thead>
+              <tr><th scope="col">Folder</th><th scope="col">Content</th><th scope="col">Source</th><th scope="col">Rights</th></tr>
+            </thead>
+            <tbody>
+              <tr><td>images/persona-images</td><td>Persona portraits</td><td><a href="https://www.ibunroku.com/p5t/personas" target="_blank" rel="noopener noreferrer">ibunroku (P5T)</a>, <a href="https://www.ibunroku.com/p3r/personas" target="_blank" rel="noopener noreferrer">ibunroku (P3R)</a></td><td>© ATLUS / SEGA, non-commercial school use</td></tr>
+              <tr><td>images/character-images</td><td>Party member portraits</td><td><a href="https://megamitensei.fandom.com/wiki/List_of_Persona_3_Characters" target="_blank" rel="noopener noreferrer">Megami Tensei Wiki</a></td><td>© ATLUS / SEGA, non-commercial school use</td></tr>
+              <tr><td>images/</td><td>Transition art</td><td>Persona 3 Reload</td><td>© ATLUS / SEGA, non-commercial school use</td></tr>
+              <tr><td>Videos</td><td>Home and wiki backgrounds</td><td>Persona 3 Reload</td><td>© ATLUS / SEGA, non-commercial school use</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <p class="sys-note">The <em>autorisations/</em> folder lists the rights of every image. The contact form sends and stores no personal data, and the site uses no cookies or trackers.</p>
+      </section>
+
       <p class="sys-disclaimer">Persona, Persona 3 Reload, Persona 5 Tactica, Persona 5: The Phantom X and all related names, characters, artwork and music are trademarks and copyrights of ATLUS and SEGA. Wiki Persona is an unofficial, non-commercial fan project made for a school assignment. It is not affiliated with or endorsed by ATLUS or SEGA.</p>
+      <footer class="site-footer">
+        <p>Wiki Persona — Brskyng &amp; Malefikosse · Class: [CLASS] · 2026 · <a href="index.html">Home</a></p>
+      </footer>
     </section>
   </main>
 </body>

@@ -1,6 +1,7 @@
 (() => {
   const scriptUrl = document.currentScript.src;
-  const root = new URL(".", scriptUrl);
+  const root = new URL("../data/", scriptUrl);
+  const imageRoot = new URL("../images/", scriptUrl);
   const nameHeading = document.getElementById("persona-name");
   const status = document.getElementById("persona-detail-status");
   const content = document.getElementById("persona-detail-content");
@@ -54,7 +55,7 @@
     }
 
     const image = makeElement("img");
-    image.src = new URL(persona.portrait, root).href;
+    image.src = new URL(persona.portrait, imageRoot).href;
     image.alt = persona.name;
     image.loading = "eager";
     image.decoding = "async";

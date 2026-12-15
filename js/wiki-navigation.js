@@ -2,7 +2,7 @@
   // Les pages du wiki s'ouvrent dans un calque <iframe> au-dessus du menu :
   // index.html n'est jamais déchargé, donc la musique de fond continue sans coupure.
   const wikiRoot = document.currentScript?.dataset.wikiRoot || "";
-  const wikiBase = new URL(`${wikiRoot}wiki/`, document.baseURI);
+  const wikiBase = new URL(wikiRoot || "./", document.baseURI);
   const queryKey = "wiki";
   const allowedPage = /^[a-z0-9-]+\.html(\?[\w=&%.-]*)?$/i;
   const pages = new Map([
@@ -14,7 +14,7 @@
     ["View Requests", "requests.html"],
     ["View Social Links", "social-links.html"],
     ["View Calendar", "calendar.html"],
-    ["View Settings", "settings.html"],
+    ["View Settings", "credits.html"],
   ]);
 
   const homeTitle = document.title;
@@ -122,7 +122,29 @@
     openPage(page);
   });
 
-  // Messages envoyés par wiki/wiki-shell.js depuis la page affichée dans le calque.
+  // Menu de navigation commun (.site-nav) de l'accueil : même calque, musique continue.
+  document.addEventListener("click", (event) => {
+    if (event.defaultPrevented || event.button !== 0) return;
+    if (event.metaKey || event.ctrlKey || event.shiftKey || event.altKey) return;
+    if (!(event.target instanceof Element)) return;
+
+    const link = event.target.closest(".site-nav a[href], .site-footer a[href]");
+    if (!link || (link.target && link.target !== "_self")) return;
+
+    const page = link.getAttribute("href") || "";
+    if (page === "index.html" || page === "./") {
+      event.preventDefault();
+      goHome();
+      return;
+    }
+    if (!allowedPage.test(page)) return;
+
+    event.preventDefault();
+    lastOption = link;
+    openPage(page);
+  });
+
+  // Messages envoyés par js/wiki-shell.js depuis la page affichée dans le calque.
   window.addEventListener("message", (event) => {
     if (!frame || event.source !== frame.contentWindow) return;
 

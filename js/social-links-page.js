@@ -19,7 +19,7 @@
     throw new Error("Les éléments de la page Social Links sont introuvables.");
   }
 
-  const dataUrl = new URL("social-links-data.json", document.currentScript.src);
+  const dataUrl = new URL("../data/social-links-data.json", document.currentScript.src);
   const MONTHS = ["Jan", "Feb", "Mar", "Apr", "May", "Jun", "Jul", "Aug", "Sep", "Oct", "Nov", "Dec"];
 
   // The in-game year runs from April to the following March.

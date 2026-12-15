@@ -1,6 +1,6 @@
 (() => {
   // Les pages du wiki vivent dans le calque <iframe> d'index.html, qui garde la musique.
-  const homeUrl = new URL("../index.html", window.location.href);
+  const homeUrl = new URL("index.html", window.location.href);
   const pagePath = () => {
     const file = window.location.pathname.split("/").pop() || "";
     return `${file}${window.location.search}`;
