@@ -6,6 +6,8 @@
 ![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
 
+[![Architecture diagram](https://gitdiagram.com/diagram-badge.svg)](https://gitdiagram.com/brskyng/persona-wiki?utm_source=readme&utm_medium=badge)
+
 **Un wiki français dédié aux jeux, personnages et univers Persona.**
 
 </div>
@@ -108,6 +110,10 @@ Persona-Wiki/
 ├── background.mp4, MakotoWallPaper.mp4, color-your-night.mp3
 └── README.md
 ```
+
+## Architecture
+
+[![Architecture diagram of brskyng/persona-wiki](https://gitdiagram.com/brskyng/persona-wiki/diagram.png)](https://gitdiagram.com/brskyng/persona-wiki?utm_source=readme&utm_medium=picture)
 
 ## Credits
 
