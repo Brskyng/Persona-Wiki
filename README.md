@@ -126,6 +126,11 @@ Persona-Wiki/
 
 La liste complète est aussi visible sur le wiki, dans la rubrique **Credits** (`credits.html`).
 
+## Outils utilisés
+
+- Claude Sonnet 5.5 : récupération des données et des assets des sites mentionnés dans les crédits.
+- Copilot : application du CSS sur toutes les pages.
+
 ---
 
 <div align="center">
