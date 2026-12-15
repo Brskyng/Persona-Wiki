@@ -38,7 +38,7 @@
         <a class="back-link" href="index.html"><span aria-hidden="true">←</span> Back to home</a>
       </header>
 
-      <form class="skill-filters" role="search" onsubmit="return false">
+      <form class="skill-filters" role="search">
         <label class="filter-field search-field" for="skill-search">
           <span>Search skills</span>
           <input id="skill-search" type="search" autocomplete="off" placeholder="Name, effect, Persona...">
@@ -47,18 +47,40 @@
           <span>Element</span>
           <select id="element-filter">
             <option value="">All elements</option>
+            <option>Ailment</option>
+            <option>Almighty</option>
+            <option>Dark</option>
+            <option>Electric</option>
+            <option>Fire</option>
+            <option>Ice</option>
+            <option>Light</option>
+            <option>Passive</option>
+            <option>Pierce</option>
+            <option>Recovery</option>
+            <option>Slash</option>
+            <option>Special</option>
+            <option>Strike</option>
+            <option>Support</option>
+            <option>Wind</option>
           </select>
         </label>
         <label class="filter-field" for="target-filter">
           <span>Target</span>
           <select id="target-filter">
             <option value="">All targets</option>
+            <option>1 ally</option>
+            <option>1 foe</option>
+            <option>All allies</option>
+            <option>All foes</option>
+            <option>Party</option>
+            <option>Self</option>
+            <option>Universal</option>
           </select>
         </label>
         <button class="reset-button" id="reset-filters" type="button">Reset</button>
       </form>
 
-      <p class="skills-status" id="skills-status" role="status" aria-live="polite">Loading skills...</p>
+      <p class="skills-status" id="skills-status" role="status" aria-live="polite">385 of 385 skills</p>
 
       <div class="skills-table-wrap">
         <table class="skills-table">
@@ -74,7 +96,3858 @@
               <th scope="col"><button type="button" data-sort="skillCard">Skill card</button></th>
             </tr>
           </thead>
-          <tbody id="skills-rows"></tbody>
+          <tbody id="skills-rows">
+            <tr data-order="39">
+              <td><span class="element-tag element-fir">Fire</span></td>
+              <td>Agi</td>
+              <td>3 SP</td>
+              <td>√40 pwr</td>
+              <td>1 foe</td>
+              <td>2</td>
+              <td>Orpheus Hermes (4) Nekomata Ara Mitama (7) Lilim Chimera (10) Berith Jack-o'-Lantern</td>
+              <td>Sword 2</td>
+            </tr>
+            <tr data-order="43">
+              <td><span class="element-tag element-fir">Fire</span></td>
+              <td>Agidyne</td>
+              <td>12 SP</td>
+              <td>√220 pwr</td>
+              <td>1 foe</td>
+              <td>6</td>
+              <td>Hermes (64) Black Frost (38) Hecate (44) Okuninushi (47) Rangda (51) Decarabia (55) Suzaku (57) Mada Uriel (58) Surt Seth Loki Asura</td>
+              <td>Sword 10</td>
+            </tr>
+            <tr data-order="41">
+              <td><span class="element-tag element-fir">Fire</span></td>
+              <td>Agilao</td>
+              <td>6 SP</td>
+              <td>√100 pwr</td>
+              <td>1 foe</td>
+              <td>4</td>
+              <td>Hermes (29) Jack-o'-Lantern (21) Carmen Hua Po (20) Sandman (22) Mithras (25) Lamia Orthrus Sati Flauros</td>
+              <td>Sword 6</td>
+            </tr>
+            <tr data-order="311">
+              <td><span class="element-tag element-pas">Passive</span></td>
+              <td>Ailment Boost</td>
+              <td>Auto</td>
+              <td>Ailments affliction rate x1.25</td>
+              <td>Self</td>
+              <td>6</td>
+              <td>Penthesilea (63) Nidhoggr (51) Magatsu-Izanagi (52) Pazuzu (61) Abaddon (78)</td>
+              <td>Sword 5</td>
+            </tr>
+            <tr data-order="373">
+              <td><span class="element-tag element-pas">Passive</span></td>
+              <td>Ailment Burst</td>
+              <td>Auto</td>
+              <td>Ally crit rate against foes with ailments +7%</td>
+              <td>Self</td>
+              <td>99</td>
+              <td>Penthesilea (P1)</td>
+              <td>—</td>
+            </tr>
+            <tr data-order="374">
+              <td><span class="element-tag element-pas">Passive</span></td>
+              <td>Ailment Surge</td>
+              <td>Auto</td>
+              <td>Ally crit rate against foes with ailments +15%</td>
+              <td>Self</td>
+              <td>99</td>
+              <td>Penthesilea (P2)</td>
+              <td>—</td>
+            </tr>
+            <tr data-order="24">
+              <td><span class="element-tag element-str">Strike</span></td>
+              <td>Akasha Arts</td>
+              <td>22% HP</td>
+              <td>√300 pwr, 1-2 hits, 88% acc, 12% crit</td>
+              <td>All foes</td>
+              <td>8</td>
+              <td>Palladion (72) Castor (66) Loki A (64) Melchizedek (73) Qitian Dasheng (72) Vishnu Sandalphon Asura Chi You (88)</td>
+              <td>Sword Q</td>
+            </tr>
+            <tr data-order="347">
+              <td><span class="element-tag element-pas">Passive</span></td>
+              <td>Ali Dance</td>
+              <td>Auto</td>
+              <td>Incoming hit rate x0.5</td>
+              <td>Self</td>
+              <td>8</td>
+              <td>Vanadis (64) Vishnu (82) Shiva (88)</td>
+              <td>—</td>
+            </tr>
+            <tr data-order="351">
+              <td><span class="element-tag element-pas">Passive</span></td>
+              <td>Almighty Amp</td>
+              <td>Auto</td>
+              <td>Almighty dmg dealt x1.5</td>
+              <td>Self</td>
+              <td>8</td>
+              <td>—</td>
+              <td>Skill Mutation</td>
+            </tr>
+            <tr data-order="317">
+              <td><span class="element-tag element-pas">Passive</span></td>
+              <td>Almighty Boost</td>
+              <td>Auto</td>
+              <td>Almighty dmg dealt x1.25</td>
+              <td>Self</td>
+              <td>6</td>
+              <td>Helel (95) Satanael (95)</td>
+              <td>—</td>
+            </tr>
+            <tr data-order="146">
+              <td><span class="element-tag element-rec">Recovery</span></td>
+              <td>Amrita Drop</td>
+              <td>14 SP</td>
+              <td>Patra + Baisudi</td>
+              <td>1 ally</td>
+              <td>5</td>
+              <td>Io (46) Milady Seiryu (41) Parvati (49)</td>
+              <td>Sword 6</td>
+            </tr>
+            <tr data-order="149">
+              <td><span class="element-tag element-rec">Recovery</span></td>
+              <td>Amrita Shower</td>
+              <td>25 SP</td>
+              <td>Patra + Baisudi</td>
+              <td>All allies</td>
+              <td>6</td>
+              <td>Io (62) Kaguya (38) Hariti (52) Astarte (56) Jatayu (59) Mada (62) Kikuri-Hime (62) Garuda (65) Horus (71) Lakshmi</td>
+              <td>Sword Q</td>
+            </tr>
+            <tr data-order="329">
+              <td><span class="element-tag element-pas">Passive</span></td>
+              <td>Angelic Grace</td>
+              <td>Auto</td>
+              <td>Fire, Ice, Wind, Elec, Light, Dark evasion x1.15</td>
+              <td>Self</td>
+              <td>7</td>
+              <td>Uriel (60) Raphael (64) Michael Sandalphon (81)</td>
+              <td>Sword J</td>
+            </tr>
+            <tr data-order="257">
+              <td><span class="element-tag element-pas">Passive</span></td>
+              <td>Anti-Electric Master</td>
+              <td>Auto</td>
+              <td>Begins battle with Resist Elec for 3 turns</td>
+              <td>Self</td>
+              <td>4</td>
+              <td>Oni (33) Mercurius (47)</td>
+              <td>Sword 6</td>
+            </tr>
+            <tr data-order="255">
+              <td><span class="element-tag element-pas">Passive</span></td>
+              <td>Anti-Fire Master</td>
+              <td>Auto</td>
+              <td>Begins battle with Resist Fire for 3 turns</td>
+              <td>Self</td>
+              <td>4</td>
+              <td>Sati (33)</td>
+              <td>Sword 6</td>
+            </tr>
+            <tr data-order="256">
+              <td><span class="element-tag element-pas">Passive</span></td>
+              <td>Anti-Ice Master</td>
+              <td>Auto</td>
+              <td>Begins battle with Resist Ice for 3 turns</td>
+              <td>Self</td>
+              <td>4</td>
+              <td>Genbu (33)</td>
+              <td>Sword 6</td>
+            </tr>
+            <tr data-order="258">
+              <td><span class="element-tag element-pas">Passive</span></td>
+              <td>Anti-Wind Master</td>
+              <td>Auto</td>
+              <td>Begins battle with Resist Wind for 3 turns</td>
+              <td>Self</td>
+              <td>4</td>
+              <td>Sarasvati (34)</td>
+              <td>Sword 6</td>
+            </tr>
+            <tr data-order="284">
+              <td><span class="element-tag element-pas">Passive</span></td>
+              <td>Apt Pupil</td>
+              <td>Auto</td>
+              <td>Crit rate x2</td>
+              <td>Self</td>
+              <td>5</td>
+              <td>Archangel (15) Flauros (35) Chernobog Qitian Dasheng Futsunushi</td>
+              <td>Sword 6</td>
+            </tr>
+            <tr data-order="122">
+              <td><span class="element-tag element-alm">Almighty</span></td>
+              <td>Armageddon</td>
+              <td>Gauge</td>
+              <td>9999 dmg dealt, reduces user's HP and SP to 1</td>
+              <td>All foes</td>
+              <td>99</td>
+              <td>Satan (T1) Helel (T1)</td>
+              <td>—</td>
+            </tr>
+            <tr data-order="349">
+              <td><span class="element-tag element-pas">Passive</span></td>
+              <td>Arms Master</td>
+              <td>Auto</td>
+              <td>HP costs x0.5</td>
+              <td>Self</td>
+              <td>8</td>
+              <td>Masakado (84) Chi You (91)</td>
+              <td>Sword K</td>
+            </tr>
+            <tr data-order="28">
+              <td><span class="element-tag element-pie">Pierce</span></td>
+              <td>Arrow Rain</td>
+              <td>16% HP</td>
+              <td>√27 pwr, 1-4 hits, 85% acc</td>
+              <td>All foes</td>
+              <td>3</td>
+              <td>High Pixie Power Palladion White Rider</td>
+              <td>Sword 4</td>
+            </tr>
+            <tr data-order="18">
+              <td><span class="element-tag element-str">Strike</span></td>
+              <td>Assault Dive</td>
+              <td>11% HP</td>
+              <td>√120 pwr, 88% acc, 13% crit</td>
+              <td>1 foe</td>
+              <td>3</td>
+              <td>Hermes (18) Berith (18) Zouchouten (16) Neko Shogun Captain Kidd Shiisaa Legion</td>
+              <td>Sword 6</td>
+            </tr>
+            <tr data-order="383">
+              <td><span class="element-tag element-pas">Passive</span></td>
+              <td>Auto Bolster</td>
+              <td>Auto</td>
+              <td>Begins battle with Tarukaja + Rakukaja</td>
+              <td>Self</td>
+              <td>99</td>
+              <td>Castor (P1)</td>
+              <td>—</td>
+            </tr>
+            <tr data-order="384">
+              <td><span class="element-tag element-pas">Passive</span></td>
+              <td>Auto Heat Riser</td>
+              <td>Auto</td>
+              <td>Begins battle with Tarukaja + Rakukaja + Sukukaja</td>
+              <td>Self</td>
+              <td>99</td>
+              <td>Castor (P2)</td>
+              <td>—</td>
+            </tr>
+            <tr data-order="313">
+              <td><span class="element-tag element-pas">Passive</span></td>
+              <td>Auto Maraku</td>
+              <td>Auto</td>
+              <td>Begins battle with Marakukaja</td>
+              <td>Self</td>
+              <td>6</td>
+              <td>Hecatoncheires (53) Anat (54) Raphael (61) Cybele (69) Arahabaki (71) Ananta</td>
+              <td>Sword J</td>
+            </tr>
+            <tr data-order="314">
+              <td><span class="element-tag element-pas">Passive</span></td>
+              <td>Auto Masuku</td>
+              <td>Auto</td>
+              <td>Begins battle with Masukukaja</td>
+              <td>Self</td>
+              <td>6</td>
+              <td>Siegfried (55) Barong (67) Horus Scathach (76)</td>
+              <td>Sword J</td>
+            </tr>
+            <tr data-order="382">
+              <td><span class="element-tag element-pas">Passive</span></td>
+              <td>Auto Masukunda</td>
+              <td>Auto</td>
+              <td>Begins battle with Masukunda</td>
+              <td>Self</td>
+              <td>99</td>
+              <td>Cerberus (P2)</td>
+              <td>—</td>
+            </tr>
+            <tr data-order="312">
+              <td><span class="element-tag element-pas">Passive</span></td>
+              <td>Auto Mataru</td>
+              <td>Auto</td>
+              <td>Begins battle with Matarukaja</td>
+              <td>Self</td>
+              <td>6</td>
+              <td>Seiten Taisei A (46) Atavaka (75) Scathach (81) Susano-o (78)</td>
+              <td>Sword J</td>
+            </tr>
+            <tr data-order="235">
+              <td><span class="element-tag element-pas">Passive</span></td>
+              <td>Auto Rakukaja</td>
+              <td>Auto</td>
+              <td>Begins battle with Rakukaja</td>
+              <td>Self</td>
+              <td>3</td>
+              <td>Omoikane (12) Unicorn (15) Take-Minakata Genbu</td>
+              <td>Sword 7</td>
+            </tr>
+            <tr data-order="237">
+              <td><span class="element-tag element-pas">Passive</span></td>
+              <td>Auto Rebellion</td>
+              <td>Auto</td>
+              <td>Begins battle with Rebellion</td>
+              <td>Self</td>
+              <td>3</td>
+              <td>Seiten Taisei A (41) Siegfried</td>
+              <td>Sword 7</td>
+            </tr>
+            <tr data-order="236">
+              <td><span class="element-tag element-pas">Passive</span></td>
+              <td>Auto Sukukaja</td>
+              <td>Auto</td>
+              <td>Begins battle with Sukukaja</td>
+              <td>Self</td>
+              <td>3</td>
+              <td>Valkyrie (12) Gurulu (16) Matador (23) Jikokuten Flauros</td>
+              <td>Sword 7</td>
+            </tr>
+            <tr data-order="381">
+              <td><span class="element-tag element-pas">Passive</span></td>
+              <td>Auto Sukunda</td>
+              <td>Auto</td>
+              <td>Begins battle with Sukunda</td>
+              <td>Self</td>
+              <td>99</td>
+              <td>Cerberus (P1)</td>
+              <td>—</td>
+            </tr>
+            <tr data-order="234">
+              <td><span class="element-tag element-pas">Passive</span></td>
+              <td>Auto Tarukaja</td>
+              <td>Auto</td>
+              <td>Begins battle with Tarukaja</td>
+              <td>Self</td>
+              <td>3</td>
+              <td>Chimera (14) Zouchouten (15) Take-Mikazuchi (26) Setanta Dakini (39) Seiten Taisei A Magatsu-Izanagi Koumokuten (54) Surt</td>
+              <td>Sword 7</td>
+            </tr>
+            <tr data-order="138">
+              <td><span class="element-tag element-rec">Recovery</span></td>
+              <td>Baisudi</td>
+              <td>4 SP</td>
+              <td>Removes Freeze, Shock, Poison, Down, Dizzy</td>
+              <td>1 ally</td>
+              <td>2</td>
+              <td>Apsaras (3) Silky (7) Archangel Nigi Mitama Hua Po Sati (30)</td>
+              <td>Sword 1</td>
+            </tr>
+            <tr data-order="16">
+              <td><span class="element-tag element-str">Strike</span></td>
+              <td>Bash</td>
+              <td>7% HP</td>
+              <td>√50 pwr, 8% crit</td>
+              <td>1 foe</td>
+              <td>1</td>
+              <td>Orpheus (4) Hermes (6) Ara Mitama Forneus Slime Zouchouten Oni</td>
+              <td>Sword 1</td>
+            </tr>
+            <tr data-order="183">
+              <td><span class="element-tag element-sup">Support</span></td>
+              <td>Best Friends</td>
+              <td>Gauge</td>
+              <td>Charge + Concentrate</td>
+              <td>1 ally</td>
+              <td>99</td>
+              <td>Forneus (T1) Decarabia (T1)</td>
+              <td>—</td>
+            </tr>
+            <tr data-order="126">
+              <td><span class="element-tag element-ail">Ailment</span></td>
+              <td>Bewilder</td>
+              <td>5 SP</td>
+              <td>70% Distress</td>
+              <td>1 foe</td>
+              <td>1</td>
+              <td>Silky Chimera Naga</td>
+              <td>Sword 3</td>
+            </tr>
+            <tr data-order="116">
+              <td><span class="element-tag element-alm">Almighty</span></td>
+              <td>Black Viper</td>
+              <td>70 SP</td>
+              <td>√1000 pwr</td>
+              <td>1 foe</td>
+              <td>99</td>
+              <td>Satan (89)</td>
+              <td>—</td>
+            </tr>
+            <tr data-order="123">
+              <td><span class="element-tag element-alm">Almighty</span></td>
+              <td>Blade of Execution</td>
+              <td>Gauge</td>
+              <td>√350 pwr, Debilitate</td>
+              <td>1 foe</td>
+              <td>99</td>
+              <td>Penthesilea (T2)</td>
+              <td>—</td>
+            </tr>
+            <tr data-order="6">
+              <td><span class="element-tag element-sla">Slash</span></td>
+              <td>Blade of Fury</td>
+              <td>17% HP</td>
+              <td>√42 pwr, 2-4 hits, 80% acc, 10% crit</td>
+              <td>All foes</td>
+              <td>6</td>
+              <td>Hermes (40) Matador (28) Goemon (31) Yakshini (33) Hanuman Castor Ose Izanagi (48)</td>
+              <td>Sword 8</td>
+            </tr>
+            <tr data-order="48">
+              <td><span class="element-tag element-fir">Fire</span></td>
+              <td>Blaze of Life</td>
+              <td>Gauge</td>
+              <td>√450 pwr, Diarahan to self, ignores resistances</td>
+              <td>1 foe</td>
+              <td>99</td>
+              <td>Hermes (T2)</td>
+              <td>—</td>
+            </tr>
+            <tr data-order="47">
+              <td><span class="element-tag element-fir">Fire</span></td>
+              <td>Blazing Hell</td>
+              <td>44 SP</td>
+              <td>√500 pwr</td>
+              <td>All foes</td>
+              <td>99</td>
+              <td>Hecate</td>
+              <td>—</td>
+            </tr>
+            <tr data-order="25">
+              <td><span class="element-tag element-str">Strike</span></td>
+              <td>Bleeding Fury</td>
+              <td>Gauge</td>
+              <td>√280 pwr, 30% crit, ignores resistances</td>
+              <td>1 foe</td>
+              <td>99</td>
+              <td>Castor (T1)</td>
+              <td>—</td>
+            </tr>
+            <tr data-order="58">
+              <td><span class="element-tag element-ice">Ice</span></td>
+              <td>Blizzard Edge</td>
+              <td>Gauge</td>
+              <td>√180 pwr, 80% Freeze, ignores resistances</td>
+              <td>1 foe</td>
+              <td>99</td>
+              <td>Penthesilea (T1)</td>
+              <td>—</td>
+            </tr>
+            <tr data-order="180">
+              <td><span class="element-tag element-sup">Support</span></td>
+              <td>Bloody Charge</td>
+              <td>40% HP</td>
+              <td>Next phys attack x2.3 dmg and crit up</td>
+              <td>1 ally</td>
+              <td>6</td>
+              <td>Castor Hell Biker (66) Futsunushi</td>
+              <td>—</td>
+            </tr>
+            <tr data-order="9">
+              <td><span class="element-tag element-sla">Slash</span></td>
+              <td>Brave Blade</td>
+              <td>20% HP</td>
+              <td>√650 pwr, 20% crit</td>
+              <td>1 foe</td>
+              <td>8</td>
+              <td>Hermes (71) Castor (55) Siegfried (59) Chernobog (61) Vanadis (62) Kali (64) Atavaka Futsunushi (78) Susano-o Thanatos (82) Lucifer</td>
+              <td>Sword Q</td>
+            </tr>
+            <tr data-order="372">
+              <td><span class="element-tag element-pas">Passive</span></td>
+              <td>Buff Amp</td>
+              <td>Auto</td>
+              <td>-kaja effects on self x1.3</td>
+              <td>Self</td>
+              <td>99</td>
+              <td>Polydeuces (P2)</td>
+              <td>—</td>
+            </tr>
+            <tr data-order="371">
+              <td><span class="element-tag element-pas">Passive</span></td>
+              <td>Buff Boost</td>
+              <td>Auto</td>
+              <td>-kaja effects on self x1.1</td>
+              <td>Self</td>
+              <td>99</td>
+              <td>Polydeuces (P1)</td>
+              <td>—</td>
+            </tr>
+            <tr data-order="49">
+              <td><span class="element-tag element-ice">Ice</span></td>
+              <td>Bufu</td>
+              <td>4 SP</td>
+              <td>√40 pwr, 15% Freeze</td>
+              <td>1 foe</td>
+              <td>2</td>
+              <td>Apsaras Silky Forneus Jack Frost Valkyrie Fortuna Penthesilea Mitra</td>
+              <td>Sword 2</td>
+            </tr>
+            <tr data-order="53">
+              <td><span class="element-tag element-ice">Ice</span></td>
+              <td>Bufudyne</td>
+              <td>14 SP</td>
+              <td>√220 pwr, 15% Freeze</td>
+              <td>1 foe</td>
+              <td>6</td>
+              <td>Penthesilea (51) Black Frost (40) Seiryu (43) Quetzalcoatl (48) Kamu Susano-o (48) Parvati (53) Titania Kikuri-Hime Loki Lakshmi Vishnu</td>
+              <td>Sword 10</td>
+            </tr>
+            <tr data-order="51">
+              <td><span class="element-tag element-ice">Ice</span></td>
+              <td>Bufula</td>
+              <td>8 SP</td>
+              <td>√100 pwr, 15% Freeze</td>
+              <td>1 foe</td>
+              <td>4</td>
+              <td>High Pixie (22) Penthesilea (21) Yamata-no-Orochi Goemon Sarasvati King Frost Black Frost Ganga (43) Quetzalcoatl</td>
+              <td>Sword 6</td>
+            </tr>
+            <tr data-order="152">
+              <td><span class="element-tag element-rec">Recovery</span></td>
+              <td>Cadenza</td>
+              <td>Gauge</td>
+              <td>50% HP restore + Sukukaja</td>
+              <td>All allies</td>
+              <td>99</td>
+              <td>Orpheus (T1) Apsaras (T1)</td>
+              <td>—</td>
+            </tr>
+            <tr data-order="178">
+              <td><span class="element-tag element-sup">Support</span></td>
+              <td>Charge</td>
+              <td>30 SP</td>
+              <td>Dmg dealt by next phys attack x2.3</td>
+              <td>1 ally</td>
+              <td>6</td>
+              <td>Setanta (31) Cu Chulainn (41) Seiten Taisei A (43) Ganesha (54) Siegfried Kali (66) Mara (78) Susano-o Chi You (89)</td>
+              <td>Sword Q</td>
+            </tr>
+            <tr data-order="206">
+              <td><span class="element-tag element-pas">Passive</span></td>
+              <td>Charm Boost</td>
+              <td>Auto</td>
+              <td>Charm affliction rate x1.5</td>
+              <td>Self</td>
+              <td>2</td>
+              <td>Mokoi (21) Carmen (22) Narcissus Yakshini (35)</td>
+              <td>—</td>
+            </tr>
+            <tr data-order="179">
+              <td><span class="element-tag element-sup">Support</span></td>
+              <td>Concentrate</td>
+              <td>30 SP</td>
+              <td>Dmg dealt by next magic attack x2.3</td>
+              <td>1 ally</td>
+              <td>6</td>
+              <td>Penthesilea (55) Thoth (45) Hecate (46) Titania (53) Kohryu (73) Odin (78) Saturnus Vishnu (80) Beelzebub (85) Satan (84)</td>
+              <td>Sword Q</td>
+            </tr>
+            <tr data-order="208">
+              <td><span class="element-tag element-pas">Passive</span></td>
+              <td>Confuse Boost</td>
+              <td>Auto</td>
+              <td>Confuse affliction rate x1.5</td>
+              <td>Self</td>
+              <td>2</td>
+              <td>Sandman (24) Legion (30) Ganga Naga Raja (46)</td>
+              <td>—</td>
+            </tr>
+            <tr data-order="118">
+              <td><span class="element-tag element-alm">Almighty</span></td>
+              <td>Cosmic Flare</td>
+              <td>40 SP</td>
+              <td>√550 pwr</td>
+              <td>All foes</td>
+              <td>99</td>
+              <td>Anat</td>
+              <td>—</td>
+            </tr>
+            <tr data-order="203">
+              <td><span class="element-tag element-pas">Passive</span></td>
+              <td>Counter</td>
+              <td>Auto</td>
+              <td>10% chance to repel phys dmg taken</td>
+              <td>Self</td>
+              <td>2</td>
+              <td>Hermes (16) Rakshasa (18) Mitra (23) Orthrus (28) Oni</td>
+              <td>Sword 3</td>
+            </tr>
+            <tr data-order="248">
+              <td><span class="element-tag element-pas">Passive</span></td>
+              <td>Counterstrike</td>
+              <td>Auto</td>
+              <td>15% chance to repel phys dmg taken</td>
+              <td>Self</td>
+              <td>4</td>
+              <td>Hermes (33) Goemon (29) Oni (34) Thunderbird (36) Dakini Vasuki (42) Castor (41) Rangda</td>
+              <td>Sword 6</td>
+            </tr>
+            <tr data-order="254">
+              <td><span class="element-tag element-pas">Passive</span></td>
+              <td>Crit Rate Amp</td>
+              <td>Auto</td>
+              <td>Crit rate +15%, overwrites Crit Rate Boost</td>
+              <td>Self</td>
+              <td>4</td>
+              <td>Siegfried (57) Bishamonten (62) Masakado (83)</td>
+              <td>—</td>
+            </tr>
+            <tr data-order="238">
+              <td><span class="element-tag element-pas">Passive</span></td>
+              <td>Crit Rate Boost</td>
+              <td>Auto</td>
+              <td>Crit rate +5%</td>
+              <td>Self</td>
+              <td>3</td>
+              <td>Zouchouten Jikokuten Flauros (34)</td>
+              <td>—</td>
+            </tr>
+            <tr data-order="370">
+              <td><span class="element-tag element-pas">Passive</span></td>
+              <td>Critical Amp</td>
+              <td>Auto</td>
+              <td>Crit rate +10%, crit dmg dealt x1.4</td>
+              <td>Self</td>
+              <td>99</td>
+              <td>Hermes (P2)</td>
+              <td>—</td>
+            </tr>
+            <tr data-order="369">
+              <td><span class="element-tag element-pas">Passive</span></td>
+              <td>Critical Boost</td>
+              <td>Auto</td>
+              <td>Crit rate +5%, crit dmg dealt x1.2</td>
+              <td>Self</td>
+              <td>99</td>
+              <td>Hermes (P1)</td>
+              <td>—</td>
+            </tr>
+            <tr data-order="13">
+              <td><span class="element-tag element-sla">Slash</span></td>
+              <td>Cross Slash</td>
+              <td>18% HP</td>
+              <td>√150 pwr, 2 hits, 13% crit</td>
+              <td>1 foe</td>
+              <td>99</td>
+              <td>Izanagi</td>
+              <td>—</td>
+            </tr>
+            <tr data-order="30">
+              <td><span class="element-tag element-pie">Pierce</span></td>
+              <td>Cruel Attack</td>
+              <td>13% HP</td>
+              <td>√200 pwr, dmg dealt x1.5 on Downed foes</td>
+              <td>1 foe</td>
+              <td>5</td>
+              <td>Yamata-no-Orochi (30) Palladion (30) Eligor (32) Girimekhala Naga Raja</td>
+              <td>Sword 10</td>
+            </tr>
+            <tr data-order="77">
+              <td><span class="element-tag element-win">Wind</span></td>
+              <td>Cyclone Arrow</td>
+              <td>Gauge</td>
+              <td>√220 pwr, ignores resistances</td>
+              <td>1 foe</td>
+              <td>99</td>
+              <td>Io (T1)</td>
+              <td>—</td>
+            </tr>
+            <tr data-order="310">
+              <td><span class="element-tag element-pas">Passive</span></td>
+              <td>Dark Amp</td>
+              <td>Auto</td>
+              <td>Dark dmg dealt x1.5</td>
+              <td>Self</td>
+              <td>6</td>
+              <td>Cerberus (73) Thanatos (79) Beelzebub (87)</td>
+              <td>Sword Q</td>
+            </tr>
+            <tr data-order="233">
+              <td><span class="element-tag element-pas">Passive</span></td>
+              <td>Dark Boost</td>
+              <td>Auto</td>
+              <td>Dark dmg dealt x1.25</td>
+              <td>Self</td>
+              <td>3</td>
+              <td>Baphomet (34) Black Frost (39)</td>
+              <td>Sword 5</td>
+            </tr>
+            <tr data-order="364">
+              <td><span class="element-tag element-pas">Passive</span></td>
+              <td>Dark Driver</td>
+              <td>Auto</td>
+              <td>Dark dmg dealt x1.75</td>
+              <td>Self</td>
+              <td>99</td>
+              <td>Arsene</td>
+              <td>—</td>
+            </tr>
+            <tr data-order="8">
+              <td><span class="element-tag element-sla">Slash</span></td>
+              <td>Deathbound</td>
+              <td>19% HP</td>
+              <td>√350 pwr, 85% acc, 17% crit</td>
+              <td>All foes</td>
+              <td>7</td>
+              <td>Hermes (54) Yakshini (37) Castor (46) Seiten Taisei A Ose (42) Okuninushi Mishaguji Ganesha Siegfried Surt Kali Abaddon</td>
+              <td>Sword J</td>
+            </tr>
+            <tr data-order="182">
+              <td><span class="element-tag element-sup">Support</span></td>
+              <td>Debilitate</td>
+              <td>36 SP</td>
+              <td>Tarunda + Rakunda + Sukunda</td>
+              <td>1 foe</td>
+              <td>8</td>
+              <td>Cerberus (77) Castor (59) Trumpeter (65) Loki A (61) Mother Harlot (82) Masakado (81) Satan (86) Lucifer</td>
+              <td>—</td>
+            </tr>
+            <tr data-order="163">
+              <td><span class="element-tag element-sup">Support</span></td>
+              <td>Dekaja</td>
+              <td>10 SP</td>
+              <td>Removes -kaja effects</td>
+              <td>All foes</td>
+              <td>3</td>
+              <td>Pisaca (16) Take-Minakata Nemesis Cu Chulainn Shiki-Ouji Raphael</td>
+              <td>Sword 8</td>
+            </tr>
+            <tr data-order="164">
+              <td><span class="element-tag element-sup">Support</span></td>
+              <td>Dekunda</td>
+              <td>10 SP</td>
+              <td>Removes -kunda effects</td>
+              <td>All allies</td>
+              <td>3</td>
+              <td>Matador (26) Palladion Johanna (30) Genbu Saki Mitama (38) Samael (42) Atropos Kumbhanda (62) Ananta</td>
+              <td>Sword 8</td>
+            </tr>
+            <tr data-order="102">
+              <td><span class="element-tag element-dar">Dark</span></td>
+              <td>Demonic Decree</td>
+              <td>38 SP</td>
+              <td>Reduces current HP by 50%</td>
+              <td>1 foe</td>
+              <td>8</td>
+              <td>Lilith (70) Beelzebub (82)</td>
+              <td>Sword J</td>
+            </tr>
+            <tr data-order="136">
+              <td><span class="element-tag element-rec">Recovery</span></td>
+              <td>Dia</td>
+              <td>3 SP</td>
+              <td>√50 pwr, HP restore</td>
+              <td>1 ally</td>
+              <td>2</td>
+              <td>Orpheus (3) Io Pixie Silky (6) Omoikane Unicorn Polydeuces</td>
+              <td>Sword 1</td>
+            </tr>
+            <tr data-order="55">
+              <td><span class="element-tag element-ice">Ice</span></td>
+              <td>Diamond Dust</td>
+              <td>46 SP</td>
+              <td>√600 pwr, 60% Freeze</td>
+              <td>1 foe</td>
+              <td>8</td>
+              <td>Penthesilea (73) Gabriel (68) Skadi (69) Mother Harlot (83) Satan Alilat (87) Lucifer (94)</td>
+              <td>—</td>
+            </tr>
+            <tr data-order="147">
+              <td><span class="element-tag element-rec">Recovery</span></td>
+              <td>Diarahan</td>
+              <td>20 SP</td>
+              <td>100% HP restore</td>
+              <td>1 ally</td>
+              <td>6</td>
+              <td>Io (53) Polydeuces (58) Palladion (56) Kaguya (39) Hariti (50) Anat Suzaku Daisoujou Gabriel Cybele Lakshmi</td>
+              <td>Sword 10</td>
+            </tr>
+            <tr data-order="141">
+              <td><span class="element-tag element-rec">Recovery</span></td>
+              <td>Diarama</td>
+              <td>8 SP</td>
+              <td>√150 pwr, HP restore</td>
+              <td>1 ally</td>
+              <td>4</td>
+              <td>Io (21) Polydeuces (24) Carmen (21) Leanan Sidhe Mitra (24) Yatagarasu (26) Palladion (33) Johanna Sarasvati Saki Mitama Thoth Ganga (44) Parvati</td>
+              <td>Sword 6</td>
+            </tr>
+            <tr data-order="103">
+              <td><span class="element-tag element-dar">Dark</span></td>
+              <td>Die For Me!</td>
+              <td>40 SP</td>
+              <td>70% Instakill</td>
+              <td>All foes</td>
+              <td>99</td>
+              <td>Alice (69)</td>
+              <td>—</td>
+            </tr>
+            <tr data-order="207">
+              <td><span class="element-tag element-pas">Passive</span></td>
+              <td>Distress Boost</td>
+              <td>Auto</td>
+              <td>Distress affliction rate x1.5</td>
+              <td>Self</td>
+              <td>2</td>
+              <td>Naga (18) Mothman (33)</td>
+              <td>—</td>
+            </tr>
+            <tr data-order="286">
+              <td><span class="element-tag element-pas">Passive</span></td>
+              <td>Divine Grace</td>
+              <td>Auto</td>
+              <td>HP restore skill pwr x1.5</td>
+              <td>Self</td>
+              <td>5</td>
+              <td>Zorro (25) Kaguya Saki Mitama (41) Parvati (52) Houou (71)</td>
+              <td>Sword 7</td>
+            </tr>
+            <tr data-order="155">
+              <td><span class="element-tag element-rec">Recovery</span></td>
+              <td>Divine Intervention</td>
+              <td>Gauge</td>
+              <td>Samarecarm + Diarahan + Tetrakarn + Makarakarn</td>
+              <td>All allies</td>
+              <td>99</td>
+              <td>Nemesis (T2)</td>
+              <td>—</td>
+            </tr>
+            <tr data-order="88">
+              <td><span class="element-tag element-lig">Light</span></td>
+              <td>Divine Judgment</td>
+              <td>38 SP</td>
+              <td>Reduces current HP by 50%</td>
+              <td>1 foe</td>
+              <td>8</td>
+              <td>Gabriel (64) Michael Sandalphon Metatron</td>
+              <td>Sword J</td>
+            </tr>
+            <tr data-order="91">
+              <td><span class="element-tag element-lig">Light</span></td>
+              <td>Divine Retribution</td>
+              <td>Gauge</td>
+              <td>√230 pwr, ignores resistances</td>
+              <td>1 foe</td>
+              <td>99</td>
+              <td>Nemesis (T1)</td>
+              <td>—</td>
+            </tr>
+            <tr data-order="204">
+              <td><span class="element-tag element-pas">Passive</span></td>
+              <td>Dizzy Boost</td>
+              <td>Auto</td>
+              <td>Dizzy affliction rate x1.25</td>
+              <td>Self</td>
+              <td>2</td>
+              <td>Oni (36)</td>
+              <td>—</td>
+            </tr>
+            <tr data-order="202">
+              <td><span class="element-tag element-pas">Passive</span></td>
+              <td>Dodge Dark</td>
+              <td>Auto</td>
+              <td>Dark evasion x1.15</td>
+              <td>Self</td>
+              <td>2</td>
+              <td>Power (29)</td>
+              <td>Sword 4</td>
+            </tr>
+            <tr data-order="200">
+              <td><span class="element-tag element-pas">Passive</span></td>
+              <td>Dodge Elec</td>
+              <td>Auto</td>
+              <td>Elec evasion x1.15</td>
+              <td>Self</td>
+              <td>2</td>
+              <td>Principality (19) Mitra (27) Sarasvati (33)</td>
+              <td>Sword 4</td>
+            </tr>
+            <tr data-order="197">
+              <td><span class="element-tag element-pas">Passive</span></td>
+              <td>Dodge Fire</td>
+              <td>Auto</td>
+              <td>Fire evasion x1.15</td>
+              <td>Self</td>
+              <td>2</td>
+              <td>Berith (16) Matador (25) Shiisaa (27) Baphomet</td>
+              <td>Sword 4</td>
+            </tr>
+            <tr data-order="198">
+              <td><span class="element-tag element-pas">Passive</span></td>
+              <td>Dodge Ice</td>
+              <td>Auto</td>
+              <td>Ice evasion x1.15</td>
+              <td>Self</td>
+              <td>2</td>
+              <td>Forneus (12) Jack-o'-Lantern (19)</td>
+              <td>Sword 4</td>
+            </tr>
+            <tr data-order="201">
+              <td><span class="element-tag element-pas">Passive</span></td>
+              <td>Dodge Light</td>
+              <td>Auto</td>
+              <td>Light evasion x1.15</td>
+              <td>Self</td>
+              <td>2</td>
+              <td>Belphegor</td>
+              <td>Sword 4</td>
+            </tr>
+            <tr data-order="196">
+              <td><span class="element-tag element-pas">Passive</span></td>
+              <td>Dodge Pierce</td>
+              <td>Auto</td>
+              <td>Pierce evasion x1.15</td>
+              <td>Self</td>
+              <td>2</td>
+              <td>Matador Queen Medb (31) Kurama Tengu</td>
+              <td>Sword 4</td>
+            </tr>
+            <tr data-order="194">
+              <td><span class="element-tag element-pas">Passive</span></td>
+              <td>Dodge Slash</td>
+              <td>Auto</td>
+              <td>Slash evasion x1.15</td>
+              <td>Self</td>
+              <td>2</td>
+              <td>Valkyrie Rakshasa Narcissus (28)</td>
+              <td>Sword 4</td>
+            </tr>
+            <tr data-order="195">
+              <td><span class="element-tag element-pas">Passive</span></td>
+              <td>Dodge Strike</td>
+              <td>Auto</td>
+              <td>Strike evasion x1.15</td>
+              <td>Self</td>
+              <td>2</td>
+              <td>Take-Minakata (24) Queen Medb (30)</td>
+              <td>Sword 4</td>
+            </tr>
+            <tr data-order="199">
+              <td><span class="element-tag element-pas">Passive</span></td>
+              <td>Dodge Wind</td>
+              <td>Auto</td>
+              <td>Wind evasion x1.15</td>
+              <td>Self</td>
+              <td>2</td>
+              <td>Fortuna (17) High Pixie (25)</td>
+              <td>Sword 4</td>
+            </tr>
+            <tr data-order="260">
+              <td><span class="element-tag element-pas">Passive</span></td>
+              <td>Drain Ability</td>
+              <td>Auto</td>
+              <td>Life Drain + Spirit Drain dmg dealt x2</td>
+              <td>Self</td>
+              <td>4</td>
+              <td>Incubus (42) Succubus (48)</td>
+              <td>Sword 3</td>
+            </tr>
+            <tr data-order="344">
+              <td><span class="element-tag element-pas">Passive</span></td>
+              <td>Drain Dark</td>
+              <td>Auto</td>
+              <td>Drains Dark dmg taken</td>
+              <td>Self</td>
+              <td>8</td>
+              <td>Sandalphon (87)</td>
+              <td>—</td>
+            </tr>
+            <tr data-order="342">
+              <td><span class="element-tag element-pas">Passive</span></td>
+              <td>Drain Elec</td>
+              <td>Auto</td>
+              <td>Drains Elec dmg taken</td>
+              <td>Self</td>
+              <td>8</td>
+              <td>Barong (69)</td>
+              <td>Sword K</td>
+            </tr>
+            <tr data-order="339">
+              <td><span class="element-tag element-pas">Passive</span></td>
+              <td>Drain Fire</td>
+              <td>Auto</td>
+              <td>Drains Fire dmg taken</td>
+              <td>Self</td>
+              <td>8</td>
+              <td>Hecate (48) Skadi (75)</td>
+              <td>Sword K</td>
+            </tr>
+            <tr data-order="340">
+              <td><span class="element-tag element-pas">Passive</span></td>
+              <td>Drain Ice</td>
+              <td>Auto</td>
+              <td>Drains Ice dmg taken</td>
+              <td>Self</td>
+              <td>8</td>
+              <td>Abaddon (83)</td>
+              <td>Sword K</td>
+            </tr>
+            <tr data-order="343">
+              <td><span class="element-tag element-pas">Passive</span></td>
+              <td>Drain Light</td>
+              <td>Auto</td>
+              <td>Drains Light dmg taken</td>
+              <td>Self</td>
+              <td>8</td>
+              <td>Mara (82)</td>
+              <td>—</td>
+            </tr>
+            <tr data-order="338">
+              <td><span class="element-tag element-pas">Passive</span></td>
+              <td>Drain Pierce</td>
+              <td>Auto</td>
+              <td>Drains Pierce dmg taken</td>
+              <td>Self</td>
+              <td>8</td>
+              <td>Michael (77)</td>
+              <td>—</td>
+            </tr>
+            <tr data-order="336">
+              <td><span class="element-tag element-pas">Passive</span></td>
+              <td>Drain Slash</td>
+              <td>Auto</td>
+              <td>Drains Slash dmg taken</td>
+              <td>Self</td>
+              <td>8</td>
+              <td>Ananta (80)</td>
+              <td>—</td>
+            </tr>
+            <tr data-order="337">
+              <td><span class="element-tag element-pas">Passive</span></td>
+              <td>Drain Strike</td>
+              <td>Auto</td>
+              <td>Drains Strike dmg taken</td>
+              <td>Self</td>
+              <td>8</td>
+              <td>Chi You (93)</td>
+              <td>—</td>
+            </tr>
+            <tr data-order="341">
+              <td><span class="element-tag element-pas">Passive</span></td>
+              <td>Drain Wind</td>
+              <td>Auto</td>
+              <td>Drains Wind dmg taken</td>
+              <td>Self</td>
+              <td>8</td>
+              <td>Lilith (72)</td>
+              <td>Sword K</td>
+            </tr>
+            <tr data-order="132">
+              <td><span class="element-tag element-ail">Ailment</span></td>
+              <td>Eerie Sound</td>
+              <td>10 SP</td>
+              <td>50% Distress</td>
+              <td>All foes</td>
+              <td>3</td>
+              <td>Naga (21) Penthesilea (24) Orthrus (31) Mothman Kaiwan Barong (65)</td>
+              <td>Sword 8</td>
+            </tr>
+            <tr data-order="96">
+              <td><span class="element-tag element-dar">Dark</span></td>
+              <td>Eiga</td>
+              <td>8 SP</td>
+              <td>√140 pwr</td>
+              <td>1 foe</td>
+              <td>4</td>
+              <td>Arsene Pale Rider (25) Baphomet Cerberus Incubus Robin Hood</td>
+              <td>Sword 6</td>
+            </tr>
+            <tr data-order="99">
+              <td><span class="element-tag element-dar">Dark</span></td>
+              <td>Eigaon</td>
+              <td>15 SP</td>
+              <td>√350 pwr</td>
+              <td>1 foe</td>
+              <td>6</td>
+              <td>Cerberus (46) Robin Hood (42) Succubus (51) Nebiros Chernobog (57) Pazuzu Loki A Hell Biker Baal Zebul</td>
+              <td>Sword 10</td>
+            </tr>
+            <tr data-order="92">
+              <td><span class="element-tag element-dar">Dark</span></td>
+              <td>Eiha</td>
+              <td>4 SP</td>
+              <td>√60 pwr</td>
+              <td>1 foe</td>
+              <td>2</td>
+              <td>Onmoraki (10) Gurulu Pisaca</td>
+              <td>Sword 2</td>
+            </tr>
+            <tr data-order="308">
+              <td><span class="element-tag element-pas">Passive</span></td>
+              <td>Elec Amp</td>
+              <td>Auto</td>
+              <td>Elec dmg dealt x1.5</td>
+              <td>Self</td>
+              <td>6</td>
+              <td>Polydeuces (75) Thor (68) Odin (76)</td>
+              <td>Sword Q</td>
+            </tr>
+            <tr data-order="231">
+              <td><span class="element-tag element-pas">Passive</span></td>
+              <td>Elec Boost</td>
+              <td>Auto</td>
+              <td>Elec dmg dealt x1.25</td>
+              <td>Self</td>
+              <td>3</td>
+              <td>Polydeuces (32) Take-Minakata (25) Mothman (34) Barong</td>
+              <td>Sword 5</td>
+            </tr>
+            <tr data-order="168">
+              <td><span class="element-tag element-sup">Support</span></td>
+              <td>Elec Break</td>
+              <td>12 SP</td>
+              <td>Removes Elec resistance for 3 turns</td>
+              <td>All foes</td>
+              <td>3</td>
+              <td>Polydeuces (35) Take-Mikazuchi Naga Raja (45) Barong</td>
+              <td>Sword 4</td>
+            </tr>
+            <tr data-order="361">
+              <td><span class="element-tag element-pas">Passive</span></td>
+              <td>Elec Driver</td>
+              <td>Auto</td>
+              <td>Elec dmg dealt x1.75</td>
+              <td>Self</td>
+              <td>99</td>
+              <td>Captain Kidd</td>
+              <td>—</td>
+            </tr>
+            <tr data-order="68">
+              <td><span class="element-tag element-ele">Electric</span></td>
+              <td>Electric Onslaught</td>
+              <td>Gauge</td>
+              <td>√200 pwr, 80% Shock, ignores resistances</td>
+              <td>1 foe</td>
+              <td>99</td>
+              <td>Polydeuces (T2)</td>
+              <td>—</td>
+            </tr>
+            <tr data-order="315">
+              <td><span class="element-tag element-pas">Passive</span></td>
+              <td>Endure</td>
+              <td>Auto</td>
+              <td>Survive with 1 HP after a mortal blow once per battle</td>
+              <td>Self</td>
+              <td>6</td>
+              <td>Hanuman (41) Castor Hecatoncheires (48) Ganesha (55) Mada Attis (75)</td>
+              <td>Sword 9</td>
+            </tr>
+            <tr data-order="288">
+              <td><span class="element-tag element-pas">Passive</span></td>
+              <td>Endure Dark</td>
+              <td>Auto</td>
+              <td>100% chance to endure Dark instakill</td>
+              <td>Self</td>
+              <td>5</td>
+              <td>Jikokuten (35) Ganga (46)</td>
+              <td>—</td>
+            </tr>
+            <tr data-order="287">
+              <td><span class="element-tag element-pas">Passive</span></td>
+              <td>Endure Light</td>
+              <td>Auto</td>
+              <td>100% chance to endure Light instakill</td>
+              <td>Self</td>
+              <td>5</td>
+              <td>Baphomet (36) Belphegor (57) Alice (72)</td>
+              <td>—</td>
+            </tr>
+            <tr data-order="346">
+              <td><span class="element-tag element-pas">Passive</span></td>
+              <td>Enduring Soul</td>
+              <td>Auto</td>
+              <td>Survive with 100% HP after a mortal blow once per battle</td>
+              <td>Self</td>
+              <td>8</td>
+              <td>Palladion (68) Koumokuten (57) Anat (59) Byakko (69) Hell Biker (71) Attis (79) Thanatos (80) Shiva Messiah (92)</td>
+              <td>Sword K</td>
+            </tr>
+            <tr data-order="187">
+              <td><span class="element-tag element-spe">Special</span></td>
+              <td>Escape Route</td>
+              <td>24 SP</td>
+              <td>Return to the entrance of Tartarus.</td>
+              <td>Party</td>
+              <td>99</td>
+              <td>Lucia (51)</td>
+              <td>—</td>
+            </tr>
+            <tr data-order="280">
+              <td><span class="element-tag element-pas">Passive</span></td>
+              <td>Evade Dark</td>
+              <td>Auto</td>
+              <td>Dark evasion x1.4</td>
+              <td>Self</td>
+              <td>5</td>
+              <td>White Rider (51) Horus (73) Yurlungur (77)</td>
+              <td>Sword 7</td>
+            </tr>
+            <tr data-order="278">
+              <td><span class="element-tag element-pas">Passive</span></td>
+              <td>Evade Elec</td>
+              <td>Auto</td>
+              <td>Elec evasion x1.4</td>
+              <td>Self</td>
+              <td>5</td>
+              <td>Lachesis (49) Yurlungur</td>
+              <td>Sword 7</td>
+            </tr>
+            <tr data-order="275">
+              <td><span class="element-tag element-pas">Passive</span></td>
+              <td>Evade Fire</td>
+              <td>Auto</td>
+              <td>Fire evasion x1.4</td>
+              <td>Self</td>
+              <td>5</td>
+              <td>Okuninushi (49) Byakko (66) Yurlungur</td>
+              <td>Sword 7</td>
+            </tr>
+            <tr data-order="276">
+              <td><span class="element-tag element-pas">Passive</span></td>
+              <td>Evade Ice</td>
+              <td>Auto</td>
+              <td>Ice evasion x1.4</td>
+              <td>Self</td>
+              <td>5</td>
+              <td>Polydeuces (62) Sati (35) Rangda (56)</td>
+              <td>Sword 7</td>
+            </tr>
+            <tr data-order="279">
+              <td><span class="element-tag element-pas">Passive</span></td>
+              <td>Evade Light</td>
+              <td>Auto</td>
+              <td>Light evasion x1.4</td>
+              <td>Self</td>
+              <td>5</td>
+              <td>Succubus (53) Loki A (62) Hell Biker (70)</td>
+              <td>Sword 7</td>
+            </tr>
+            <tr data-order="274">
+              <td><span class="element-tag element-pas">Passive</span></td>
+              <td>Evade Pierce</td>
+              <td>Auto</td>
+              <td>Pierce evasion x1.4</td>
+              <td>Self</td>
+              <td>5</td>
+              <td>Kaiwan (47) Jatayu (58)</td>
+              <td>Sword 7</td>
+            </tr>
+            <tr data-order="272">
+              <td><span class="element-tag element-pas">Passive</span></td>
+              <td>Evade Slash</td>
+              <td>Auto</td>
+              <td>Slash evasion x1.4</td>
+              <td>Self</td>
+              <td>5</td>
+              <td>Hanuman (40) Izanagi (50) Ananta (74)</td>
+              <td>Sword 7</td>
+            </tr>
+            <tr data-order="273">
+              <td><span class="element-tag element-pas">Passive</span></td>
+              <td>Evade Strike</td>
+              <td>Auto</td>
+              <td>Strike evasion x1.4</td>
+              <td>Self</td>
+              <td>5</td>
+              <td>Hecatoncheires Qitian Dasheng (73)</td>
+              <td>Sword 7</td>
+            </tr>
+            <tr data-order="277">
+              <td><span class="element-tag element-pas">Passive</span></td>
+              <td>Evade Wind</td>
+              <td>Auto</td>
+              <td>Wind evasion x1.4</td>
+              <td>Self</td>
+              <td>5</td>
+              <td>Flauros (38) Shiki-Ouji (49) Gabriel (65)</td>
+              <td>Sword 7</td>
+            </tr>
+            <tr data-order="134">
+              <td><span class="element-tag element-ail">Ailment</span></td>
+              <td>Evil Smile</td>
+              <td>10 SP</td>
+              <td>45% Fear</td>
+              <td>All foes</td>
+              <td>3</td>
+              <td>Mokoi (23) Arsene (24) Kaiwan (44) Nebiros (54) Mot Abaddon Beelzebub</td>
+              <td>Sword 8</td>
+            </tr>
+            <tr data-order="128">
+              <td><span class="element-tag element-ail">Ailment</span></td>
+              <td>Evil Touch</td>
+              <td>5 SP</td>
+              <td>60% Fear</td>
+              <td>1 foe</td>
+              <td>1</td>
+              <td>Onmoraki Slime Mokoi Incubus Nebiros</td>
+              <td>Sword 3</td>
+            </tr>
+            <tr data-order="289">
+              <td><span class="element-tag element-pas">Passive</span></td>
+              <td>Fast Heal</td>
+              <td>Auto</td>
+              <td>Ailment recovery time x0.5</td>
+              <td>Self</td>
+              <td>5</td>
+              <td>Palladion (37) Milady (37) Black Frost (42) Cu Chulainn (42) Decarabia (56) Suzaku (59)</td>
+              <td>Sword 6</td>
+            </tr>
+            <tr data-order="3">
+              <td><span class="element-tag element-sla">Slash</span></td>
+              <td>Fatal End</td>
+              <td>10% HP</td>
+              <td>√110 pwr, 35% Fear</td>
+              <td>1 foe</td>
+              <td>4</td>
+              <td>Valkyrie (15) Tam Lin (15) Rakshasa (16) Penthesilea (27) Arsene Pale Rider Take-Mikazuchi Orthrus Yakshini Hanuman (38) Castor</td>
+              <td>Sword 6</td>
+            </tr>
+            <tr data-order="209">
+              <td><span class="element-tag element-pas">Passive</span></td>
+              <td>Fear Boost</td>
+              <td>Auto</td>
+              <td>Fear affliction rate x1.5</td>
+              <td>Self</td>
+              <td>2</td>
+              <td>Mokoi (19) Nebiros (55)</td>
+              <td>—</td>
+            </tr>
+            <tr data-order="305">
+              <td><span class="element-tag element-pas">Passive</span></td>
+              <td>Fire Amp</td>
+              <td>Auto</td>
+              <td>Fire dmg dealt x1.5</td>
+              <td>Self</td>
+              <td>6</td>
+              <td>Cerberus (70) Suzaku (61) Surt (66) Saturnus (77)</td>
+              <td>Sword Q</td>
+            </tr>
+            <tr data-order="228">
+              <td><span class="element-tag element-pas">Passive</span></td>
+              <td>Fire Boost</td>
+              <td>Auto</td>
+              <td>Fire dmg dealt x1.25</td>
+              <td>Self</td>
+              <td>3</td>
+              <td>Hua Po (23) Baphomet (31)</td>
+              <td>Sword 5</td>
+            </tr>
+            <tr data-order="165">
+              <td><span class="element-tag element-sup">Support</span></td>
+              <td>Fire Break</td>
+              <td>12 SP</td>
+              <td>Removes Fire resistance for 3 turns</td>
+              <td>All foes</td>
+              <td>3</td>
+              <td>Hermes (36) Slime (15) Okuninushi (46) Seth (64)</td>
+              <td>Sword 4</td>
+            </tr>
+            <tr data-order="359">
+              <td><span class="element-tag element-pas">Passive</span></td>
+              <td>Fire Driver</td>
+              <td>Auto</td>
+              <td>Fire dmg dealt x1.75</td>
+              <td>Self</td>
+              <td>99</td>
+              <td>Carmen</td>
+              <td>—</td>
+            </tr>
+            <tr data-order="348">
+              <td><span class="element-tag element-pas">Passive</span></td>
+              <td>Firm Stance</td>
+              <td>Auto</td>
+              <td>Dmg taken x0.5 but cannot dodge</td>
+              <td>Self</td>
+              <td>8</td>
+              <td>Castor (70) Atavaka (79) Asura (91)</td>
+              <td>—</td>
+            </tr>
+            <tr data-order="106">
+              <td><span class="element-tag element-alm">Almighty</span></td>
+              <td>Foul Breath</td>
+              <td>8 SP</td>
+              <td>Raises ailment susceptibility for 3 turns</td>
+              <td>1 foe</td>
+              <td>2</td>
+              <td>Inugami Pisaca (17)</td>
+              <td>Sword 3</td>
+            </tr>
+            <tr data-order="211">
+              <td><span class="element-tag element-pas">Passive</span></td>
+              <td>Freeze Boost</td>
+              <td>Auto</td>
+              <td>Freeze affliction rate x1.5</td>
+              <td>Self</td>
+              <td>2</td>
+              <td>Jack Frost (12) Penthesilea (47) King Frost Titania (51) Byakko Scathach (77)</td>
+              <td>—</td>
+            </tr>
+            <tr data-order="186">
+              <td><span class="element-tag element-spe">Special</span></td>
+              <td>Full Analysis</td>
+              <td>35 SP</td>
+              <td>Fully reveal the affinities of 1 foe.</td>
+              <td>1 foe</td>
+              <td>99</td>
+              <td>Lucia</td>
+              <td>—</td>
+            </tr>
+            <tr data-order="69">
+              <td><span class="element-tag element-win">Wind</span></td>
+              <td>Garu</td>
+              <td>3 SP</td>
+              <td>√40 pwr</td>
+              <td>1 foe</td>
+              <td>2</td>
+              <td>Io Angel Onmoraki Nigi Mitama Fortuna</td>
+              <td>Sword 2</td>
+            </tr>
+            <tr data-order="73">
+              <td><span class="element-tag element-win">Wind</span></td>
+              <td>Garudyne</td>
+              <td>12 SP</td>
+              <td>√220 pwr</td>
+              <td>1 foe</td>
+              <td>6</td>
+              <td>Io (50) Mercurius (45) Quetzalcoatl Kurama Tengu (49) Ganesha Jatayu Atropos (59) Kumbhanda Seth Garuda Cybele Loki</td>
+              <td>Sword 10</td>
+            </tr>
+            <tr data-order="71">
+              <td><span class="element-tag element-win">Wind</span></td>
+              <td>Garula</td>
+              <td>6 SP</td>
+              <td>√100 pwr</td>
+              <td>1 foe</td>
+              <td>4</td>
+              <td>Io (24) Sandman Zorro (23) Kushi Mitama Clotho</td>
+              <td>Sword 6</td>
+            </tr>
+            <tr data-order="4">
+              <td><span class="element-tag element-sla">Slash</span></td>
+              <td>Getsu-ei</td>
+              <td>13% HP</td>
+              <td>√180 pwr, 15% crit, dmg dealt x1.75 during Full Moon</td>
+              <td>1 foe</td>
+              <td>5</td>
+              <td>Rakshasa (20) Take-Mikazuchi (27) Goemon Jikokuten (31) Cerberus (39) Hanuman Dakini (40) Okuninushi</td>
+              <td>Sword 6</td>
+            </tr>
+            <tr data-order="113">
+              <td><span class="element-tag element-alm">Almighty</span></td>
+              <td>Ghastly Wail</td>
+              <td>28 SP</td>
+              <td>100% instakill when Fear</td>
+              <td>All foes</td>
+              <td>7</td>
+              <td>Samael (46) Magatsu-Izanagi Nebiros Mot (59) Thanatos</td>
+              <td>Sword 10</td>
+            </tr>
+            <tr data-order="21">
+              <td><span class="element-tag element-str">Strike</span></td>
+              <td>Gigantic Fist</td>
+              <td>14% HP</td>
+              <td>√380 pwr, 85% acc, 15% crit</td>
+              <td>1 foe</td>
+              <td>6</td>
+              <td>Hermes (47) Polydeuces (39) Johanna (33) Seiten Taisei A (44) Ganesha (52) Koumokuten (53) Mada Thor Melchizedek</td>
+              <td>Sword 10</td>
+            </tr>
+            <tr data-order="23">
+              <td><span class="element-tag element-str">Strike</span></td>
+              <td>God's Hand</td>
+              <td>25% HP</td>
+              <td>√800 pwr, 88% acc, 13% crit</td>
+              <td>1 foe</td>
+              <td>8</td>
+              <td>Polydeuces (72) Castor (63) Thor (71) Melchizedek (71) Atavaka (74) Shiva (86) Asura (90) Metatron Messiah</td>
+              <td>Sword Q</td>
+            </tr>
+            <tr data-order="213">
+              <td><span class="element-tag element-pas">Passive</span></td>
+              <td>Growth 1</td>
+              <td>Auto</td>
+              <td>25% exp gained when not active</td>
+              <td>Self</td>
+              <td>2</td>
+              <td>Onmoraki (11) Gurulu Narcissus (27) Yatagarasu</td>
+              <td>Sword 3</td>
+            </tr>
+            <tr data-order="251">
+              <td><span class="element-tag element-pas">Passive</span></td>
+              <td>Growth 2</td>
+              <td>Auto</td>
+              <td>50% exp gained when not active</td>
+              <td>Self</td>
+              <td>4</td>
+              <td>Anubis (44)</td>
+              <td>Sword 6</td>
+            </tr>
+            <tr data-order="316">
+              <td><span class="element-tag element-pas">Passive</span></td>
+              <td>Growth 3</td>
+              <td>Auto</td>
+              <td>100% exp gained when not active</td>
+              <td>Self</td>
+              <td>6</td>
+              <td>Quetzalcoatl Jatayu Daisoujou Horus Ananta (77)</td>
+              <td>Sword 9</td>
+            </tr>
+            <tr data-order="15">
+              <td><span class="element-tag element-sla">Slash</span></td>
+              <td>Hack n' Blast</td>
+              <td>Gauge</td>
+              <td>√250 pwr, 20% crit, ignores resistances</td>
+              <td>1 foe</td>
+              <td>99</td>
+              <td>Hermes (T1)</td>
+              <td>—</td>
+            </tr>
+            <tr data-order="79">
+              <td><span class="element-tag element-lig">Light</span></td>
+              <td>Hama</td>
+              <td>6 SP</td>
+              <td>30% Instakill</td>
+              <td>1 foe</td>
+              <td>3</td>
+              <td>Unicorn (12) Principality Mithras (26) Power</td>
+              <td>Sword 3</td>
+            </tr>
+            <tr data-order="249">
+              <td><span class="element-tag element-pas">Passive</span></td>
+              <td>Hama Boost</td>
+              <td>Auto</td>
+              <td>Light instakill affliction rate x1.5</td>
+              <td>Self</td>
+              <td>4</td>
+              <td>Vasuki (40) Dominion (43) Throne (55) Daisoujou (63) Melchizedek (69)</td>
+              <td>Sword 4</td>
+            </tr>
+            <tr data-order="84">
+              <td><span class="element-tag element-lig">Light</span></td>
+              <td>Hamaon</td>
+              <td>14 SP</td>
+              <td>50% Instakill</td>
+              <td>1 foe</td>
+              <td>6</td>
+              <td>Anubis Dominion Daisoujou Trumpeter Melchizedek</td>
+              <td>Sword 6</td>
+            </tr>
+            <tr data-order="368">
+              <td><span class="element-tag element-pas">Passive</span></td>
+              <td>Healing Apex</td>
+              <td>Auto</td>
+              <td>HP recovery skill costs x0.25</td>
+              <td>Self</td>
+              <td>99</td>
+              <td>Io (P2)</td>
+              <td>—</td>
+            </tr>
+            <tr data-order="367">
+              <td><span class="element-tag element-pas">Passive</span></td>
+              <td>Healing Master</td>
+              <td>Auto</td>
+              <td>HP recovery skill costs x0.5</td>
+              <td>Self</td>
+              <td>99</td>
+              <td>Io (P1)</td>
+              <td>—</td>
+            </tr>
+            <tr data-order="181">
+              <td><span class="element-tag element-sup">Support</span></td>
+              <td>Heat Riser</td>
+              <td>36 SP</td>
+              <td>Tarukaja + Rakukaja + Sukukaja</td>
+              <td>1 ally</td>
+              <td>8</td>
+              <td>Nemesis (76) Magatsu-Izanagi (56) Raphael (66) Michael (75) Saturnus (80) Asura (86) Helel Satanael (93)</td>
+              <td>—</td>
+            </tr>
+            <tr data-order="22">
+              <td><span class="element-tag element-str">Strike</span></td>
+              <td>Heat Wave</td>
+              <td>20% HP</td>
+              <td>√400 pwr, 10% crit</td>
+              <td>All foes</td>
+              <td>6</td>
+              <td>Palladion (53) Girimekhala (42) Castor Hecatoncheires (51) Nidhoggr Dionysus (52) Byakko Kali</td>
+              <td>Sword J</td>
+            </tr>
+            <tr data-order="11">
+              <td><span class="element-tag element-sla">Slash</span></td>
+              <td>Heaven's Blade</td>
+              <td>18% HP</td>
+              <td>√500 pwr, 30% crit</td>
+              <td>1 foe</td>
+              <td>99</td>
+              <td>Uriel (63) Michael</td>
+              <td>Skill Mutation</td>
+            </tr>
+            <tr data-order="20">
+              <td><span class="element-tag element-str">Strike</span></td>
+              <td>Herculean Strike</td>
+              <td>17% HP</td>
+              <td>√230 pwr, 85% acc, 10% crit</td>
+              <td>All foes</td>
+              <td>5</td>
+              <td>Shiisaa (29) Johanna Flauros (36) Dakini Koumokuten Arahabaki</td>
+              <td>Sword 8</td>
+            </tr>
+            <tr data-order="281">
+              <td><span class="element-tag element-pas">Passive</span></td>
+              <td>High Counter</td>
+              <td>Auto</td>
+              <td>20% chance to repel phys dmg taken</td>
+              <td>Self</td>
+              <td>5</td>
+              <td>Hermes (57) Kaguya (37) Dakini (43) Castor (51) Kamu Susano-o (49) Rangda (53) Trumpeter Kali (67) Thor (66) Susano-o (79)</td>
+              <td>Sword 9</td>
+            </tr>
+            <tr data-order="27">
+              <td><span class="element-tag element-pie">Pierce</span></td>
+              <td>Holy Arrow</td>
+              <td>8% HP</td>
+              <td>√65 pwr, 35% Charm</td>
+              <td>1 foe</td>
+              <td>2</td>
+              <td>Archangel (13) Principality</td>
+              <td>Sword 1</td>
+            </tr>
+            <tr data-order="105">
+              <td><span class="element-tag element-dar">Dark</span></td>
+              <td>Hound of Hades</td>
+              <td>Gauge</td>
+              <td>√220 pwr, ignores resistances</td>
+              <td>1 foe</td>
+              <td>99</td>
+              <td>Cerberus (T1)</td>
+              <td>—</td>
+            </tr>
+            <tr data-order="56">
+              <td><span class="element-tag element-ice">Ice</span></td>
+              <td>Ice Age</td>
+              <td>48 SP</td>
+              <td>√450 pwr, 35% Freeze</td>
+              <td>All foes</td>
+              <td>99</td>
+              <td>Kamu Susano-o</td>
+              <td>—</td>
+            </tr>
+            <tr data-order="306">
+              <td><span class="element-tag element-pas">Passive</span></td>
+              <td>Ice Amp</td>
+              <td>Auto</td>
+              <td>Ice dmg dealt x1.5</td>
+              <td>Self</td>
+              <td>6</td>
+              <td>Quetzalcoatl (51) Gabriel (66) Skadi (72)</td>
+              <td>Sword Q</td>
+            </tr>
+            <tr data-order="229">
+              <td><span class="element-tag element-pas">Passive</span></td>
+              <td>Ice Boost</td>
+              <td>Auto</td>
+              <td>Ice dmg dealt x1.25</td>
+              <td>Self</td>
+              <td>3</td>
+              <td>Jack Frost (13) Penthesilea (41) Shiisaa (26)</td>
+              <td>Sword 5</td>
+            </tr>
+            <tr data-order="166">
+              <td><span class="element-tag element-sup">Support</span></td>
+              <td>Ice Break</td>
+              <td>12 SP</td>
+              <td>Removes Ice resistance for 3 turns</td>
+              <td>All foes</td>
+              <td>3</td>
+              <td>Penthesilea (33) King Frost (36) Saki Mitama</td>
+              <td>Sword 4</td>
+            </tr>
+            <tr data-order="360">
+              <td><span class="element-tag element-pas">Passive</span></td>
+              <td>Ice Driver</td>
+              <td>Auto</td>
+              <td>Ice dmg dealt x1.75</td>
+              <td>Self</td>
+              <td>99</td>
+              <td>Goemon</td>
+              <td>—</td>
+            </tr>
+            <tr data-order="45">
+              <td><span class="element-tag element-fir">Fire</span></td>
+              <td>Inferno</td>
+              <td>40 SP</td>
+              <td>√600 pwr</td>
+              <td>1 foe</td>
+              <td>8</td>
+              <td>Surt (64) Saturnus Alilat (89) Lucifer (90)</td>
+              <td>—</td>
+            </tr>
+            <tr data-order="135">
+              <td><span class="element-tag element-ail">Ailment</span></td>
+              <td>Infuriate</td>
+              <td>10 SP</td>
+              <td>50% Rage</td>
+              <td>All foes</td>
+              <td>3</td>
+              <td>Yatagarasu (28) Dominion Pazuzu (57)</td>
+              <td>Sword 8</td>
+            </tr>
+            <tr data-order="332">
+              <td><span class="element-tag element-pas">Passive</span></td>
+              <td>Insta-Heal</td>
+              <td>Auto</td>
+              <td>Ailment recovery time reduced to 1 turn</td>
+              <td>Self</td>
+              <td>7</td>
+              <td>Palladion (60) Astarte (55) Kumbhanda (67)</td>
+              <td>Sword J</td>
+            </tr>
+            <tr data-order="224">
+              <td><span class="element-tag element-pas">Passive</span></td>
+              <td>Invigorate 1</td>
+              <td>Auto</td>
+              <td>3 SP restore each turn</td>
+              <td>Self</td>
+              <td>3</td>
+              <td>Naga (22)</td>
+              <td>Sword 4</td>
+            </tr>
+            <tr data-order="283">
+              <td><span class="element-tag element-pas">Passive</span></td>
+              <td>Invigorate 2</td>
+              <td>Auto</td>
+              <td>5 SP restore each turn</td>
+              <td>Self</td>
+              <td>5</td>
+              <td>Kaiwan (46) Decarabia</td>
+              <td>Sword 7</td>
+            </tr>
+            <tr data-order="301">
+              <td><span class="element-tag element-pas">Passive</span></td>
+              <td>Invigorate 3</td>
+              <td>Auto</td>
+              <td>7 SP restore each turn</td>
+              <td>Self</td>
+              <td>6</td>
+              <td>Hariti (54) Daisoujou (61) Norn (66) Kohryu Scathach (79) Shiva Messiah (94)</td>
+              <td>Sword 9</td>
+            </tr>
+            <tr data-order="120">
+              <td><span class="element-tag element-alm">Almighty</span></td>
+              <td>Jack Brothers</td>
+              <td>Gauge</td>
+              <td>√80 pwr, 80% Down</td>
+              <td>All foes</td>
+              <td>99</td>
+              <td>Jack Frost (T1) Jack-o'-Lantern (T1)</td>
+              <td>—</td>
+            </tr>
+            <tr data-order="188">
+              <td><span class="element-tag element-spe">Special</span></td>
+              <td>Jamming</td>
+              <td>20 SP</td>
+              <td>Prevents detection by enemies until entering battle or changing floors.</td>
+              <td>Party</td>
+              <td>99</td>
+              <td>Lucia</td>
+              <td>—</td>
+            </tr>
+            <tr data-order="57">
+              <td><span class="element-tag element-ice">Ice</span></td>
+              <td>King and I</td>
+              <td>Gauge</td>
+              <td>√180 pwr, 50% Freeze, ignores resistances</td>
+              <td>All foes</td>
+              <td>99</td>
+              <td>King Frost (T1) Black Frost (T1)</td>
+              <td>—</td>
+            </tr>
+            <tr data-order="82">
+              <td><span class="element-tag element-lig">Light</span></td>
+              <td>Kouga</td>
+              <td>8 SP</td>
+              <td>√140 pwr</td>
+              <td>1 foe</td>
+              <td>4</td>
+              <td>Mitra (26) Virtue Robin Hood Shiki-Ouji</td>
+              <td>Sword 6</td>
+            </tr>
+            <tr data-order="85">
+              <td><span class="element-tag element-lig">Light</span></td>
+              <td>Kougaon</td>
+              <td>15 SP</td>
+              <td>√350 pwr</td>
+              <td>1 foe</td>
+              <td>6</td>
+              <td>Robin Hood (41) Nemesis Dominion (47) Throne (54) Uriel Vanadis Horus (70) Yurlungur</td>
+              <td>Sword 10</td>
+            </tr>
+            <tr data-order="78">
+              <td><span class="element-tag element-lig">Light</span></td>
+              <td>Kouha</td>
+              <td>4 SP</td>
+              <td>√60 pwr</td>
+              <td>1 foe</td>
+              <td>2</td>
+              <td>Archangel Unicorn Principality</td>
+              <td>Sword 2</td>
+            </tr>
+            <tr data-order="285">
+              <td><span class="element-tag element-pas">Passive</span></td>
+              <td>Life Aid</td>
+              <td>Auto</td>
+              <td>8% max HP + SP restore after battle</td>
+              <td>Self</td>
+              <td>5</td>
+              <td>Eligor (36) Ose (45) Hell Biker Shiva (84) Helel (92) Satanael (91)</td>
+              <td>—</td>
+            </tr>
+            <tr data-order="107">
+              <td><span class="element-tag element-alm">Almighty</span></td>
+              <td>Life Drain</td>
+              <td>3 SP</td>
+              <td>35 dmg dealt, HP restore</td>
+              <td>1 foe</td>
+              <td>2</td>
+              <td>Lilim (11) Loa Incubus</td>
+              <td>Sword 3</td>
+            </tr>
+            <tr data-order="309">
+              <td><span class="element-tag element-pas">Passive</span></td>
+              <td>Light Amp</td>
+              <td>Auto</td>
+              <td>Light dmg dealt x1.5</td>
+              <td>Self</td>
+              <td>6</td>
+              <td>Nemesis (72) Cybele (71) Metatron (92)</td>
+              <td>Sword Q</td>
+            </tr>
+            <tr data-order="232">
+              <td><span class="element-tag element-pas">Passive</span></td>
+              <td>Light Boost</td>
+              <td>Auto</td>
+              <td>Light dmg dealt x1.25</td>
+              <td>Self</td>
+              <td>3</td>
+              <td>Virtue (35) Dominion (46)</td>
+              <td>Sword 5</td>
+            </tr>
+            <tr data-order="363">
+              <td><span class="element-tag element-pas">Passive</span></td>
+              <td>Light Driver</td>
+              <td>Auto</td>
+              <td>Light dmg dealt x1.75</td>
+              <td>Self</td>
+              <td>99</td>
+              <td>Robin Hood</td>
+              <td>—</td>
+            </tr>
+            <tr data-order="67">
+              <td><span class="element-tag element-ele">Electric</span></td>
+              <td>Lightning Spike</td>
+              <td>Gauge</td>
+              <td>√100 pwr, 20% Shock, ignores resistances</td>
+              <td>All foes</td>
+              <td>99</td>
+              <td>Polydeuces (T1)</td>
+              <td>—</td>
+            </tr>
+            <tr data-order="143">
+              <td><span class="element-tag element-rec">Recovery</span></td>
+              <td>Mabaisudi</td>
+              <td>10 SP</td>
+              <td>Removes Freeze, Shock, Poison, Down, Dizzy</td>
+              <td>All allies</td>
+              <td>4</td>
+              <td>Sarasvati Parvati</td>
+              <td>Sword 9</td>
+            </tr>
+            <tr data-order="50">
+              <td><span class="element-tag element-ice">Ice</span></td>
+              <td>Mabufu</td>
+              <td>10 SP</td>
+              <td>√40 pwr, 10% Freeze</td>
+              <td>All foes</td>
+              <td>3</td>
+              <td>Jack Frost (10) High Pixie Penthesilea Shiisaa Saki Mitama</td>
+              <td>Sword 5</td>
+            </tr>
+            <tr data-order="54">
+              <td><span class="element-tag element-ice">Ice</span></td>
+              <td>Mabufudyne</td>
+              <td>24 SP</td>
+              <td>√220 pwr, 10% Freeze</td>
+              <td>All foes</td>
+              <td>7</td>
+              <td>Penthesilea (67) Titania (55) Gabriel Byakko (67) Lilith Skadi Lakshmi (77) Scathach Alilat</td>
+              <td>Sword J</td>
+            </tr>
+            <tr data-order="52">
+              <td><span class="element-tag element-ice">Ice</span></td>
+              <td>Mabufula</td>
+              <td>16 SP</td>
+              <td>√100 pwr, 10% Freeze</td>
+              <td>All foes</td>
+              <td>5</td>
+              <td>Penthesilea (38) Goemon (32) King Frost (35) Seiryu Parvati Titania Belphegor Kikuri-Hime Byakko</td>
+              <td>Sword 8</td>
+            </tr>
+            <tr data-order="97">
+              <td><span class="element-tag element-dar">Dark</span></td>
+              <td>Maeiga</td>
+              <td>16 SP</td>
+              <td>√140 pwr</td>
+              <td>All foes</td>
+              <td>5</td>
+              <td>Arsene (27) Baphomet (33) Cerberus Black Frost Anubis Samael White Rider Succubus Rangda (54) Belphegor Chernobog</td>
+              <td>Sword 8</td>
+            </tr>
+            <tr data-order="101">
+              <td><span class="element-tag element-dar">Dark</span></td>
+              <td>Maeigaon</td>
+              <td>25 SP</td>
+              <td>√350 pwr</td>
+              <td>All foes</td>
+              <td>7</td>
+              <td>Cerberus (67) Belphegor (59) Hell Biker (68) Alice Skadi (70) Baal Zebul (76) Thanatos Beelzebub Satan Satanael</td>
+              <td>Sword J</td>
+            </tr>
+            <tr data-order="94">
+              <td><span class="element-tag element-dar">Dark</span></td>
+              <td>Maeiha</td>
+              <td>10 SP</td>
+              <td>√60 pwr</td>
+              <td>All foes</td>
+              <td>3</td>
+              <td>Pisaca (18) Pale Rider Loa</td>
+              <td>Sword 5</td>
+            </tr>
+            <tr data-order="70">
+              <td><span class="element-tag element-win">Wind</span></td>
+              <td>Magaru</td>
+              <td>8 SP</td>
+              <td>√40 pwr</td>
+              <td>All foes</td>
+              <td>3</td>
+              <td>Io (14) Onmoraki (13) Nigi Mitama (14) Fortuna (16) Zorro Narcissus Power Kushi Mitama Virtue</td>
+              <td>Sword 5</td>
+            </tr>
+            <tr data-order="74">
+              <td><span class="element-tag element-win">Wind</span></td>
+              <td>Magarudyne</td>
+              <td>24 SP</td>
+              <td>√220 pwr</td>
+              <td>All foes</td>
+              <td>7</td>
+              <td>Io (66) Jatayu (61) Raphael (62) Kumbhanda (65) Garuda (67) Norn Baal Zebul Scathach Masakado</td>
+              <td>Sword J</td>
+            </tr>
+            <tr data-order="72">
+              <td><span class="element-tag element-win">Wind</span></td>
+              <td>Magarula</td>
+              <td>14 SP</td>
+              <td>√100 pwr</td>
+              <td>All foes</td>
+              <td>5</td>
+              <td>Io (37) Zorro (27) Kushi Mitama (32) Orobas Cu Chulainn (44) Lachesis Kurama Tengu Titania (50) Koumokuten Jatayu Atropos</td>
+              <td>Sword 8</td>
+            </tr>
+            <tr data-order="104">
+              <td><span class="element-tag element-dar">Dark</span></td>
+              <td>Magatsu Mandala</td>
+              <td>38 SP</td>
+              <td>√300 pwr, 50% Fear, Confuse</td>
+              <td>All foes</td>
+              <td>99</td>
+              <td>Magatsu-Izanagi</td>
+              <td>—</td>
+            </tr>
+            <tr data-order="353">
+              <td><span class="element-tag element-pas">Passive</span></td>
+              <td>Magic Ability</td>
+              <td>Auto</td>
+              <td>Non-Almighty magic dmg dealt x1.25</td>
+              <td>Self</td>
+              <td>9</td>
+              <td>Messiah (98)</td>
+              <td>—</td>
+            </tr>
+            <tr data-order="355">
+              <td><span class="element-tag element-pas">Passive</span></td>
+              <td>Magic Mastery</td>
+              <td>Auto</td>
+              <td>Non-Almighty magic dmg dealt x1.5</td>
+              <td>Self</td>
+              <td>99</td>
+              <td>—</td>
+              <td>Skill Mutation</td>
+            </tr>
+            <tr data-order="81">
+              <td><span class="element-tag element-lig">Light</span></td>
+              <td>Mahama</td>
+              <td>12 SP</td>
+              <td>30% Instakill</td>
+              <td>All foes</td>
+              <td>4</td>
+              <td>Principality (21) Power (26) Virtue (34) Vasuki Thoth Throne</td>
+              <td>Sword 5</td>
+            </tr>
+            <tr data-order="86">
+              <td><span class="element-tag element-lig">Light</span></td>
+              <td>Mahamaon</td>
+              <td>26 SP</td>
+              <td>50% Instakill</td>
+              <td>All foes</td>
+              <td>7</td>
+              <td>Nemesis (60) Vasuki (44) Throne (57) Uriel (61) Melchizedek (67) Horus Attis</td>
+              <td>Sword 10</td>
+            </tr>
+            <tr data-order="177">
+              <td><span class="element-tag element-sup">Support</span></td>
+              <td>Makarakarn</td>
+              <td>24 SP</td>
+              <td>Repels next non-Almighty magic attack</td>
+              <td>1 ally</td>
+              <td>5</td>
+              <td>Milady (41) Nemesis Anubis (43) Lachesis Dionysus Astarte Seth (63) Lilith (68) Arahabaki Kohryu (74) Alilat</td>
+              <td>Sword 10</td>
+            </tr>
+            <tr data-order="83">
+              <td><span class="element-tag element-lig">Light</span></td>
+              <td>Makouga</td>
+              <td>16 SP</td>
+              <td>√140 pwr</td>
+              <td>All foes</td>
+              <td>5</td>
+              <td>Virtue (37) Cendrillon Nemesis (38) Anubis (41) Dominion</td>
+              <td>Sword 8</td>
+            </tr>
+            <tr data-order="87">
+              <td><span class="element-tag element-lig">Light</span></td>
+              <td>Makougaon</td>
+              <td>25 SP</td>
+              <td>√350 pwr</td>
+              <td>All foes</td>
+              <td>7</td>
+              <td>Nemesis (68) Vanadis (61) Trumpeter (60) Cybele Michael (72) Kohryu Yurlungur (75) Sandalphon (83) Metatron Helel</td>
+              <td>Sword J</td>
+            </tr>
+            <tr data-order="80">
+              <td><span class="element-tag element-lig">Light</span></td>
+              <td>Makouha</td>
+              <td>10 SP</td>
+              <td>√60 pwr</td>
+              <td>All foes</td>
+              <td>3</td>
+              <td>Mitra Mithras</td>
+              <td>Sword 5</td>
+            </tr>
+            <tr data-order="95">
+              <td><span class="element-tag element-dar">Dark</span></td>
+              <td>Mamudo</td>
+              <td>12 SP</td>
+              <td>30% Instakill</td>
+              <td>All foes</td>
+              <td>4</td>
+              <td>Pisaca (19) Pale Rider (24) Loa Cerberus</td>
+              <td>Sword 5</td>
+            </tr>
+            <tr data-order="100">
+              <td><span class="element-tag element-dar">Dark</span></td>
+              <td>Mamudoon</td>
+              <td>26 SP</td>
+              <td>50% Instakill</td>
+              <td>All foes</td>
+              <td>7</td>
+              <td>Cerberus (53) Girimekhala (44) Nebiros (57) Mot Mother Harlot Thanatos Beelzebub</td>
+              <td>Sword 10</td>
+            </tr>
+            <tr data-order="40">
+              <td><span class="element-tag element-fir">Fire</span></td>
+              <td>Maragi</td>
+              <td>8 SP</td>
+              <td>√40 pwr</td>
+              <td>All foes</td>
+              <td>3</td>
+              <td>Hermes (22) Nekomata (8) Inugami (12) Jack-o'-Lantern Hua Po Queen Medb Sati Baphomet</td>
+              <td>Sword 5</td>
+            </tr>
+            <tr data-order="44">
+              <td><span class="element-tag element-fir">Fire</span></td>
+              <td>Maragidyne</td>
+              <td>24 SP</td>
+              <td>√220 pwr</td>
+              <td>All foes</td>
+              <td>7</td>
+              <td>Cerberus (56) Mada (58) Bishamonten Surt (61) Seth (66) Hell Biker Houou Atavaka Abaddon (81) Saturnus</td>
+              <td>Sword J</td>
+            </tr>
+            <tr data-order="42">
+              <td><span class="element-tag element-fir">Fire</span></td>
+              <td>Maragion</td>
+              <td>14 SP</td>
+              <td>√100 pwr</td>
+              <td>All foes</td>
+              <td>5</td>
+              <td>Carmen (24) Sati (32) Eligor (35) Cerberus Incubus (40) Okuninushi Succubus (49) Throne Suzaku</td>
+              <td>Sword 8</td>
+            </tr>
+            <tr data-order="171">
+              <td><span class="element-tag element-sup">Support</span></td>
+              <td>Marakukaja</td>
+              <td>24 SP</td>
+              <td>Defense x1.4 for 3 turns</td>
+              <td>All allies</td>
+              <td>5</td>
+              <td>Hermes (51) Yamata-no-Orochi (29) Palladion (40) Johanna (29) King Frost (37) Okuninushi (45) Izanagi Dionysus Kikuri-Hime (63)</td>
+              <td>Sword 9</td>
+            </tr>
+            <tr data-order="174">
+              <td><span class="element-tag element-sup">Support</span></td>
+              <td>Marakunda</td>
+              <td>24 SP</td>
+              <td>Defense x0.6 for 3 turns</td>
+              <td>All foes</td>
+              <td>5</td>
+              <td>Penthesilea (59) Kushi Mitama (33) Loa (37) Girimekhala Lachesis (47) Atropos Surt (62) Kali Odin</td>
+              <td>Sword 9</td>
+            </tr>
+            <tr data-order="46">
+              <td><span class="element-tag element-fir">Fire</span></td>
+              <td>Maralagidyne</td>
+              <td>24 SP</td>
+              <td>√220 pwr, 35% Charm</td>
+              <td>All foes</td>
+              <td>99</td>
+              <td>Mara</td>
+              <td>—</td>
+            </tr>
+            <tr data-order="125">
+              <td><span class="element-tag element-ail">Ailment</span></td>
+              <td>Marin Karin</td>
+              <td>5 SP</td>
+              <td>60% Charm</td>
+              <td>1 foe</td>
+              <td>1</td>
+              <td>Nekomata (6) Lilim (9) Mokoi Penthesilea Leanan Sidhe (25) Narcissus Mishaguji</td>
+              <td>Sword 3</td>
+            </tr>
+            <tr data-order="12">
+              <td><span class="element-tag element-sla">Slash</span></td>
+              <td>Masquerade</td>
+              <td>24% HP</td>
+              <td>√200 pwr, 2 hits, 30% crit</td>
+              <td>All foes</td>
+              <td>99</td>
+              <td>Vanadis</td>
+              <td>—</td>
+            </tr>
+            <tr data-order="172">
+              <td><span class="element-tag element-sup">Support</span></td>
+              <td>Masukukaja</td>
+              <td>24 SP</td>
+              <td>Hit and evasion x1.3 for 3 turns</td>
+              <td>All allies</td>
+              <td>5</td>
+              <td>Polydeuces (50) Sarasvati (36) Cerberus (63) Orobas (42) Lachesis Kamu Susano-o Koumokuten Garuda</td>
+              <td>Sword 9</td>
+            </tr>
+            <tr data-order="175">
+              <td><span class="element-tag element-sup">Support</span></td>
+              <td>Masukunda</td>
+              <td>24 SP</td>
+              <td>Hit and evasion x0.7 for 3 turns</td>
+              <td>All foes</td>
+              <td>5</td>
+              <td>Io (59) Yatagarasu (30) Clotho (38) Samael Mercurius Kurama Tengu Jatayu (56) Pazuzu (59)</td>
+              <td>Sword 9</td>
+            </tr>
+            <tr data-order="170">
+              <td><span class="element-tag element-sup">Support</span></td>
+              <td>Matarukaja</td>
+              <td>24 SP</td>
+              <td>Attack x1.4 for 3 turns</td>
+              <td>All allies</td>
+              <td>5</td>
+              <td>Orthrus (32) Palladion (49) Black Frost Cu Chulainn Shiki-Ouji (47) Izanagi (47) Mishaguji (50) Baal Zebul (73) Futsunushi (75)</td>
+              <td>Sword 9</td>
+            </tr>
+            <tr data-order="173">
+              <td><span class="element-tag element-sup">Support</span></td>
+              <td>Matarunda</td>
+              <td>24 SP</td>
+              <td>Attack x0.6 for 3 turns</td>
+              <td>All foes</td>
+              <td>5</td>
+              <td>Polydeuces (46) Queen Medb (33) Seiryu (39) Ose Hecate Nidhoggr Rangda</td>
+              <td>Sword 9</td>
+            </tr>
+            <tr data-order="38">
+              <td><span class="element-tag element-pie">Pierce</span></td>
+              <td>Maximum Firepower</td>
+              <td>Gauge</td>
+              <td>√250 pwr, 15% crit, ignores resistances</td>
+              <td>1 foe</td>
+              <td>99</td>
+              <td>Palladion (T2)</td>
+              <td>—</td>
+            </tr>
+            <tr data-order="60">
+              <td><span class="element-tag element-ele">Electric</span></td>
+              <td>Mazio</td>
+              <td>10 SP</td>
+              <td>√40 pwr, 10% Shock</td>
+              <td>All foes</td>
+              <td>3</td>
+              <td>Lilim (13) Tam Lin (17) Polydeuces Oberon (17) Captain Kidd Take-Mikazuchi Queen Medb</td>
+              <td>Sword 5</td>
+            </tr>
+            <tr data-order="64">
+              <td><span class="element-tag element-ele">Electric</span></td>
+              <td>Maziodyne</td>
+              <td>24 SP</td>
+              <td>√220 pwr, 10% Shock</td>
+              <td>All foes</td>
+              <td>7</td>
+              <td>Polydeuces (67) Magatsu-Izanagi (54) Barong (64) Thor Lilith Michael (73) Yurlungur (72) Odin Mother Harlot (80) Shiva Alilat</td>
+              <td>Sword J</td>
+            </tr>
+            <tr data-order="62">
+              <td><span class="element-tag element-ele">Electric</span></td>
+              <td>Mazionga</td>
+              <td>16 SP</td>
+              <td>√100 pwr, 10% Shock</td>
+              <td>All foes</td>
+              <td>5</td>
+              <td>Polydeuces (42) Take-Mikazuchi (28) Thunderbird Thoth (41) Naga Raja Mishaguji Dionysus (51) Mot (60)</td>
+              <td>Sword 8</td>
+            </tr>
+            <tr data-order="142">
+              <td><span class="element-tag element-rec">Recovery</span></td>
+              <td>Me Patra</td>
+              <td>10 SP</td>
+              <td>Removes Distress, Confuse, Charm, Rage, Fear</td>
+              <td>All allies</td>
+              <td>4</td>
+              <td>Io (33) Leanan Sidhe (24) Queen Medb Clotho (39) Hariti</td>
+              <td>Sword 9</td>
+            </tr>
+            <tr data-order="139">
+              <td><span class="element-tag element-rec">Recovery</span></td>
+              <td>Media</td>
+              <td>7 SP</td>
+              <td>√50 pwr, HP restore</td>
+              <td>All allies</td>
+              <td>3</td>
+              <td>Io (11) Inugami (14) Nigi Mitama Oberon High Pixie Leanan Sidhe Zorro Sati Ganga</td>
+              <td>Sword 4</td>
+            </tr>
+            <tr data-order="150">
+              <td><span class="element-tag element-rec">Recovery</span></td>
+              <td>Mediarahan</td>
+              <td>44 SP</td>
+              <td>100% HP restore</td>
+              <td>All allies</td>
+              <td>7</td>
+              <td>Io (70) Nemesis (64) Anat (57) Trumpeter (63) Kikuri-Hime (67) Norn (68) Cybele (68) Kohryu Atavaka (77) Sandalphon</td>
+              <td>Sword Q</td>
+            </tr>
+            <tr data-order="144">
+              <td><span class="element-tag element-rec">Recovery</span></td>
+              <td>Mediarama</td>
+              <td>16 SP</td>
+              <td>√150 pwr, HP restore</td>
+              <td>All allies</td>
+              <td>5</td>
+              <td>Io (40) Sarasvati (35) Kaguya Saki Mitama (37) Nemesis Seiryu Mercurius Lachesis (46) Hariti Parvati (50) Raphael Kikuri-Hime Houou</td>
+              <td>Sword 9</td>
+            </tr>
+            <tr data-order="110">
+              <td><span class="element-tag element-alm">Almighty</span></td>
+              <td>Megido</td>
+              <td>20 SP</td>
+              <td>√170 pwr</td>
+              <td>All foes</td>
+              <td>5</td>
+              <td>Johanna (32) Mothman (36) Robin Hood (38) Thoth (44) Samael (44) Decarabia</td>
+              <td>Sword 5</td>
+            </tr>
+            <tr data-order="112">
+              <td><span class="element-tag element-alm">Almighty</span></td>
+              <td>Megidola</td>
+              <td>32 SP</td>
+              <td>√380 pwr</td>
+              <td>All foes</td>
+              <td>7</td>
+              <td>Magatsu-Izanagi (51) Decarabia (58) Mot (63) Lilith (66) Loki (72) Baal Zebul</td>
+              <td>Sword 8</td>
+            </tr>
+            <tr data-order="114">
+              <td><span class="element-tag element-alm">Almighty</span></td>
+              <td>Megidolaon</td>
+              <td>50 SP</td>
+              <td>√690 pwr</td>
+              <td>All foes</td>
+              <td>8</td>
+              <td>Loki A (66) Alice (74) Attis (77) Thanatos (84) Beelzebub (84) Satan (83) Metatron (89) Lucifer Messiah</td>
+              <td>Sword Q</td>
+            </tr>
+            <tr data-order="115">
+              <td><span class="element-tag element-alm">Almighty</span></td>
+              <td>Morning Star</td>
+              <td>64 SP</td>
+              <td>√850 pwr</td>
+              <td>All foes</td>
+              <td>9</td>
+              <td>Helel (90)</td>
+              <td>—</td>
+            </tr>
+            <tr data-order="93">
+              <td><span class="element-tag element-dar">Dark</span></td>
+              <td>Mudo</td>
+              <td>6 SP</td>
+              <td>30% Instakill</td>
+              <td>1 foe</td>
+              <td>3</td>
+              <td>Slime (13) Pisaca</td>
+              <td>Sword 3</td>
+            </tr>
+            <tr data-order="250">
+              <td><span class="element-tag element-pas">Passive</span></td>
+              <td>Mudo Boost</td>
+              <td>Auto</td>
+              <td>Dark instakill affliction rate x1.5</td>
+              <td>Self</td>
+              <td>4</td>
+              <td>Loa (38) Mot (61) Alice (70) Mother Harlot (78)</td>
+              <td>Sword 4</td>
+            </tr>
+            <tr data-order="98">
+              <td><span class="element-tag element-dar">Dark</span></td>
+              <td>Mudoon</td>
+              <td>14 SP</td>
+              <td>50% Instakill</td>
+              <td>1 foe</td>
+              <td>6</td>
+              <td>Cerberus (36) Girimekhala Anubis Samael (43) White Rider Nidhoggr Belphegor (54) Trumpeter Alice</td>
+              <td>Sword 6</td>
+            </tr>
+            <tr data-order="262">
+              <td><span class="element-tag element-pas">Passive</span></td>
+              <td>Multi-Target Boost</td>
+              <td>Auto</td>
+              <td>Multi-target skill dmg dealt x1.15</td>
+              <td>Self</td>
+              <td>4</td>
+              <td>Queen Medb (29) Yakshini (36) Kaguya (35) Ose</td>
+              <td>Sword 7</td>
+            </tr>
+            <tr data-order="33">
+              <td><span class="element-tag element-pie">Pierce</span></td>
+              <td>Myriad Arrows</td>
+              <td>19% HP</td>
+              <td>√40 pwr, 2-5 hits, 88% acc</td>
+              <td>All foes</td>
+              <td>7</td>
+              <td>Palladion (43) Cu Chulainn (45) Rangda Astarte (60) Bishamonten (61) Kumbhanda (64) Qitian Dasheng Mara Scathach Masakado</td>
+              <td>Sword 8</td>
+            </tr>
+            <tr data-order="5">
+              <td><span class="element-tag element-sla">Slash</span></td>
+              <td>Neuro Slash</td>
+              <td>16% HP</td>
+              <td>√180 pwr, 50% Confuse</td>
+              <td>All foes</td>
+              <td>5</td>
+              <td>Penthesilea (44) Cendrillon Vasuki Ganga (42) Anat Pazuzu (58)</td>
+              <td>Sword 8</td>
+            </tr>
+            <tr data-order="241">
+              <td><span class="element-tag element-pas">Passive</span></td>
+              <td>Null Charm</td>
+              <td>Auto</td>
+              <td>Prevents Charm</td>
+              <td>Self</td>
+              <td>4</td>
+              <td>Leanan Sidhe (26) Arahabaki</td>
+              <td>—</td>
+            </tr>
+            <tr data-order="243">
+              <td><span class="element-tag element-pas">Passive</span></td>
+              <td>Null Confuse</td>
+              <td>Auto</td>
+              <td>Prevents Confuse</td>
+              <td>Self</td>
+              <td>4</td>
+              <td>Sandman (21) Genbu</td>
+              <td>—</td>
+            </tr>
+            <tr data-order="298">
+              <td><span class="element-tag element-pas">Passive</span></td>
+              <td>Null Dark</td>
+              <td>Auto</td>
+              <td>Nullifies Dark dmg taken</td>
+              <td>Self</td>
+              <td>6</td>
+              <td>Daisoujou (65)</td>
+              <td>Sword J</td>
+            </tr>
+            <tr data-order="242">
+              <td><span class="element-tag element-pas">Passive</span></td>
+              <td>Null Distress</td>
+              <td>Auto</td>
+              <td>Prevents Distress</td>
+              <td>Self</td>
+              <td>4</td>
+              <td>Legion (27)</td>
+              <td>—</td>
+            </tr>
+            <tr data-order="239">
+              <td><span class="element-tag element-pas">Passive</span></td>
+              <td>Null Dizzy</td>
+              <td>Auto</td>
+              <td>Prevents Dizzy</td>
+              <td>Self</td>
+              <td>4</td>
+              <td>Palladion (46) Cendrillon (38) Kurama Tengu (51) Atavaka</td>
+              <td>—</td>
+            </tr>
+            <tr data-order="296">
+              <td><span class="element-tag element-pas">Passive</span></td>
+              <td>Null Elec</td>
+              <td>Auto</td>
+              <td>Nullifies Elec dmg taken</td>
+              <td>Self</td>
+              <td>6</td>
+              <td>Thunderbird (41)</td>
+              <td>—</td>
+            </tr>
+            <tr data-order="244">
+              <td><span class="element-tag element-pas">Passive</span></td>
+              <td>Null Fear</td>
+              <td>Auto</td>
+              <td>Prevents Fear</td>
+              <td>Self</td>
+              <td>4</td>
+              <td>Pale Rider (28) White Rider (49) Mot</td>
+              <td>—</td>
+            </tr>
+            <tr data-order="293">
+              <td><span class="element-tag element-pas">Passive</span></td>
+              <td>Null Fire</td>
+              <td>Auto</td>
+              <td>Nullifies Fire dmg taken</td>
+              <td>Self</td>
+              <td>6</td>
+              <td>Shiki-Ouji (51)</td>
+              <td>—</td>
+            </tr>
+            <tr data-order="246">
+              <td><span class="element-tag element-pas">Passive</span></td>
+              <td>Null Freeze</td>
+              <td>Auto</td>
+              <td>Prevents Freeze</td>
+              <td>Self</td>
+              <td>4</td>
+              <td>Yamata-no-Orochi (27)</td>
+              <td>—</td>
+            </tr>
+            <tr data-order="294">
+              <td><span class="element-tag element-pas">Passive</span></td>
+              <td>Null Ice</td>
+              <td>Auto</td>
+              <td>Nullifies Ice dmg taken</td>
+              <td>Self</td>
+              <td>6</td>
+              <td>King Frost (39)</td>
+              <td>—</td>
+            </tr>
+            <tr data-order="297">
+              <td><span class="element-tag element-pas">Passive</span></td>
+              <td>Null Light</td>
+              <td>Auto</td>
+              <td>Nullifies Light dmg taken</td>
+              <td>Self</td>
+              <td>6</td>
+              <td>Nidhoggr (53)</td>
+              <td>Sword J</td>
+            </tr>
+            <tr data-order="354">
+              <td><span class="element-tag element-pas">Passive</span></td>
+              <td>Null Phys</td>
+              <td>Auto</td>
+              <td>Nullifies Slash, Strike, Pierce dmg taken</td>
+              <td>Self</td>
+              <td>9</td>
+              <td>Messiah (96)</td>
+              <td>—</td>
+            </tr>
+            <tr data-order="292">
+              <td><span class="element-tag element-pas">Passive</span></td>
+              <td>Null Pierce</td>
+              <td>Auto</td>
+              <td>Nullifies Pierce dmg taken</td>
+              <td>Self</td>
+              <td>6</td>
+              <td>Naga Raja (48) Houou (74)</td>
+              <td>—</td>
+            </tr>
+            <tr data-order="240">
+              <td><span class="element-tag element-pas">Passive</span></td>
+              <td>Null Poison</td>
+              <td>Auto</td>
+              <td>Prevents Poison</td>
+              <td>Self</td>
+              <td>4</td>
+              <td>Virtue (33)</td>
+              <td>—</td>
+            </tr>
+            <tr data-order="245">
+              <td><span class="element-tag element-pas">Passive</span></td>
+              <td>Null Rage</td>
+              <td>Auto</td>
+              <td>Prevents Rage</td>
+              <td>Self</td>
+              <td>4</td>
+              <td>Genbu (32) Ose (43)</td>
+              <td>—</td>
+            </tr>
+            <tr data-order="247">
+              <td><span class="element-tag element-pas">Passive</span></td>
+              <td>Null Shock</td>
+              <td>Auto</td>
+              <td>Prevents Shock</td>
+              <td>Self</td>
+              <td>4</td>
+              <td>Saki Mitama (39)</td>
+              <td>—</td>
+            </tr>
+            <tr data-order="290">
+              <td><span class="element-tag element-pas">Passive</span></td>
+              <td>Null Slash</td>
+              <td>Auto</td>
+              <td>Nullifies Slash dmg taken</td>
+              <td>Self</td>
+              <td>6</td>
+              <td>Decarabia (60)</td>
+              <td>—</td>
+            </tr>
+            <tr data-order="291">
+              <td><span class="element-tag element-pas">Passive</span></td>
+              <td>Null Strike</td>
+              <td>Auto</td>
+              <td>Nullifies Strike dmg taken</td>
+              <td>Self</td>
+              <td>6</td>
+              <td>Mishaguji (54)</td>
+              <td>—</td>
+            </tr>
+            <tr data-order="295">
+              <td><span class="element-tag element-pas">Passive</span></td>
+              <td>Null Wind</td>
+              <td>Auto</td>
+              <td>Nullifies Wind dmg taken</td>
+              <td>Self</td>
+              <td>6</td>
+              <td>Mada (61)</td>
+              <td>—</td>
+            </tr>
+            <tr data-order="36">
+              <td><span class="element-tag element-pie">Pierce</span></td>
+              <td>One-shot Kill</td>
+              <td>17% HP</td>
+              <td>√250 pwr, 30% crit</td>
+              <td>1 foe</td>
+              <td>99</td>
+              <td>Astarte</td>
+              <td>—</td>
+            </tr>
+            <tr data-order="153">
+              <td><span class="element-tag element-rec">Recovery</span></td>
+              <td>Oracle</td>
+              <td>Gauge</td>
+              <td>Grants 1 random positive effect to all allies.</td>
+              <td>All allies</td>
+              <td>99</td>
+              <td>Lucia (T1)</td>
+              <td>—</td>
+            </tr>
+            <tr data-order="37">
+              <td><span class="element-tag element-pie">Pierce</span></td>
+              <td>Orgia Mode</td>
+              <td>Gauge</td>
+              <td>√100 pwr, 10% crit, ignores resistances, ignores orders for a time</td>
+              <td>All foes</td>
+              <td>99</td>
+              <td>Palladion (T1)</td>
+              <td>—</td>
+            </tr>
+            <tr data-order="75">
+              <td><span class="element-tag element-win">Wind</span></td>
+              <td>Panta Rhei</td>
+              <td>40 SP</td>
+              <td>√600 pwr</td>
+              <td>1 foe</td>
+              <td>8</td>
+              <td>Garuda (70) Norn Baal Zebul (78) Vishnu (79) Lucifer (92)</td>
+              <td>—</td>
+            </tr>
+            <tr data-order="137">
+              <td><span class="element-tag element-rec">Recovery</span></td>
+              <td>Patra</td>
+              <td>4 SP</td>
+              <td>Removes Distress, Confuse, Charm, Rage, Fear</td>
+              <td>1 ally</td>
+              <td>2</td>
+              <td>Io (5) Apsaras (5) Angel (6) Unicorn (13) Fortuna Leanan Sidhe</td>
+              <td>Sword 4</td>
+            </tr>
+            <tr data-order="378">
+              <td><span class="element-tag element-pas">Passive</span></td>
+              <td>Phys Amp</td>
+              <td>Auto</td>
+              <td>Slash, Strike, Pierce dmg dealt x1.2</td>
+              <td>Self</td>
+              <td>99</td>
+              <td>Palladion (P2)</td>
+              <td>—</td>
+            </tr>
+            <tr data-order="377">
+              <td><span class="element-tag element-pas">Passive</span></td>
+              <td>Phys Boost</td>
+              <td>Auto</td>
+              <td>Slash, Strike, Pierce dmg dealt x1.1</td>
+              <td>Self</td>
+              <td>99</td>
+              <td>Palladion (P1)</td>
+              <td>—</td>
+            </tr>
+            <tr data-order="304">
+              <td><span class="element-tag element-pas">Passive</span></td>
+              <td>Pierce Amp</td>
+              <td>Auto</td>
+              <td>Pierce dmg dealt x1.5</td>
+              <td>Self</td>
+              <td>6</td>
+              <td>Bishamonten (66) Mara (80)</td>
+              <td>Sword Q</td>
+            </tr>
+            <tr data-order="227">
+              <td><span class="element-tag element-pas">Passive</span></td>
+              <td>Pierce Boost</td>
+              <td>Auto</td>
+              <td>Pierce dmg dealt x1.25</td>
+              <td>Self</td>
+              <td>3</td>
+              <td>Eligor (33) White Rider (48) Bishamonten</td>
+              <td>Sword 5</td>
+            </tr>
+            <tr data-order="358">
+              <td><span class="element-tag element-pas">Passive</span></td>
+              <td>Pierce Driver</td>
+              <td>Auto</td>
+              <td>Pierce dmg dealt x1.75</td>
+              <td>Self</td>
+              <td>99</td>
+              <td>Milady</td>
+              <td>—</td>
+            </tr>
+            <tr data-order="124">
+              <td><span class="element-tag element-ail">Ailment</span></td>
+              <td>Poisma</td>
+              <td>5 SP</td>
+              <td>70% Poison</td>
+              <td>1 foe</td>
+              <td>1</td>
+              <td>Inugami Lamia</td>
+              <td>Sword 3</td>
+            </tr>
+            <tr data-order="31">
+              <td><span class="element-tag element-pie">Pierce</span></td>
+              <td>Poison Arrow</td>
+              <td>13% HP</td>
+              <td>√300 pwr, 50% Poison</td>
+              <td>1 foe</td>
+              <td>6</td>
+              <td>White Rider (47) Pazuzu Kumbhanda</td>
+              <td>Sword 8</td>
+            </tr>
+            <tr data-order="205">
+              <td><span class="element-tag element-pas">Passive</span></td>
+              <td>Poison Boost</td>
+              <td>Auto</td>
+              <td>Poison affliction rate x1.5</td>
+              <td>Self</td>
+              <td>2</td>
+              <td>Inugami (11) Gurulu (19) Lamia (27) Kumbhanda</td>
+              <td>—</td>
+            </tr>
+            <tr data-order="130">
+              <td><span class="element-tag element-ail">Ailment</span></td>
+              <td>Poison Mist</td>
+              <td>10 SP</td>
+              <td>50% Poison</td>
+              <td>All foes</td>
+              <td>3</td>
+              <td>Io (43) Gurulu (18) Lamia (28) Vasuki Samael Chernobog (58) Pazuzu</td>
+              <td>Sword 8</td>
+            </tr>
+            <tr data-order="185">
+              <td><span class="element-tag element-sup">Support</span></td>
+              <td>Power Howling</td>
+              <td>Gauge</td>
+              <td>Charge</td>
+              <td>All allies</td>
+              <td>99</td>
+              <td>Cerberus (T1)</td>
+              <td>—</td>
+            </tr>
+            <tr data-order="0">
+              <td><span class="element-tag element-sla">Slash</span></td>
+              <td>Power Slash</td>
+              <td>7% HP</td>
+              <td>√50 pwr</td>
+              <td>1 foe</td>
+              <td>1</td>
+              <td>Hermes Nekomata (4) Chimera Valkyrie Berith (14) Tam Lin Gurulu</td>
+              <td>Sword 1</td>
+            </tr>
+            <tr data-order="35">
+              <td><span class="element-tag element-pie">Pierce</span></td>
+              <td>Pralaya</td>
+              <td>23% HP</td>
+              <td>√600 pwr, 20% crit, 50% Fear</td>
+              <td>All foes</td>
+              <td>99</td>
+              <td>Shiva (83)</td>
+              <td>—</td>
+            </tr>
+            <tr data-order="34">
+              <td><span class="element-tag element-pie">Pierce</span></td>
+              <td>Primal Force</td>
+              <td>21% HP</td>
+              <td>√580 pwr, 10% crit</td>
+              <td>1 foe</td>
+              <td>8</td>
+              <td>Palladion (64) Bishamonten (64) Qitian Dasheng (68) Odin Mara (76) Saturnus (78) Chi You Satanael (90)</td>
+              <td>Sword Q</td>
+            </tr>
+            <tr data-order="129">
+              <td><span class="element-tag element-ail">Ailment</span></td>
+              <td>Provoke</td>
+              <td>5 SP</td>
+              <td>70% Rage</td>
+              <td>1 foe</td>
+              <td>1</td>
+              <td>Ara Mitama Jack-o'-Lantern</td>
+              <td>Sword 3</td>
+            </tr>
+            <tr data-order="127">
+              <td><span class="element-tag element-ail">Ailment</span></td>
+              <td>Pulinpa</td>
+              <td>5 SP</td>
+              <td>60% Confuse</td>
+              <td>1 foe</td>
+              <td>1</td>
+              <td>Io (8) Pixie Jack Frost Legion</td>
+              <td>Sword 3</td>
+            </tr>
+            <tr data-order="210">
+              <td><span class="element-tag element-pas">Passive</span></td>
+              <td>Rage Boost</td>
+              <td>Auto</td>
+              <td>Rage affliction rate x1.5</td>
+              <td>Self</td>
+              <td>2</td>
+              <td>Ara Mitama (10) Jack-o'-Lantern (17)</td>
+              <td>—</td>
+            </tr>
+            <tr data-order="193">
+              <td><span class="element-tag element-pas">Passive</span></td>
+              <td>Raging Tiger</td>
+              <td>Auto</td>
+              <td>Dmg dealt x1.5 when Enraged</td>
+              <td>Self</td>
+              <td>1</td>
+              <td>Slime Gurulu (15) Orthrus</td>
+              <td>—</td>
+            </tr>
+            <tr data-order="157">
+              <td><span class="element-tag element-sup">Support</span></td>
+              <td>Rakukaja</td>
+              <td>8 SP</td>
+              <td>Defense x1.4 for 3 turns</td>
+              <td>1 ally</td>
+              <td>1</td>
+              <td>Hermes (9) Ara Mitama Berith Fortuna (18) Shiisaa (24) Palladion King Frost</td>
+              <td>Sword 3</td>
+            </tr>
+            <tr data-order="160">
+              <td><span class="element-tag element-sup">Support</span></td>
+              <td>Rakunda</td>
+              <td>8 SP</td>
+              <td>Defense x0.6 for 3 turns</td>
+              <td>1 foe</td>
+              <td>1</td>
+              <td>Nekomata Ara Mitama (8) Hua Po Penthesilea Mithras Clotho</td>
+              <td>Sword 3</td>
+            </tr>
+            <tr data-order="162">
+              <td><span class="element-tag element-sup">Support</span></td>
+              <td>Rebellion</td>
+              <td>7 SP</td>
+              <td>Crit rate +7% for 3 turns</td>
+              <td>1 ally</td>
+              <td>2</td>
+              <td>Omoikane (8) Zouchouten (18) Neko Shogun Legion Thunderbird (37)</td>
+              <td>Sword 3</td>
+            </tr>
+            <tr data-order="119">
+              <td><span class="element-tag element-alm">Almighty</span></td>
+              <td>Rebellion Blade</td>
+              <td>80 SP</td>
+              <td>√700 pwr, dmg dealt x1.5 on Downed foes</td>
+              <td>1 foe</td>
+              <td>99</td>
+              <td>Loki A</td>
+              <td>—</td>
+            </tr>
+            <tr data-order="140">
+              <td><span class="element-tag element-rec">Recovery</span></td>
+              <td>Recarm</td>
+              <td>12 SP</td>
+              <td>50% HP restore after reviving</td>
+              <td>1 ally</td>
+              <td>3</td>
+              <td>Io (27) Nigi Mitama (17) Principality (18) Zorro (24) Kushi Mitama Hanuman (37)</td>
+              <td>Sword 6</td>
+            </tr>
+            <tr data-order="145">
+              <td><span class="element-tag element-rec">Recovery</span></td>
+              <td>Recarmdra</td>
+              <td>5 SP</td>
+              <td>100% HP restore, user's HP reduced to 1</td>
+              <td>All allies</td>
+              <td>5</td>
+              <td>Vasuki (39) Hecatoncheires (49) Throne Attis</td>
+              <td>—</td>
+            </tr>
+            <tr data-order="223">
+              <td><span class="element-tag element-pas">Passive</span></td>
+              <td>Regenerate 1</td>
+              <td>Auto</td>
+              <td>2% HP restore each turn</td>
+              <td>Self</td>
+              <td>3</td>
+              <td>Rakshasa Neko Shogun Oni</td>
+              <td>Sword 4</td>
+            </tr>
+            <tr data-order="282">
+              <td><span class="element-tag element-pas">Passive</span></td>
+              <td>Regenerate 2</td>
+              <td>Auto</td>
+              <td>4% HP restore each turn</td>
+              <td>Self</td>
+              <td>5</td>
+              <td>Kushi Mitama (30) Hecatoncheires</td>
+              <td>Sword 7</td>
+            </tr>
+            <tr data-order="300">
+              <td><span class="element-tag element-pas">Passive</span></td>
+              <td>Regenerate 3</td>
+              <td>Auto</td>
+              <td>6% HP restore each turn</td>
+              <td>Self</td>
+              <td>6</td>
+              <td>Hermes (67) Castor (44) Dionysus (54) Suzaku (56) Qitian Dasheng Houou (72) Messiah (93)</td>
+              <td>Sword 9</td>
+            </tr>
+            <tr data-order="328">
+              <td><span class="element-tag element-pas">Passive</span></td>
+              <td>Repel Dark</td>
+              <td>Auto</td>
+              <td>Repels Dark dmg taken</td>
+              <td>Self</td>
+              <td>7</td>
+              <td>Arahabaki (70)</td>
+              <td>—</td>
+            </tr>
+            <tr data-order="326">
+              <td><span class="element-tag element-pas">Passive</span></td>
+              <td>Repel Elec</td>
+              <td>Auto</td>
+              <td>Repels Elec dmg taken</td>
+              <td>Self</td>
+              <td>7</td>
+              <td>Metatron (94)</td>
+              <td>—</td>
+            </tr>
+            <tr data-order="323">
+              <td><span class="element-tag element-pas">Passive</span></td>
+              <td>Repel Fire</td>
+              <td>Auto</td>
+              <td>Repels Fire dmg taken</td>
+              <td>Self</td>
+              <td>7</td>
+              <td>Alilat (86)</td>
+              <td>—</td>
+            </tr>
+            <tr data-order="324">
+              <td><span class="element-tag element-pas">Passive</span></td>
+              <td>Repel Ice</td>
+              <td>Auto</td>
+              <td>Repels Ice dmg taken</td>
+              <td>Self</td>
+              <td>7</td>
+              <td>Seth (68) Saturnus (82)</td>
+              <td>—</td>
+            </tr>
+            <tr data-order="327">
+              <td><span class="element-tag element-pas">Passive</span></td>
+              <td>Repel Light</td>
+              <td>Auto</td>
+              <td>Repels Light dmg taken</td>
+              <td>Self</td>
+              <td>7</td>
+              <td>Susano-o (84)</td>
+              <td>—</td>
+            </tr>
+            <tr data-order="322">
+              <td><span class="element-tag element-pas">Passive</span></td>
+              <td>Repel Pierce</td>
+              <td>Auto</td>
+              <td>Repels Pierce dmg taken</td>
+              <td>Self</td>
+              <td>7</td>
+              <td>Ganesha (57) Alilat (91)</td>
+              <td>Sword Q</td>
+            </tr>
+            <tr data-order="320">
+              <td><span class="element-tag element-pas">Passive</span></td>
+              <td>Repel Slash</td>
+              <td>Auto</td>
+              <td>Repels Slash dmg taken</td>
+              <td>Self</td>
+              <td>7</td>
+              <td>Girimekhala (46)</td>
+              <td>Sword Q</td>
+            </tr>
+            <tr data-order="321">
+              <td><span class="element-tag element-pas">Passive</span></td>
+              <td>Repel Strike</td>
+              <td>Auto</td>
+              <td>Repels Strike dmg taken</td>
+              <td>Self</td>
+              <td>7</td>
+              <td>Arahabaki (76)</td>
+              <td>Sword Q</td>
+            </tr>
+            <tr data-order="325">
+              <td><span class="element-tag element-pas">Passive</span></td>
+              <td>Repel Wind</td>
+              <td>Auto</td>
+              <td>Repels Wind dmg taken</td>
+              <td>Self</td>
+              <td>7</td>
+              <td>Satan (88)</td>
+              <td>—</td>
+            </tr>
+            <tr data-order="299">
+              <td><span class="element-tag element-pas">Passive</span></td>
+              <td>Resist Ailments</td>
+              <td>Auto</td>
+              <td>All ailments except Dizzy susceptibility x0.75</td>
+              <td>Self</td>
+              <td>6</td>
+              <td>Robin Hood (40) Quetzalcoatl (50) Nebiros (53) Trumpeter (62) Loki A Ananta (75) Satan</td>
+              <td>Sword J</td>
+            </tr>
+            <tr data-order="216">
+              <td><span class="element-tag element-pas">Passive</span></td>
+              <td>Resist Charm</td>
+              <td>Auto</td>
+              <td>Charm susceptibility x0.5</td>
+              <td>Self</td>
+              <td>3</td>
+              <td>Angel (8) Lamia</td>
+              <td>—</td>
+            </tr>
+            <tr data-order="218">
+              <td><span class="element-tag element-pas">Passive</span></td>
+              <td>Resist Confuse</td>
+              <td>Auto</td>
+              <td>Confuse susceptibility x0.5</td>
+              <td>Self</td>
+              <td>3</td>
+              <td>Pixie (6)</td>
+              <td>—</td>
+            </tr>
+            <tr data-order="271">
+              <td><span class="element-tag element-pas">Passive</span></td>
+              <td>Resist Dark</td>
+              <td>Auto</td>
+              <td>Dark dmg taken x0.5</td>
+              <td>Self</td>
+              <td>5</td>
+              <td>Anubis (45)</td>
+              <td>Sword 8</td>
+            </tr>
+            <tr data-order="217">
+              <td><span class="element-tag element-pas">Passive</span></td>
+              <td>Resist Distress</td>
+              <td>Auto</td>
+              <td>Distress susceptibility x0.5</td>
+              <td>Self</td>
+              <td>3</td>
+              <td>Nekomata (5)</td>
+              <td>—</td>
+            </tr>
+            <tr data-order="214">
+              <td><span class="element-tag element-pas">Passive</span></td>
+              <td>Resist Dizzy</td>
+              <td>Auto</td>
+              <td>Dizzy susceptibility x0.5</td>
+              <td>Self</td>
+              <td>3</td>
+              <td>Neko Shogun (22)</td>
+              <td>—</td>
+            </tr>
+            <tr data-order="269">
+              <td><span class="element-tag element-pas">Passive</span></td>
+              <td>Resist Elec</td>
+              <td>Auto</td>
+              <td>Elec dmg taken x0.5</td>
+              <td>Self</td>
+              <td>5</td>
+              <td>Sandman (26)</td>
+              <td>Sword 8</td>
+            </tr>
+            <tr data-order="219">
+              <td><span class="element-tag element-pas">Passive</span></td>
+              <td>Resist Fear</td>
+              <td>Auto</td>
+              <td>Fear susceptibility x0.5</td>
+              <td>Self</td>
+              <td>3</td>
+              <td>Pale Rider</td>
+              <td>—</td>
+            </tr>
+            <tr data-order="266">
+              <td><span class="element-tag element-pas">Passive</span></td>
+              <td>Resist Fire</td>
+              <td>Auto</td>
+              <td>Fire dmg taken x0.5</td>
+              <td>Self</td>
+              <td>5</td>
+              <td>Setanta (34)</td>
+              <td>Sword 8</td>
+            </tr>
+            <tr data-order="221">
+              <td><span class="element-tag element-pas">Passive</span></td>
+              <td>Resist Freeze</td>
+              <td>Auto</td>
+              <td>Freeze susceptibility x0.5</td>
+              <td>Self</td>
+              <td>3</td>
+              <td>Apsaras (7) Hua Po (21)</td>
+              <td>—</td>
+            </tr>
+            <tr data-order="267">
+              <td><span class="element-tag element-pas">Passive</span></td>
+              <td>Resist Ice</td>
+              <td>Auto</td>
+              <td>Ice dmg taken x0.5</td>
+              <td>Self</td>
+              <td>5</td>
+              <td>Orobas (44)</td>
+              <td>Sword 8</td>
+            </tr>
+            <tr data-order="270">
+              <td><span class="element-tag element-pas">Passive</span></td>
+              <td>Resist Light</td>
+              <td>Auto</td>
+              <td>Light dmg taken x0.5</td>
+              <td>Self</td>
+              <td>5</td>
+              <td>Black Frost (43)</td>
+              <td>Sword 8</td>
+            </tr>
+            <tr data-order="333">
+              <td><span class="element-tag element-pas">Passive</span></td>
+              <td>Resist Phys</td>
+              <td>Auto</td>
+              <td>Slash, Strike, Pierce dmg taken x0.5</td>
+              <td>Self</td>
+              <td>7</td>
+              <td>Palladion (76) Lucifer (96)</td>
+              <td>—</td>
+            </tr>
+            <tr data-order="265">
+              <td><span class="element-tag element-pas">Passive</span></td>
+              <td>Resist Pierce</td>
+              <td>Auto</td>
+              <td>Pierce dmg taken x0.5</td>
+              <td>Self</td>
+              <td>5</td>
+              <td>Legion (31)</td>
+              <td>Sword 8</td>
+            </tr>
+            <tr data-order="215">
+              <td><span class="element-tag element-pas">Passive</span></td>
+              <td>Resist Poison</td>
+              <td>Auto</td>
+              <td>Poison susceptibility x0.5</td>
+              <td>Self</td>
+              <td>3</td>
+              <td>Orthrus (29)</td>
+              <td>—</td>
+            </tr>
+            <tr data-order="220">
+              <td><span class="element-tag element-pas">Passive</span></td>
+              <td>Resist Rage</td>
+              <td>Auto</td>
+              <td>Rage susceptibility x0.5</td>
+              <td>Self</td>
+              <td>3</td>
+              <td>Unicorn (16)</td>
+              <td>—</td>
+            </tr>
+            <tr data-order="222">
+              <td><span class="element-tag element-pas">Passive</span></td>
+              <td>Resist Shock</td>
+              <td>Auto</td>
+              <td>Shock susceptibility x0.5</td>
+              <td>Self</td>
+              <td>3</td>
+              <td>Omoikane (10)</td>
+              <td>—</td>
+            </tr>
+            <tr data-order="263">
+              <td><span class="element-tag element-pas">Passive</span></td>
+              <td>Resist Slash</td>
+              <td>Auto</td>
+              <td>Slash dmg taken x0.5</td>
+              <td>Self</td>
+              <td>5</td>
+              <td>Dionysus (50)</td>
+              <td>Sword 8</td>
+            </tr>
+            <tr data-order="264">
+              <td><span class="element-tag element-pas">Passive</span></td>
+              <td>Resist Strike</td>
+              <td>Auto</td>
+              <td>Strike dmg taken x0.5</td>
+              <td>Self</td>
+              <td>5</td>
+              <td>Genbu (31)</td>
+              <td>Sword 8</td>
+            </tr>
+            <tr data-order="268">
+              <td><span class="element-tag element-pas">Passive</span></td>
+              <td>Resist Wind</td>
+              <td>Auto</td>
+              <td>Wind dmg taken x0.5</td>
+              <td>Self</td>
+              <td>5</td>
+              <td>Genbu (35)</td>
+              <td>Sword 8</td>
+            </tr>
+            <tr data-order="154">
+              <td><span class="element-tag element-rec">Recovery</span></td>
+              <td>Revelation</td>
+              <td>Gauge</td>
+              <td>Grants 1 random enhanced positive effect to all allies.</td>
+              <td>All allies</td>
+              <td>99</td>
+              <td>Lucia (T2)</td>
+              <td>—</td>
+            </tr>
+            <tr data-order="169">
+              <td><span class="element-tag element-sup">Support</span></td>
+              <td>Revolution</td>
+              <td>14 SP</td>
+              <td>Crit rate +15% for 3 turns</td>
+              <td>Universal</td>
+              <td>4</td>
+              <td>Power (30) Jikokuten (32) Eligor Cerberus Cendrillon (37) Naga Raja (44) Ganesha Vanadis Melchizedek Qitian Dasheng (70) Yurlungur (74)</td>
+              <td>Sword 9</td>
+            </tr>
+            <tr data-order="151">
+              <td><span class="element-tag element-rec">Recovery</span></td>
+              <td>Salvation</td>
+              <td>60 SP</td>
+              <td>Diarahan + Amrita</td>
+              <td>All allies</td>
+              <td>8</td>
+              <td>Mercurius (49) Norn (72) Houou (77) Lakshmi (80) Vishnu (84) Sandalphon (84) Metatron (90) Helel Messiah</td>
+              <td>—</td>
+            </tr>
+            <tr data-order="148">
+              <td><span class="element-tag element-rec">Recovery</span></td>
+              <td>Samarecarm</td>
+              <td>35 SP</td>
+              <td>100% HP restore after reviving</td>
+              <td>1 ally</td>
+              <td>6</td>
+              <td>Io (56) Clotho (42) Nemesis (47) Dominion (44) Mercurius (44) Hariti Throne (53) Anat (55) Suzaku Kikuri-Hime (65) Horus (68) Houou Attis</td>
+              <td>Sword 10</td>
+            </tr>
+            <tr data-order="89">
+              <td><span class="element-tag element-lig">Light</span></td>
+              <td>Samsara</td>
+              <td>40 SP</td>
+              <td>70% Instakill</td>
+              <td>All foes</td>
+              <td>99</td>
+              <td>Daisoujou (60)</td>
+              <td>—</td>
+            </tr>
+            <tr data-order="14">
+              <td><span class="element-tag element-sla">Slash</span></td>
+              <td>Scarlet Havoc</td>
+              <td>Gauge</td>
+              <td>√250 pwr, 20% crit, ignores resistances</td>
+              <td>All foes</td>
+              <td>99</td>
+              <td>Mithras (T1) Siegfried (T1)</td>
+              <td>—</td>
+            </tr>
+            <tr data-order="131">
+              <td><span class="element-tag element-ail">Ailment</span></td>
+              <td>Sexy Dance</td>
+              <td>10 SP</td>
+              <td>45% Charm</td>
+              <td>All foes</td>
+              <td>3</td>
+              <td>Carmen (20) Narcissus (24) Legion (28) Yakshini Hecate Succubus Lilith Lakshmi (75) Mother Harlot</td>
+              <td>Sword 8</td>
+            </tr>
+            <tr data-order="192">
+              <td><span class="element-tag element-pas">Passive</span></td>
+              <td>Sharp Student</td>
+              <td>Auto</td>
+              <td>Incoming crit rate x0.5</td>
+              <td>Self</td>
+              <td>1</td>
+              <td>Silky (9) Forneus (10) Nigi Mitama (15) Neko Shogun (18) Narcissus (25) Setanta Uriel Futsunushi (76)</td>
+              <td>Sword 6</td>
+            </tr>
+            <tr data-order="335">
+              <td><span class="element-tag element-pas">Passive</span></td>
+              <td>Shift Amp</td>
+              <td>Auto</td>
+              <td>Dmg dealt x1.2 when receiving Shift</td>
+              <td>Self</td>
+              <td>7</td>
+              <td>Cu Chulainn (46) Kamu Susano-o (51) Chernobog (60) Chi You</td>
+              <td>—</td>
+            </tr>
+            <tr data-order="259">
+              <td><span class="element-tag element-pas">Passive</span></td>
+              <td>Shift Boost</td>
+              <td>Auto</td>
+              <td>Dmg dealt x1.1 when receiving Shift</td>
+              <td>Self</td>
+              <td>4</td>
+              <td>Hermes (44) Goemon (28) Setanta (33) Hanuman</td>
+              <td>—</td>
+            </tr>
+            <tr data-order="90">
+              <td><span class="element-tag element-lig">Light</span></td>
+              <td>Shining Arrows</td>
+              <td>24 SP</td>
+              <td>√15 pwr, 4-8 hits</td>
+              <td>All foes</td>
+              <td>99</td>
+              <td>Kaguya</td>
+              <td>—</td>
+            </tr>
+            <tr data-order="212">
+              <td><span class="element-tag element-pas">Passive</span></td>
+              <td>Shock Boost</td>
+              <td>Auto</td>
+              <td>Shock affliction rate x1.5</td>
+              <td>Self</td>
+              <td>2</td>
+              <td>Polydeuces (17) Captain Kidd (20) Thunderbird</td>
+              <td>—</td>
+            </tr>
+            <tr data-order="191">
+              <td><span class="element-tag element-spe">Special</span></td>
+              <td>Shock Noise</td>
+              <td>30 SP</td>
+              <td>Inflicts Distress on all foes on the current floor.</td>
+              <td>Party</td>
+              <td>99</td>
+              <td>Lucia (38)</td>
+              <td>—</td>
+            </tr>
+            <tr data-order="117">
+              <td><span class="element-tag element-alm">Almighty</span></td>
+              <td>Sinful Shell</td>
+              <td>66 SP</td>
+              <td>√700 pwr, 50% Dark instakill</td>
+              <td>All foes</td>
+              <td>99</td>
+              <td>Satanael</td>
+              <td>—</td>
+            </tr>
+            <tr data-order="26">
+              <td><span class="element-tag element-pie">Pierce</span></td>
+              <td>Single Shot</td>
+              <td>6% HP</td>
+              <td>√45 pwr</td>
+              <td>1 foe</td>
+              <td>1</td>
+              <td>Angel (5) Forneus (9) Archangel Berith Naga Yamata-no-Orochi</td>
+              <td>Sword 1</td>
+            </tr>
+            <tr data-order="261">
+              <td><span class="element-tag element-pas">Passive</span></td>
+              <td>Single-Target Boost</td>
+              <td>Auto</td>
+              <td>Single-target skill dmg dealt x1.15</td>
+              <td>Self</td>
+              <td>4</td>
+              <td>Yamata-no-Orochi (26) Quetzalcoatl (46) Astarte (58) Loki (73)</td>
+              <td>Sword 7</td>
+            </tr>
+            <tr data-order="302">
+              <td><span class="element-tag element-pas">Passive</span></td>
+              <td>Slash Amp</td>
+              <td>Auto</td>
+              <td>Slash dmg dealt x1.5</td>
+              <td>Self</td>
+              <td>6</td>
+              <td>Siegfried (61) Susano-o (81)</td>
+              <td>Sword Q</td>
+            </tr>
+            <tr data-order="225">
+              <td><span class="element-tag element-pas">Passive</span></td>
+              <td>Slash Boost</td>
+              <td>Auto</td>
+              <td>Slash dmg dealt x1.25</td>
+              <td>Self</td>
+              <td>3</td>
+              <td>Jikokuten (34)</td>
+              <td>Sword 5</td>
+            </tr>
+            <tr data-order="356">
+              <td><span class="element-tag element-pas">Passive</span></td>
+              <td>Slash Driver</td>
+              <td>Auto</td>
+              <td>Slash dmg dealt x1.75</td>
+              <td>Self</td>
+              <td>99</td>
+              <td>Cendrillon</td>
+              <td>—</td>
+            </tr>
+            <tr data-order="17">
+              <td><span class="element-tag element-str">Strike</span></td>
+              <td>Sonic Punch</td>
+              <td>9% HP</td>
+              <td>√70 pwr, 10% crit, 35% Distress</td>
+              <td>1 foe</td>
+              <td>2</td>
+              <td>Jack Frost (11) Chimera (11) Polydeuces Mokoi</td>
+              <td>—</td>
+            </tr>
+            <tr data-order="319">
+              <td><span class="element-tag element-pas">Passive</span></td>
+              <td>Soul Chain</td>
+              <td>Auto</td>
+              <td>5 SP restore when receiving Shift</td>
+              <td>Self</td>
+              <td>6</td>
+              <td>Clotho (40) Lachesis (45) Vanadis (59)</td>
+              <td>—</td>
+            </tr>
+            <tr data-order="334">
+              <td><span class="element-tag element-pas">Passive</span></td>
+              <td>Soul Link</td>
+              <td>Auto</td>
+              <td>8 SP restore when receiving Shift</td>
+              <td>Self</td>
+              <td>7</td>
+              <td>Atropos (62) Norn (70) Lakshmi (74)</td>
+              <td>—</td>
+            </tr>
+            <tr data-order="318">
+              <td><span class="element-tag element-pas">Passive</span></td>
+              <td>Soul Shift</td>
+              <td>Auto</td>
+              <td>5 SP restore to ally when Shifting to them</td>
+              <td>Self</td>
+              <td>6</td>
+              <td>Cerberus (50) Thoth (43) Izanagi (52) Byakko (64) Loki (74)</td>
+              <td>—</td>
+            </tr>
+            <tr data-order="350">
+              <td><span class="element-tag element-pas">Passive</span></td>
+              <td>Spell Master</td>
+              <td>Auto</td>
+              <td>SP costs x0.5</td>
+              <td>Self</td>
+              <td>8</td>
+              <td>Cybele (73) Loki (76) Kohryu (77) Odin (80) Helel (94)</td>
+              <td>Sword K</td>
+            </tr>
+            <tr data-order="108">
+              <td><span class="element-tag element-alm">Almighty</span></td>
+              <td>Spirit Drain</td>
+              <td>3 SP</td>
+              <td>20 dmg dealt, SP restore</td>
+              <td>1 foe</td>
+              <td>3</td>
+              <td>Penthesilea (30) Leanan Sidhe (22) Incubus (39) Kaiwan Succubus Alice Mara</td>
+              <td>Sword 3</td>
+            </tr>
+            <tr data-order="379">
+              <td><span class="element-tag element-pas">Passive</span></td>
+              <td>Spirit Refresh</td>
+              <td>Auto</td>
+              <td>5 SP restore each turn</td>
+              <td>Self</td>
+              <td>99</td>
+              <td>Nemesis (P1)</td>
+              <td>—</td>
+            </tr>
+            <tr data-order="380">
+              <td><span class="element-tag element-pas">Passive</span></td>
+              <td>Spirit Restore</td>
+              <td>Auto</td>
+              <td>10 SP restore each turn</td>
+              <td>Self</td>
+              <td>99</td>
+              <td>Nemesis (P2)</td>
+              <td>—</td>
+            </tr>
+            <tr data-order="109">
+              <td><span class="element-tag element-alm">Almighty</span></td>
+              <td>Stagnant Air</td>
+              <td>12 SP</td>
+              <td>Raises ailment susceptibility for 3 turns</td>
+              <td>Universal</td>
+              <td>4</td>
+              <td>Lamia (30) Mothman Incubus (38) Hecate (43) Nidhoggr (49) Belphegor (55)</td>
+              <td>Sword 3</td>
+            </tr>
+            <tr data-order="303">
+              <td><span class="element-tag element-pas">Passive</span></td>
+              <td>Strike Amp</td>
+              <td>Auto</td>
+              <td>Strike dmg dealt x1.5</td>
+              <td>Self</td>
+              <td>6</td>
+              <td>Mada (64) Asura (88)</td>
+              <td>Sword Q</td>
+            </tr>
+            <tr data-order="226">
+              <td><span class="element-tag element-pas">Passive</span></td>
+              <td>Strike Boost</td>
+              <td>Auto</td>
+              <td>Strike dmg dealt x1.25</td>
+              <td>Self</td>
+              <td>3</td>
+              <td>Dakini (41)</td>
+              <td>Sword 5</td>
+            </tr>
+            <tr data-order="357">
+              <td><span class="element-tag element-pas">Passive</span></td>
+              <td>Strike Driver</td>
+              <td>Auto</td>
+              <td>Strike dmg dealt x1.75</td>
+              <td>Self</td>
+              <td>99</td>
+              <td>Johanna</td>
+              <td>—</td>
+            </tr>
+            <tr data-order="158">
+              <td><span class="element-tag element-sup">Support</span></td>
+              <td>Sukukaja</td>
+              <td>8 SP</td>
+              <td>Hit and evasion x1.3 for 3 turns</td>
+              <td>1 ally</td>
+              <td>1</td>
+              <td>Angel Archangel (11) Tam Lin Polydeuces (21) Yatagarasu (25)</td>
+              <td>Sword 3</td>
+            </tr>
+            <tr data-order="161">
+              <td><span class="element-tag element-sup">Support</span></td>
+              <td>Sukunda</td>
+              <td>8 SP</td>
+              <td>Hit and evasion x0.7 for 3 turns</td>
+              <td>1 foe</td>
+              <td>1</td>
+              <td>Io (17) Apsaras (4) Chimera (12) Yatagarasu</td>
+              <td>Sword 3</td>
+            </tr>
+            <tr data-order="331">
+              <td><span class="element-tag element-pas">Passive</span></td>
+              <td>Survival Trick</td>
+              <td>Auto</td>
+              <td>100% chance to endure instakill</td>
+              <td>Self</td>
+              <td>7</td>
+              <td>Arsene (29) Orobas (45) Attis (74) Satanael</td>
+              <td>Sword 9</td>
+            </tr>
+            <tr data-order="253">
+              <td><span class="element-tag element-pas">Passive</span></td>
+              <td>Survive Dark</td>
+              <td>Auto</td>
+              <td>50% chance to endure Dark instakill</td>
+              <td>Self</td>
+              <td>4</td>
+              <td>Tam Lin (18) Oberon (19) Take-Minakata (21)</td>
+              <td>—</td>
+            </tr>
+            <tr data-order="252">
+              <td><span class="element-tag element-pas">Passive</span></td>
+              <td>Survive Light</td>
+              <td>Auto</td>
+              <td>50% chance to endure Light instakill</td>
+              <td>Self</td>
+              <td>4</td>
+              <td>Slime (16) Pale Rider (26) Loa (34)</td>
+              <td>—</td>
+            </tr>
+            <tr data-order="19">
+              <td><span class="element-tag element-str">Strike</span></td>
+              <td>Swift Strike</td>
+              <td>15% HP</td>
+              <td>√60 pwr, 1-2 hits, 80% acc</td>
+              <td>All foes</td>
+              <td>4</td>
+              <td>Zouchouten (19) Neko Shogun (20) Captain Kidd (23) Mithras (29) Palladion Oni (32) Flauros</td>
+              <td>Sword 4</td>
+            </tr>
+            <tr data-order="190">
+              <td><span class="element-tag element-spe">Special</span></td>
+              <td>Sylphid Aura</td>
+              <td>24 SP</td>
+              <td>Increases party's Attack, Defense, and Accuracy/Evasion in the next battle.</td>
+              <td>Party</td>
+              <td>99</td>
+              <td>Lucia (26)</td>
+              <td>—</td>
+            </tr>
+            <tr data-order="189">
+              <td><span class="element-tag element-spe">Special</span></td>
+              <td>Tartarus Search</td>
+              <td>50 SP</td>
+              <td>Fully reveals the current floor and provides a shortcut to the next floor.</td>
+              <td>Party</td>
+              <td>99</td>
+              <td>Lucia (64)</td>
+              <td>—</td>
+            </tr>
+            <tr data-order="156">
+              <td><span class="element-tag element-sup">Support</span></td>
+              <td>Tarukaja</td>
+              <td>8 SP</td>
+              <td>Attack x1.4 for 3 turns</td>
+              <td>1 ally</td>
+              <td>1</td>
+              <td>Pixie (5) Forneus Captain Kidd (19) High Pixie (23) Palladion</td>
+              <td>Sword 3</td>
+            </tr>
+            <tr data-order="159">
+              <td><span class="element-tag element-sup">Support</span></td>
+              <td>Tarunda</td>
+              <td>8 SP</td>
+              <td>Attack x0.6 for 3 turns</td>
+              <td>1 foe</td>
+              <td>1</td>
+              <td>Orpheus (5) Onmoraki Polydeuces (15) Carmen</td>
+              <td>Sword 3</td>
+            </tr>
+            <tr data-order="7">
+              <td><span class="element-tag element-sla">Slash</span></td>
+              <td>Tempest Slash</td>
+              <td>14% HP</td>
+              <td>√50 pwr, 1-4 hits, 8% crit</td>
+              <td>1 foe</td>
+              <td>7</td>
+              <td>Cerberus (60) Cendrillon (42) Ose (47) Kamu Susano-o Chernobog Raphael Masakado</td>
+              <td>Sword 10</td>
+            </tr>
+            <tr data-order="133">
+              <td><span class="element-tag element-ail">Ailment</span></td>
+              <td>Tentarafoo</td>
+              <td>10 SP</td>
+              <td>45% Confuse</td>
+              <td>All foes</td>
+              <td>3</td>
+              <td>Sandman Penthesilea (35) Mithras (27) Milady (38) Ganga Naga Raja Kurama Tengu (47) Garuda</td>
+              <td>Sword 8</td>
+            </tr>
+            <tr data-order="176">
+              <td><span class="element-tag element-sup">Support</span></td>
+              <td>Tetrakarn</td>
+              <td>24 SP</td>
+              <td>Repels next phys attack</td>
+              <td>1 ally</td>
+              <td>5</td>
+              <td>Milady (40) Nemesis (42) Seiryu (40) Shiki-Ouji (46) Astarte Decarabia Seth Skadi Kohryu (75)</td>
+              <td>Sword 10</td>
+            </tr>
+            <tr data-order="65">
+              <td><span class="element-tag element-ele">Electric</span></td>
+              <td>Thunder Reign</td>
+              <td>46 SP</td>
+              <td>√600 pwr, 60% Shock</td>
+              <td>1 foe</td>
+              <td>8</td>
+              <td>Odin (75)</td>
+              <td>—</td>
+            </tr>
+            <tr data-order="29">
+              <td><span class="element-tag element-pie">Pierce</span></td>
+              <td>Torrent Shot</td>
+              <td>11% HP</td>
+              <td>√30 pwr, 2-4 hits, 85% acc, 10% crit</td>
+              <td>1 foe</td>
+              <td>4</td>
+              <td>Hermes (25) Naga (19) Matador Power (27) Setanta Eligor Milady Orobas Cu Chulainn Shiki-Ouji</td>
+              <td>Sword 6</td>
+            </tr>
+            <tr data-order="184">
+              <td><span class="element-tag element-sup">Support</span></td>
+              <td>Tranquility</td>
+              <td>Gauge</td>
+              <td>Concentrate</td>
+              <td>All allies</td>
+              <td>99</td>
+              <td>Io (T2)</td>
+              <td>—</td>
+            </tr>
+            <tr data-order="121">
+              <td><span class="element-tag element-alm">Almighty</span></td>
+              <td>Trickster</td>
+              <td>Gauge</td>
+              <td>√300 pwr, 80% ailment</td>
+              <td>All foes</td>
+              <td>99</td>
+              <td>Loki (T1) Susano-o (T1)</td>
+              <td>—</td>
+            </tr>
+            <tr data-order="345">
+              <td><span class="element-tag element-pas">Passive</span></td>
+              <td>Unshaken Will</td>
+              <td>Auto</td>
+              <td>Prevents Confuse, Fear, Charm, Distress, Rage</td>
+              <td>Self</td>
+              <td>8</td>
+              <td>Futsunushi (81) Masakado (86) Asura</td>
+              <td>—</td>
+            </tr>
+            <tr data-order="1">
+              <td><span class="element-tag element-sla">Slash</span></td>
+              <td>Vacuum Slash</td>
+              <td>14% HP</td>
+              <td>√85 pwr</td>
+              <td>All foes</td>
+              <td>3</td>
+              <td>Hermes (13) Valkyrie (13) Rakshasa Matador Arsene (25)</td>
+              <td>Sword 4</td>
+            </tr>
+            <tr data-order="76">
+              <td><span class="element-tag element-win">Wind</span></td>
+              <td>Vacuum Wave</td>
+              <td>44 SP</td>
+              <td>√500 pwr</td>
+              <td>All foes</td>
+              <td>99</td>
+              <td>Mercurius</td>
+              <td>—</td>
+            </tr>
+            <tr data-order="352">
+              <td><span class="element-tag element-pas">Passive</span></td>
+              <td>Victory Cry</td>
+              <td>Auto</td>
+              <td>100% max HP + SP restore after battle</td>
+              <td>Self</td>
+              <td>9</td>
+              <td>Orpheus Telos</td>
+              <td>—</td>
+            </tr>
+            <tr data-order="330">
+              <td><span class="element-tag element-pas">Passive</span></td>
+              <td>Vidyaraja's Blessing</td>
+              <td>Auto</td>
+              <td>Slash, Strike, Pierce evasion x1.15</td>
+              <td>Self</td>
+              <td>7</td>
+              <td>Cendrillon (40)</td>
+              <td>Sword J</td>
+            </tr>
+            <tr data-order="32">
+              <td><span class="element-tag element-pie">Pierce</span></td>
+              <td>Vile Assault</td>
+              <td>15% HP</td>
+              <td>√400 pwr, dmg dealt x1.5 on Downed foes</td>
+              <td>1 foe</td>
+              <td>7</td>
+              <td>Hermes (60) Nemesis (51) Kaiwan (43) Hecatoncheires Mishaguji (52) Koumokuten (56) Mada (59) Bishamonten Ananta Abaddon (79)</td>
+              <td>Sword J</td>
+            </tr>
+            <tr data-order="111">
+              <td><span class="element-tag element-alm">Almighty</span></td>
+              <td>Virus Breath</td>
+              <td>25 SP</td>
+              <td>√200 pwr, 40% Poison</td>
+              <td>All foes</td>
+              <td>5</td>
+              <td>Cerberus (43) Girimekhala (40) Kaiwan Nidhoggr (48) Arahabaki (72) Abaddon</td>
+              <td>Sword 8</td>
+            </tr>
+            <tr data-order="10">
+              <td><span class="element-tag element-sla">Slash</span></td>
+              <td>Vorpal Blade</td>
+              <td>22% HP</td>
+              <td>√580 pwr, 13% crit</td>
+              <td>All foes</td>
+              <td>8</td>
+              <td>Hermes (75) Kamu Susano-o (53) Uriel Kali (70) Skadi Futsunushi Susano-o Chi You</td>
+              <td>Sword Q</td>
+            </tr>
+            <tr data-order="366">
+              <td><span class="element-tag element-pas">Passive</span></td>
+              <td>Weakness Amp</td>
+              <td>Auto</td>
+              <td>Striking weakness dmg dealt x1.2</td>
+              <td>Self</td>
+              <td>99</td>
+              <td>—</td>
+              <td>60% compendium completion</td>
+            </tr>
+            <tr data-order="365">
+              <td><span class="element-tag element-pas">Passive</span></td>
+              <td>Weakness Boost</td>
+              <td>Auto</td>
+              <td>Striking weakness dmg dealt x1.1</td>
+              <td>Self</td>
+              <td>99</td>
+              <td>—</td>
+              <td>30% compendium completion</td>
+            </tr>
+            <tr data-order="375">
+              <td><span class="element-tag element-pas">Passive</span></td>
+              <td>Weakness Buffer</td>
+              <td>Auto</td>
+              <td>All weakness dmg taken x0.9</td>
+              <td>Self</td>
+              <td>99</td>
+              <td>Lucia (P1)</td>
+              <td>—</td>
+            </tr>
+            <tr data-order="376">
+              <td><span class="element-tag element-pas">Passive</span></td>
+              <td>Weakness Mitigator</td>
+              <td>Auto</td>
+              <td>All weakness dmg taken x0.85</td>
+              <td>Self</td>
+              <td>99</td>
+              <td>Lucia (P2)</td>
+              <td>—</td>
+            </tr>
+            <tr data-order="66">
+              <td><span class="element-tag element-ele">Electric</span></td>
+              <td>Wild Thunder</td>
+              <td>48 SP</td>
+              <td>√450 pwr, 35% Shock</td>
+              <td>All foes</td>
+              <td>99</td>
+              <td>Seiten Taisei A</td>
+              <td>—</td>
+            </tr>
+            <tr data-order="307">
+              <td><span class="element-tag element-pas">Passive</span></td>
+              <td>Wind Amp</td>
+              <td>Auto</td>
+              <td>Wind dmg dealt x1.5</td>
+              <td>Self</td>
+              <td>6</td>
+              <td>Io (74) Atropos (61) Norn</td>
+              <td>Sword Q</td>
+            </tr>
+            <tr data-order="230">
+              <td><span class="element-tag element-pas">Passive</span></td>
+              <td>Wind Boost</td>
+              <td>Auto</td>
+              <td>Wind dmg dealt x1.25</td>
+              <td>Self</td>
+              <td>3</td>
+              <td>Fortuna (20) Orobas (40)</td>
+              <td>Sword 5</td>
+            </tr>
+            <tr data-order="167">
+              <td><span class="element-tag element-sup">Support</span></td>
+              <td>Wind Break</td>
+              <td>12 SP</td>
+              <td>Removes Wind resistance for 3 turns</td>
+              <td>All foes</td>
+              <td>3</td>
+              <td>Io (30) Kushi Mitama (29) Clotho Orobas</td>
+              <td>Sword 4</td>
+            </tr>
+            <tr data-order="362">
+              <td><span class="element-tag element-pas">Passive</span></td>
+              <td>Wind Driver</td>
+              <td>Auto</td>
+              <td>Wind dmg dealt x1.75</td>
+              <td>Self</td>
+              <td>99</td>
+              <td>Zorro</td>
+              <td>—</td>
+            </tr>
+            <tr data-order="2">
+              <td><span class="element-tag element-sla">Slash</span></td>
+              <td>Zan-ei</td>
+              <td>10% HP</td>
+              <td>√100 pwr, 88% acc, 10% crit, dmg dealt x1.75 during New Moon</td>
+              <td>1 foe</td>
+              <td>3</td>
+              <td>Oberon (18) Mithras Yatagarasu Jikokuten</td>
+              <td>Sword 6</td>
+            </tr>
+            <tr data-order="59">
+              <td><span class="element-tag element-ele">Electric</span></td>
+              <td>Zio</td>
+              <td>4 SP</td>
+              <td>√40 pwr, 15% Shock</td>
+              <td>1 foe</td>
+              <td>2</td>
+              <td>Pixie (4) Omoikane Lilim Tam Lin Zouchouten Polydeuces Oberon Take-Minakata Yamata-no-Orochi</td>
+              <td>Sword 2</td>
+            </tr>
+            <tr data-order="63">
+              <td><span class="element-tag element-ele">Electric</span></td>
+              <td>Ziodyne</td>
+              <td>14 SP</td>
+              <td>√220 pwr, 15% Shock</td>
+              <td>1 foe</td>
+              <td>6</td>
+              <td>Polydeuces (54) Thunderbird (39) Nemesis (55) Izanagi Mishaguji (49) Dionysus Atropos (57) Gabriel Barong Thor Loki Baal Zebul (74) Mother Harlot Vishnu</td>
+              <td>Sword 10</td>
+            </tr>
+            <tr data-order="61">
+              <td><span class="element-tag element-ele">Electric</span></td>
+              <td>Zionga</td>
+              <td>8 SP</td>
+              <td>√100 pwr, 15% Shock</td>
+              <td>1 foe</td>
+              <td>4</td>
+              <td>Polydeuces (28) Oberon (21) Captain Kidd (21) Take-Minakata (22) Take-Mikazuchi (24) Setanta (30) Mothman (32) Loa (36) Nemesis Thoth</td>
+              <td>Sword 6</td>
+            </tr>
+          </tbody>
         </table>
       </div>
 

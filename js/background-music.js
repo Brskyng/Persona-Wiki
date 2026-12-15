@@ -11,9 +11,9 @@
 
   try {
     const savedPreference = sessionStorage.getItem("persona-wiki:music-enabled");
-    if (savedPreference === "true") musicEnabled = true;
-    if (savedPreference === "false") musicEnabled = false;
-    if (savedPreference !== null && savedPreference !== "true" && savedPreference !== "false") {
+    if (savedPreference === "false") {
+      musicEnabled = false;
+    } else if (savedPreference !== null && savedPreference !== "true") {
       console.error("Préférence de musique enregistrée invalide.");
     }
   } catch (error) {
@@ -26,8 +26,8 @@
       return;
     }
 
-    document.removeEventListener("pointerdown", handlePointerDown, true);
-    document.removeEventListener("keydown", handleKeyDown, true);
+    document.removeEventListener("pointerdown", startBackgroundMusic, true);
+    document.removeEventListener("keydown", startBackgroundMusic, true);
   };
 
   const startBackgroundMusic = () => {
@@ -37,23 +37,14 @@
       .play()
       .then(musicStarted)
       .catch((error) => {
-        if (!musicEnabled) return;
-
-        if (error.name === "NotAllowedError") return;
+        // NotAllowedError: the browser waits for a click or a key press.
+        if (!musicEnabled || error.name === "NotAllowedError") return;
         console.error("Impossible de démarrer la musique de fond.", error);
       })
       .finally(() => {
         playAttempt = undefined;
       });
   };
-
-  function handlePointerDown() {
-    startBackgroundMusic();
-  }
-
-  function handleKeyDown() {
-    startBackgroundMusic();
-  }
 
   document.addEventListener("menu-music-toggle", (event) => {
     const enabled = event.detail?.enabled;
@@ -80,8 +71,8 @@
       backgroundMusic.error,
     );
   });
-  document.addEventListener("pointerdown", handlePointerDown, true);
-  document.addEventListener("keydown", handleKeyDown, true);
+  document.addEventListener("pointerdown", startBackgroundMusic, true);
+  document.addEventListener("keydown", startBackgroundMusic, true);
 
   // Clics et touches faits dans une page du wiki (calque <iframe>, voir wiki-navigation.js).
   window.addEventListener("message", (event) => {

@@ -1,25 +1,14 @@
+// Social Links page: the chips, the table and the tips are written in social-links.html.
+// This script only filters and sorts the rows that are already there.
 (() => {
-  const typeChips = document.getElementById("type-chips");
+  const form = document.querySelector(".item-filters");
+  const chips = document.querySelectorAll("#type-chips [data-filter]");
   const searchInput = document.getElementById("sl-search");
   const resetButton = document.getElementById("reset-filters");
-  const tableHead = document.getElementById("sl-head");
+  const headers = document.querySelectorAll("#sl-head th");
   const tableBody = document.getElementById("sl-rows");
   const status = document.getElementById("sl-status");
-  const tipsList = document.getElementById("sl-tips-list");
 
-  if (
-    !typeChips ||
-    !(searchInput instanceof HTMLInputElement) ||
-    !(resetButton instanceof HTMLButtonElement) ||
-    !(tableHead instanceof HTMLTableRowElement) ||
-    !(tableBody instanceof HTMLTableSectionElement) ||
-    !status ||
-    !tipsList
-  ) {
-    throw new Error("Les éléments de la page Social Links sont introuvables.");
-  }
-
-  const dataUrl = new URL("../data/social-links-data.json", document.currentScript.src);
   const MONTHS = ["Jan", "Feb", "Mar", "Apr", "May", "Jun", "Jul", "Aug", "Sep", "Oct", "Nov", "Dec"];
 
   // The in-game year runs from April to the following March.
@@ -31,92 +20,66 @@
     return ((month - 3 + 12) % 12) * 100 + Number(match[2]);
   }
 
-  const FILTERS = [
-    { id: "all", label: "All", test: () => true },
-    { id: "automatic", label: "Automatic", test: (link) => link.type === "automatic" },
-    { id: "requirement", label: "Unlock condition", test: (link) => link.type === "requirement" },
-    { id: "free", label: "Free", test: (link) => link.type === "free" },
-    { id: "romance", label: "Romance", test: (link) => link.romance },
-  ];
+  // Text of a cell without its extra tags (type, note...).
+  function firstText(cell) {
+    return cell.firstChild ? cell.firstChild.textContent : "";
+  }
 
-  const TYPE_LABELS = {
-    automatic: "Automatic",
-    requirement: "Unlock condition",
-    free: "Free",
+  // Read each row once. The rows are written in "No." order.
+  const links = Array.from(tableBody.rows, (row) => {
+    const cells = row.cells;
+    const note = cells[4].querySelector(".sl-note");
+    const memento = cells[7].querySelector(".sl-reward-memento");
+    return {
+      row,
+      number: Number(row.dataset.number),
+      type: row.dataset.type,
+      romance: cells[2].querySelector(".is-romance") !== null,
+      numeral: cells[0].textContent,
+      arcana: cells[1].textContent,
+      person: firstText(cells[2]),
+      start: cells[3].textContent,
+      requirement: firstText(cells[4]),
+      note: note ? note.textContent : "",
+      availability: cells[5].textContent,
+      location: cells[6].textContent,
+      ultimate: cells[7].querySelector(".sl-reward-ultimate").textContent,
+      memento: memento ? memento.textContent.replace("Memento: ", "") : "",
+    };
+  });
+
+  const FILTERS = {
+    all: () => true,
+    automatic: (link) => link.type === "automatic",
+    requirement: (link) => link.type === "requirement",
+    free: (link) => link.type === "free",
+    romance: (link) => link.romance,
   };
 
-  const COLUMNS = [
-    { label: "No.", key: (link) => link.number },
-    { label: "Arcana", key: (link) => link.arcana },
-    { label: "Social Link", key: (link) => link.person },
-    { label: "Start", key: (link) => dateKey(link.start) },
-    { label: "Requirement", key: (link) => link.requirement },
-    { label: "Availability", key: (link) => link.availability },
-    { label: "Location", key: (link) => link.location },
-    { label: "Max reward", key: (link) => link.ultimate },
+  // Same order as the table columns.
+  const SORT_KEYS = [
+    (link) => link.number,
+    (link) => link.arcana,
+    (link) => link.person,
+    (link) => dateKey(link.start),
+    (link) => link.requirement,
+    (link) => link.availability,
+    (link) => link.location,
+    (link) => link.ultimate,
   ];
 
-  let links = [];
+  const emptyRow = document.createElement("tr");
+  const emptyCell = emptyRow.insertCell();
+  emptyCell.className = "empty-results";
+  emptyCell.colSpan = headers.length;
+  emptyCell.textContent = "No social links match these filters.";
+
   let filterId = "all";
   let sortColumn = 0;
   let sortDirection = 1;
 
-  function currentFilter() {
-    return FILTERS.find((filter) => filter.id === filterId) || FILTERS[0];
-  }
-
-  function renderChips() {
-    typeChips.replaceChildren(
-      ...FILTERS.map((filter) => {
-        const selected = filter.id === filterId;
-        const chip = document.createElement("button");
-        chip.type = "button";
-        chip.className = "item-chip";
-        chip.classList.toggle("is-selected", selected);
-        chip.setAttribute("aria-pressed", String(selected));
-        chip.textContent = filter.label;
-        const countTag = document.createElement("span");
-        countTag.className = "item-chip-count";
-        countTag.textContent = String(links.filter(filter.test).length);
-        chip.append(countTag);
-        chip.addEventListener("click", () => {
-          filterId = filter.id;
-          renderAll();
-        });
-        return chip;
-      }),
-    );
-  }
-
-  function renderHead() {
-    tableHead.replaceChildren(
-      ...COLUMNS.map((column, index) => {
-        const header = document.createElement("th");
-        header.scope = "col";
-        header.setAttribute(
-          "aria-sort",
-          index === sortColumn ? (sortDirection === 1 ? "ascending" : "descending") : "none",
-        );
-        const button = document.createElement("button");
-        button.type = "button";
-        button.textContent = column.label;
-        button.addEventListener("click", () => {
-          if (sortColumn === index) {
-            sortDirection *= -1;
-          } else {
-            sortColumn = index;
-            sortDirection = 1;
-          }
-          renderAll();
-        });
-        header.append(button);
-        return header;
-      }),
-    );
-  }
-
   function compare(left, right) {
-    const key = COLUMNS[sortColumn].key;
+    const key = SORT_KEYS[sortColumn];
     const a = key(left);
     const b = key(right);
     if (typeof a === "number" && typeof b === "number") return (a - b) * sortDirection;
@@ -142,135 +105,73 @@
       link.ultimate,
       link.note,
       link.romance ? "romance" : "",
-    ].some((value) => String(value || "").toLocaleLowerCase().includes(query));
+    ].some((value) => value.toLocaleLowerCase().includes(query));
   }
 
-  function cell(text, className) {
-    const td = document.createElement("td");
-    if (className) td.className = className;
-    td.textContent = text || "—";
-    return td;
-  }
-
-  function tag(text, className) {
-    const span = document.createElement("span");
-    span.className = className ? `sl-tag ${className}` : "sl-tag";
-    span.textContent = text;
-    return span;
-  }
-
-  function buildRow(link) {
-    const row = document.createElement("tr");
-
-    row.append(cell(link.numeral));
-    row.append(cell(link.arcana, "sl-arcana"));
-
-    const person = cell(link.person, "sl-person");
-    person.append(document.createElement("br"));
-    person.append(tag(TYPE_LABELS[link.type] || link.type));
-    if (link.romance) person.append(tag("Romance", "is-romance"));
-    row.append(person);
-
-    row.append(cell(link.start, "sl-start"));
-
-    const requirement = cell(link.requirement, "is-long");
-    if (link.note) {
-      const note = document.createElement("span");
-      note.className = "sl-note";
-      note.textContent = link.note;
-      requirement.append(note);
+  function updateChips() {
+    for (const chip of chips) {
+      const selected = chip.dataset.filter === filterId;
+      chip.classList.toggle("is-selected", selected);
+      chip.setAttribute("aria-pressed", String(selected));
     }
-    row.append(requirement);
+  }
 
-    row.append(cell(link.availability));
-    row.append(cell(link.location, "is-long"));
-
-    const reward = document.createElement("td");
-    const ultimate = document.createElement("span");
-    ultimate.className = "sl-reward-ultimate";
-    ultimate.textContent = link.ultimate || "—";
-    reward.append(ultimate);
-    if (link.memento) {
-      const memento = document.createElement("span");
-      memento.className = "sl-reward-memento";
-      memento.textContent = `Memento: ${link.memento}`;
-      reward.append(memento);
-    }
-    row.append(reward);
-
-    return row;
+  function updateHeaders() {
+    headers.forEach((header, index) => {
+      let sort = "none";
+      if (index === sortColumn) sort = sortDirection === 1 ? "ascending" : "descending";
+      header.setAttribute("aria-sort", sort);
+    });
   }
 
   function renderRows() {
     const query = searchInput.value.trim().toLocaleLowerCase();
-    const filter = currentFilter();
     const filtered = links
-      .filter((link) => filter.test(link) && matches(link, query))
+      .filter((link) => FILTERS[filterId](link) && matches(link, query))
       .sort(compare);
 
-    const fragment = document.createDocumentFragment();
     if (filtered.length === 0) {
-      const row = document.createElement("tr");
-      const td = document.createElement("td");
-      td.className = "empty-results";
-      td.colSpan = COLUMNS.length;
-      td.textContent = "No social links match these filters.";
-      row.append(td);
-      fragment.append(row);
+      tableBody.replaceChildren(emptyRow);
     } else {
-      for (const link of filtered) fragment.append(buildRow(link));
+      tableBody.replaceChildren(...filtered.map((link) => link.row));
     }
-
-    tableBody.replaceChildren(fragment);
     status.textContent = `${filtered.length} of ${links.length} social links`;
   }
 
-  function renderTips(tips) {
-    tipsList.replaceChildren(
-      ...tips.map((tip) => {
-        const item = document.createElement("li");
-        item.textContent = tip;
-        return item;
-      }),
-    );
+  for (const chip of chips) {
+    chip.addEventListener("click", () => {
+      filterId = chip.dataset.filter;
+      updateChips();
+      renderRows();
+    });
   }
 
-  function renderAll() {
-    renderChips();
-    renderHead();
-    renderRows();
-  }
-
-  async function loadLinks() {
-    try {
-      const response = await fetch(dataUrl);
-      if (!response.ok) {
-        throw new Error(`Chargement des Social Links impossible (${response.status}).`);
+  headers.forEach((header, index) => {
+    header.querySelector("button").addEventListener("click", () => {
+      if (sortColumn === index) {
+        sortDirection *= -1;
+      } else {
+        sortColumn = index;
+        sortDirection = 1;
       }
-      const data = await response.json();
-      if (!Array.isArray(data.links) || data.links.length === 0) {
-        throw new Error("Le fichier des Social Links a un format invalide.");
-      }
-      links = data.links;
-      renderTips(Array.isArray(data.tips) ? data.tips : []);
-      renderAll();
-    } catch (error) {
-      status.textContent = "Social links could not be loaded. Please try again later.";
-      console.error("Impossible de charger les Social Links.", error);
-    }
-  }
-
-  searchInput.addEventListener("input", () => {
-    if (links.length) renderRows();
+      updateHeaders();
+      renderRows();
+    });
   });
+
+  form.addEventListener("submit", (event) => event.preventDefault());
+  searchInput.addEventListener("input", renderRows);
 
   resetButton.addEventListener("click", () => {
     searchInput.value = "";
     filterId = "all";
     sortColumn = 0;
     sortDirection = 1;
-    if (links.length) renderAll();
+    updateChips();
+    updateHeaders();
+    renderRows();
   });
 
-  loadLinks();
+  // The browser may restore the search field after a reload: apply it.
+  renderRows();
 })();

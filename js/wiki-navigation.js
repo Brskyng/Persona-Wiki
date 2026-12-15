@@ -1,8 +1,7 @@
 (() => {
   // Les pages du wiki s'ouvrent dans un calque <iframe> au-dessus du menu :
   // index.html n'est jamais déchargé, donc la musique de fond continue sans coupure.
-  const wikiRoot = document.currentScript?.dataset.wikiRoot || "";
-  const wikiBase = new URL(wikiRoot || "./", document.baseURI);
+  const wikiBase = new URL("./", document.baseURI);
   const queryKey = "wiki";
   const allowedPage = /^[a-z0-9-]+\.html(\?[\w=&%.-]*)?$/i;
   const pages = new Map([
@@ -59,19 +58,9 @@
     frame.className = "wiki-frame";
     frame.title = "Wiki Persona";
     frame.src = source.href;
-    Object.assign(frame.style, {
-      position: "fixed",
-      inset: "0",
-      width: "100%",
-      height: "100%",
-      border: "0",
-      zIndex: "1000",
-      background: "#000",
-      opacity: "0",
-      transition: "opacity 180ms ease-out",
-    });
+    // Position and fade-in are in style.css (.wiki-frame).
     frame.addEventListener("load", () => {
-      if (frame) frame.style.opacity = "1";
+      frame?.classList.add("is-loaded");
       frame?.focus();
     });
     document.body.append(frame);

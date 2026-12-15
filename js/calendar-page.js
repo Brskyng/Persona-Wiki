@@ -69,6 +69,7 @@
   chips.forEach(function (chip) {
     chip.addEventListener("click", function () { select(chip.dataset.filter); });
   });
+  search.form.addEventListener("submit", function (event) { event.preventDefault(); });
   search.addEventListener("input", apply);
   reset.addEventListener("click", function () {
     search.value = "";

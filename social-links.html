@@ -41,10 +41,16 @@
 
       <div class="item-filter-group">
         <h2 id="type-label">Show</h2>
-        <div class="item-chips" id="type-chips" role="group" aria-labelledby="type-label"></div>
+        <div class="item-chips" id="type-chips" role="group" aria-labelledby="type-label">
+          <button class="item-chip is-selected" type="button" data-filter="all" aria-pressed="true">All<span class="item-chip-count">22</span></button>
+          <button class="item-chip" type="button" data-filter="automatic" aria-pressed="false">Automatic<span class="item-chip-count">4</span></button>
+          <button class="item-chip" type="button" data-filter="requirement" aria-pressed="false">Unlock condition<span class="item-chip-count">12</span></button>
+          <button class="item-chip" type="button" data-filter="free" aria-pressed="false">Free<span class="item-chip-count">6</span></button>
+          <button class="item-chip" type="button" data-filter="romance" aria-pressed="false">Romance<span class="item-chip-count">6</span></button>
+        </div>
       </div>
 
-      <form class="item-filters" role="search" onsubmit="return false">
+      <form class="item-filters" role="search">
         <label class="filter-field">
           Search
           <input id="sl-search" type="search" placeholder="Name, arcana, location…" autocomplete="off">
@@ -54,15 +60,255 @@
 
       <details class="sl-tips">
         <summary>Tips for ranking up faster</summary>
-        <ul id="sl-tips-list"></ul>
+        <ul id="sl-tips-list">
+          <li>Carry a Persona of the same Arcana to earn about 1.5× more points with that link.</li>
+          <li>Ranking first in your class gives a 1.5× bonus with your classmates; making the top 10 gives 1.2×.</li>
+          <li>Max Charm gives an extra 1.5× bonus.</li>
+          <li>In Reload, links never break. Some can reverse if you neglect them, and you can always fix them.</li>
+          <li>Romance options can be kept platonic, so you can max every link without picking a partner.</li>
+          <li>From Nov 11, the Dating Site Note helps you see who is free to hang out.</li>
+          <li>On Christmas Eve, your partner gives you a gift: Fuuka's Cookie, Champagne (Mitsuru), Chocolate Cake (Yukari), Handmade Keychain (Chihiro) or Medicated Patch (Yuko).</li>
+        </ul>
       </details>
 
-      <p class="items-status" id="sl-status" role="status" aria-live="polite">Loading social links…</p>
+      <p class="items-status" id="sl-status" role="status" aria-live="polite">22 of 22 social links</p>
 
       <div class="items-table-wrap">
         <table class="items-table sl-table">
-          <thead><tr id="sl-head"></tr></thead>
-          <tbody id="sl-rows"></tbody>
+          <thead>
+            <tr id="sl-head">
+              <th scope="col" aria-sort="ascending"><button type="button">No.</button></th>
+              <th scope="col" aria-sort="none"><button type="button">Arcana</button></th>
+              <th scope="col" aria-sort="none"><button type="button">Social Link</button></th>
+              <th scope="col" aria-sort="none"><button type="button">Start</button></th>
+              <th scope="col" aria-sort="none"><button type="button">Requirement</button></th>
+              <th scope="col" aria-sort="none"><button type="button">Availability</button></th>
+              <th scope="col" aria-sort="none"><button type="button">Location</button></th>
+              <th scope="col" aria-sort="none"><button type="button">Max reward</button></th>
+            </tr>
+          </thead>
+          <tbody id="sl-rows">
+            <tr data-number="0" data-type="automatic">
+              <td>0</td>
+              <td class="sl-arcana">Fool</td>
+              <td class="sl-person">SEES<br><span class="sl-tag">Automatic</span></td>
+              <td class="sl-start">Apr 18</td>
+              <td class="is-long">Automatic, after the first Full Moon boss.<span class="sl-note">Ranks up through the story. Maxes on Dec 31, then becomes the Judgement link.</span></td>
+              <td>Story events only</td>
+              <td class="is-long">—</td>
+              <td><span class="sl-reward-ultimate">Susano-o</span></td>
+            </tr>
+            <tr data-number="1" data-type="automatic">
+              <td>I</td>
+              <td class="sl-arcana">Magician</td>
+              <td class="sl-person">Kenji Tomochika<br><span class="sl-tag">Automatic</span></td>
+              <td class="sl-start">Apr 22</td>
+              <td class="is-long">Automatic.<span class="sl-note">Rank 3 is needed for the Moon and Sun links.</span></td>
+              <td>Tue, Thu, Fri · Daytime</td>
+              <td class="is-long">Classroom 2F, Gekkoukan High</td>
+              <td><span class="sl-reward-ultimate">Futsunushi</span><span class="sl-reward-memento">Memento: Handmade Choker</span></td>
+            </tr>
+            <tr data-number="2" data-type="requirement">
+              <td>II</td>
+              <td class="sl-arcana">Priestess</td>
+              <td class="sl-person">Fuuka Yamagishi<br><span class="sl-tag">Unlock condition</span><span class="sl-tag is-romance">Romance</span></td>
+              <td class="sl-start">Jun 19</td>
+              <td class="is-long">Max Courage (Badass) and Fortune rank 1.<span class="sl-note">Christmas gift: Fuuka's Cookie.</span></td>
+              <td>Mon, Fri, Sat · Daytime</td>
+              <td class="is-long">Outside the 2F restroom, Gekkoukan High</td>
+              <td><span class="sl-reward-ultimate">Scathach</span><span class="sl-reward-memento">Memento: Fuuka's Headphones</span></td>
+            </tr>
+            <tr data-number="3" data-type="requirement">
+              <td>III</td>
+              <td class="sl-arcana">Empress</td>
+              <td class="sl-person">Mitsuru Kirijo<br><span class="sl-tag">Unlock condition</span><span class="sl-tag is-romance">Romance</span></td>
+              <td class="sl-start">Nov 21</td>
+              <td class="is-long">Max Academics (Genius), after the Kyoto trip.<span class="sl-note">Can still be ranked in the week before final exams. Christmas gift: Champagne.</span></td>
+              <td>Tue, Wed, Thu, Sat · Daytime</td>
+              <td class="is-long">Near the Faculty Office, 1F, Gekkoukan High</td>
+              <td><span class="sl-reward-ultimate">Alilat</span><span class="sl-reward-memento">Memento: Motorcycle Key</span></td>
+            </tr>
+            <tr data-number="4" data-type="free">
+              <td>IV</td>
+              <td class="sl-arcana">Emperor</td>
+              <td class="sl-person">Hidetoshi Odagiri<br><span class="sl-tag">Free</span></td>
+              <td class="sl-start">Apr 27</td>
+              <td class="is-long">Join the Student Council (Mitsuru signs you up).<span class="sl-note">Also available on Tuesdays and Thursdays after Jan 25.</span></td>
+              <td>Mon, Wed, Fri · Daytime</td>
+              <td class="is-long">Student Council Room, Gekkoukan High</td>
+              <td><span class="sl-reward-ultimate">Odin</span><span class="sl-reward-memento">Memento: Cheap Lighter</span></td>
+            </tr>
+            <tr data-number="5" data-type="free">
+              <td>V</td>
+              <td class="sl-arcana">Hierophant</td>
+              <td class="sl-person">Bunkichi &amp; Mitsuko Kitamura<br><span class="sl-tag">Free</span></td>
+              <td class="sl-start">Apr 25</td>
+              <td class="is-long">Bring them a Persimmon Leaf from the tree in the school's 1F corridor.<span class="sl-note">Rank 3 is needed for the Temperance link.</span></td>
+              <td>Tue – Sun · Daytime</td>
+              <td class="is-long">Bookworms Used Books, Iwatodai Strip Mall</td>
+              <td><span class="sl-reward-ultimate">Kohryu</span><span class="sl-reward-memento">Memento: Persimmon Fruit</span></td>
+            </tr>
+            <tr data-number="6" data-type="requirement">
+              <td>VI</td>
+              <td class="sl-arcana">Lovers</td>
+              <td class="sl-person">Yukari Takeba<br><span class="sl-tag">Unlock condition</span><span class="sl-tag is-romance">Romance</span></td>
+              <td class="sl-start">Jul 25</td>
+              <td class="is-long">Max Charm (Charismatic), after the Yakushima trip.<span class="sl-note">Christmas gift: Chocolate Cake.</span></td>
+              <td>Mon, Wed, Thu, Sat · Daytime</td>
+              <td class="is-long">Classroom 2F, Gekkoukan High</td>
+              <td><span class="sl-reward-ultimate">Cybele</span><span class="sl-reward-memento">Memento: Yukari's Strap</span></td>
+            </tr>
+            <tr data-number="7" data-type="free">
+              <td>VII</td>
+              <td class="sl-arcana">Chariot</td>
+              <td class="sl-person">Kazushi Miyamoto<br><span class="sl-tag">Free</span></td>
+              <td class="sl-start">Apr 23</td>
+              <td class="is-long">Join the Track Team.<span class="sl-note">Starts automatically on May 28 if you haven't joined yet. Leads to the Strength link.</span></td>
+              <td>Mon, Tue, Thu, Fri · Daytime</td>
+              <td class="is-long">Classroom 1F, Gekkoukan High</td>
+              <td><span class="sl-reward-ultimate">Thor</span><span class="sl-reward-memento">Memento: Sports Tape</span></td>
+            </tr>
+            <tr data-number="8" data-type="requirement">
+              <td>VIII</td>
+              <td class="sl-arcana">Justice</td>
+              <td class="sl-person">Chihiro Fushimi<br><span class="sl-tag">Unlock condition</span><span class="sl-tag is-romance">Romance</span></td>
+              <td class="sl-start">May 7</td>
+              <td class="is-long">Emperor link started, then talk to her on four different days.<span class="sl-note">Christmas gift: Handmade Keychain.</span></td>
+              <td>Tue, Thu, Sat · Daytime</td>
+              <td class="is-long">Near the Student Council Room, Gekkoukan High</td>
+              <td><span class="sl-reward-ultimate">Melchizedek</span><span class="sl-reward-memento">Memento: Manga</span></td>
+            </tr>
+            <tr data-number="9" data-type="free">
+              <td>IX</td>
+              <td class="sl-arcana">Hermit</td>
+              <td class="sl-person">Maya (Isako Toriumi)<br><span class="sl-tag">Free</span></td>
+              <td class="sl-start">Apr 29</td>
+              <td class="is-long">Get the online game from Junpei after the dorm's power comes back.<span class="sl-note">In Reload a session only uses the daytime slot. Rank 4 is needed for the Devil link.</span></td>
+              <td>Sun &amp; some holidays · Daytime</td>
+              <td class="is-long">Laptop in your dorm room (online game)</td>
+              <td><span class="sl-reward-ultimate">Arahabaki</span><span class="sl-reward-memento">Memento: Screenshot Data</span></td>
+            </tr>
+            <tr data-number="10" data-type="free">
+              <td>X</td>
+              <td class="sl-arcana">Fortune</td>
+              <td class="sl-person">Keisuke Hiraga<br><span class="sl-tag">Free</span></td>
+              <td class="sl-start">Jun 17</td>
+              <td class="is-long">Join the Art Club.<span class="sl-note">Rank 1 is needed for the Priestess link.</span></td>
+              <td>Tue, Wed, Thu · Daytime</td>
+              <td class="is-long">Outside the Art Club, Gekkoukan High</td>
+              <td><span class="sl-reward-ultimate">Lakshmi</span><span class="sl-reward-memento">Memento: Award Letter</span></td>
+            </tr>
+            <tr data-number="11" data-type="requirement">
+              <td>XI</td>
+              <td class="sl-arcana">Strength</td>
+              <td class="sl-person">Yuko Nishiwaki<br><span class="sl-tag">Unlock condition</span><span class="sl-tag is-romance">Romance</span></td>
+              <td class="sl-start">Apr 24</td>
+              <td class="is-long">Chariot rank 1, then offer to walk her home.<span class="sl-note">Rank 4 leads to the Tower link. Christmas gift: Medicated Patch.</span></td>
+              <td>Wed, Sat · Daytime</td>
+              <td class="is-long">Outside Classroom 2F, Gekkoukan High</td>
+              <td><span class="sl-reward-ultimate">Atavaka</span><span class="sl-reward-memento">Memento: Kids' Letter</span></td>
+            </tr>
+            <tr data-number="12" data-type="requirement">
+              <td>XII</td>
+              <td class="sl-arcana">Hanged Man</td>
+              <td class="sl-person">Maiko Oohashi<br><span class="sl-tag">Unlock condition</span></td>
+              <td class="sl-start">May 6</td>
+              <td class="is-long">Give her a Mad Bull (¥120) and Weird Takoyaki (¥400); the link starts on a later visit.<span class="sl-note">Mad Bull is sold in the dorm or at Iwatodai Station; the takoyaki at Octopia. Rank 3 introduces Akinari (Sun).</span></td>
+              <td>Mon, Wed, Sat · Daytime</td>
+              <td class="is-long">Playground, Naganaki Shrine</td>
+              <td><span class="sl-reward-ultimate">Attis</span><span class="sl-reward-memento">Memento: Bead Ring</span></td>
+            </tr>
+            <tr data-number="13" data-type="automatic">
+              <td>XIII</td>
+              <td class="sl-arcana">Death</td>
+              <td class="sl-person">Pharos<br><span class="sl-tag">Automatic</span></td>
+              <td class="sl-start">Jun 12</td>
+              <td class="is-long">Automatic.<span class="sl-note">Ranks up through the story and maxes on Nov 4.</span></td>
+              <td>Story events only</td>
+              <td class="is-long">—</td>
+              <td><span class="sl-reward-ultimate">Thanatos</span></td>
+            </tr>
+            <tr data-number="14" data-type="requirement">
+              <td>XIV</td>
+              <td class="sl-arcana">Temperance</td>
+              <td class="sl-person">Bebe (André Laurent Jean Geraux)<br><span class="sl-tag">Unlock condition</span></td>
+              <td class="sl-start">May 29</td>
+              <td class="is-long">Academics rank 2 and Hierophant rank 3; read the note on the Home Ec door.<span class="sl-note">Not available on holidays or during exams.</span></td>
+              <td>Tue, Wed, Fri · Daytime</td>
+              <td class="is-long">Home Economics Room / outside Classroom 2F</td>
+              <td><span class="sl-reward-ultimate">Yurlungur</span><span class="sl-reward-memento">Memento: Money Pouch</span></td>
+            </tr>
+            <tr data-number="15" data-type="requirement">
+              <td>XV</td>
+              <td class="sl-arcana">Devil</td>
+              <td class="sl-person">President Tanaka<br><span class="sl-tag">Unlock condition</span></td>
+              <td class="sl-start">Jun 23</td>
+              <td class="is-long">Charm rank 4, Hermit rank 4, and ¥40,000 over three days.<span class="sl-note">Ranks up whatever you answer, and needs no matching Persona.</span></td>
+              <td>Tue, Sat · Evening</td>
+              <td class="is-long">Paulownia Mall</td>
+              <td><span class="sl-reward-ultimate">Beelzebub</span><span class="sl-reward-memento">Memento: Thank-you Letter</span></td>
+            </tr>
+            <tr data-number="16" data-type="requirement">
+              <td>XVI</td>
+              <td class="sl-arcana">Tower</td>
+              <td class="sl-person">Mutatsu<br><span class="sl-tag">Unlock condition</span></td>
+              <td class="sl-start">May 28</td>
+              <td class="is-long">Strength rank 4 and Courage rank 2.<span class="sl-note">Yuko tells you about the monk once her link reaches rank 4.</span></td>
+              <td>Thu, Fri, Sat, Sun · Evening</td>
+              <td class="is-long">Club Escapade, Paulownia Mall</td>
+              <td><span class="sl-reward-ultimate">Chi You</span><span class="sl-reward-memento">Memento: Reserve Tag</span></td>
+            </tr>
+            <tr data-number="17" data-type="requirement">
+              <td>XVII</td>
+              <td class="sl-arcana">Star</td>
+              <td class="sl-person">Mamoru Hayase<br><span class="sl-tag">Unlock condition</span></td>
+              <td class="sl-start">Aug 3</td>
+              <td class="is-long">Courage rank 4 (Tough).</td>
+              <td>Wed, Fri, Sun · Daytime</td>
+              <td class="is-long">Bench across from the bookstore, Iwatodai Strip Mall</td>
+              <td><span class="sl-reward-ultimate">Helel</span><span class="sl-reward-memento">Memento: Car Key</span></td>
+            </tr>
+            <tr data-number="18" data-type="requirement">
+              <td>XVIII</td>
+              <td class="sl-arcana">Moon</td>
+              <td class="sl-person">Nozomi Suemitsu<br><span class="sl-tag">Unlock condition</span></td>
+              <td class="sl-start">May 29</td>
+              <td class="is-long">Magician rank 3 and Charm rank 2; Kenji tells you about him.<span class="sl-note">Also available during school holidays.</span></td>
+              <td>Mon – Sat · Daytime</td>
+              <td class="is-long">Paulownia Mall</td>
+              <td><span class="sl-reward-ultimate">Sandalphon</span><span class="sl-reward-memento">Memento: Gourmet License</span></td>
+            </tr>
+            <tr data-number="19" data-type="requirement">
+              <td>XIX</td>
+              <td class="sl-arcana">Sun</td>
+              <td class="sl-person">Akinari Kamiki<br><span class="sl-tag">Unlock condition</span></td>
+              <td class="sl-start">Aug 9</td>
+              <td class="is-long">Academics rank 4 and Hanged Man rank 3; find his pen with Koromaru's help.<span class="sl-note">Koromaru brings you the pen after he joins SEES on Aug 8.</span></td>
+              <td>Sun · Daytime</td>
+              <td class="is-long">Naganaki Shrine</td>
+              <td><span class="sl-reward-ultimate">Asura</span><span class="sl-reward-memento">Memento: Worn Notebook</span></td>
+            </tr>
+            <tr data-number="20" data-type="automatic">
+              <td>XX</td>
+              <td class="sl-arcana">Judgement</td>
+              <td class="sl-person">Nyx Annihilation Team<br><span class="sl-tag">Automatic</span></td>
+              <td class="sl-start">Dec 31</td>
+              <td class="is-long">Automatic, once the Fool link is maxed.<span class="sl-note">Ranks up while climbing the last block of Tartarus and can be maxed in a day.</span></td>
+              <td>Story events only</td>
+              <td class="is-long">Tartarus (final block)</td>
+              <td><span class="sl-reward-ultimate">Messiah</span></td>
+            </tr>
+            <tr data-number="21" data-type="free">
+              <td>—</td>
+              <td class="sl-arcana">Aeon</td>
+              <td class="sl-person">Aigis<br><span class="sl-tag">Free</span><span class="sl-tag is-romance">Romance</span></td>
+              <td class="sl-start">Jan 8</td>
+              <td class="is-long">None, after winter break.<span class="sl-note">Cannot be ranked on days off from school.</span></td>
+              <td>Mon – Sat · Daytime</td>
+              <td class="is-long">Classroom 2F, Gekkoukan High</td>
+              <td><span class="sl-reward-ultimate">Metatron</span><span class="sl-reward-memento">Memento: Charred Screw</span></td>
+            </tr>
+          </tbody>
         </table>
       </div>
 

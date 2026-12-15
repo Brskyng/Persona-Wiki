@@ -7,18 +7,6 @@
   const tableBody = document.getElementById("items-rows");
   const status = document.getElementById("items-status");
 
-  if (
-    !categoryChips ||
-    !tableChips ||
-    !(searchInput instanceof HTMLInputElement) ||
-    !(resetButton instanceof HTMLButtonElement) ||
-    !(tableHead instanceof HTMLTableRowElement) ||
-    !(tableBody instanceof HTMLTableSectionElement) ||
-    !status
-  ) {
-    throw new Error("Les éléments du catalogue d'objets sont introuvables.");
-  }
-
   const ALL = "__all__";
   const longColumns = /^(info|effect|location|equipment)/i;
   const dataUrl = new URL("../data/items-data.json", document.currentScript.src);
@@ -49,6 +37,14 @@
     return chip;
   }
 
+  // Picks a category or a table: the sort goes back to the first column.
+  function selectView(index, name) {
+    categoryIndex = index;
+    tableName = name;
+    resetSort();
+    renderAll();
+  }
+
   function countRows(tables) {
     return tables.reduce((total, table) => total + table.rows.length, 0);
   }
@@ -56,12 +52,9 @@
   function renderChips() {
     categoryChips.replaceChildren(
       ...categories.map((category, index) =>
-        createChip(category.name, countRows(category.tables), index === categoryIndex, () => {
-          categoryIndex = index;
-          tableName = ALL;
-          resetSort();
-          renderAll();
-        }),
+        createChip(category.name, countRows(category.tables), index === categoryIndex, () =>
+          selectView(index, ALL),
+        ),
       ),
     );
 
@@ -69,20 +62,14 @@
     const chips = [];
     if (tables.length > 1) {
       chips.push(
-        createChip("All", countRows(tables), tableName === ALL, () => {
-          tableName = ALL;
-          resetSort();
-          renderAll();
-        }),
+        createChip("All", countRows(tables), tableName === ALL, () => selectView(categoryIndex, ALL)),
       );
     }
     for (const table of tables) {
       chips.push(
-        createChip(table.name, table.rows.length, tables.length === 1 || tableName === table.name, () => {
-          tableName = table.name;
-          resetSort();
-          renderAll();
-        }),
+        createChip(table.name, table.rows.length, tables.length === 1 || tableName === table.name, () =>
+          selectView(categoryIndex, table.name),
+        ),
       );
     }
     tableChips.replaceChildren(...chips);
@@ -233,6 +220,8 @@
     }
   }
 
+  searchInput.form.addEventListener("submit", (event) => event.preventDefault());
+
   searchInput.addEventListener("input", () => {
     if (categories.length) {
       const { columns, rows } = currentView();
@@ -242,10 +231,7 @@
 
   resetButton.addEventListener("click", () => {
     searchInput.value = "";
-    if (!categories.length) return;
-    tableName = ALL;
-    resetSort();
-    renderAll();
+    if (categories.length) selectView(categoryIndex, ALL);
   });
 
   loadItems();

@@ -7,11 +7,16 @@
   var reset = document.getElementById("reset-filters");
   var status = document.getElementById("rq-status");
   var empty = document.getElementById("rq-empty");
-  var sections = document.querySelectorAll(".rq-period");
   var period = "all";
+  var count = 0;
 
-  var quests = Array.prototype.map.call(document.querySelectorAll(".rq-quest"), function (el) {
-    return { el: el, text: el.textContent.replace(/\s+/g, " ").toLowerCase() };
+  // Read each period once, with the searchable text of its requests.
+  var sections = Array.prototype.map.call(document.querySelectorAll(".rq-period"), function (section) {
+    var quests = Array.prototype.map.call(section.querySelectorAll(".rq-quest"), function (el) {
+      return { el: el, text: el.textContent.replace(/\s+/g, " ").toLowerCase() };
+    });
+    count += quests.length;
+    return { el: section, period: section.dataset.period, quests: quests };
   });
 
   function apply() {
@@ -19,24 +24,23 @@
     var total = 0;
 
     sections.forEach(function (section) {
-      var inPeriod = period === "all" || section.dataset.period === period;
+      var inPeriod = period === "all" || section.period === period;
       var shown = 0;
 
-      section.querySelectorAll(".rq-quest").forEach(function (el) {
-        var q = quests.find(function (item) { return item.el === el; });
+      section.quests.forEach(function (q) {
         var match = inPeriod && terms.every(function (t) { return q.text.indexOf(t) !== -1; });
-        el.hidden = !match;
+        q.el.hidden = !match;
         if (match) shown += 1;
       });
 
-      section.hidden = shown === 0;
+      section.el.hidden = shown === 0;
       total += shown;
     });
 
     empty.hidden = total !== 0;
-    status.textContent = total === quests.length
-      ? quests.length + " requests"
-      : total + " of " + quests.length + " requests";
+    status.textContent = total === count
+      ? count + " requests"
+      : total + " of " + count + " requests";
   }
 
   function select(value) {
@@ -53,6 +57,7 @@
     chip.addEventListener("click", function () { select(chip.dataset.filter); });
   });
 
+  search.form.addEventListener("submit", function (event) { event.preventDefault(); });
   search.addEventListener("input", apply);
 
   reset.addEventListener("click", function () {

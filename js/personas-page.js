@@ -14,23 +14,6 @@
   const tableBody = document.getElementById("persona-table-body");
   const viewButtons = Array.from(document.querySelectorAll("[data-view]"));
 
-  if (
-    !(searchInput instanceof HTMLInputElement) ||
-    !arcanaFilters ||
-    !skillElementFilters ||
-    !(maxLevelInput instanceof HTMLInputElement) ||
-    !maxLevelValue ||
-    !(sortSelect instanceof HTMLSelectElement) ||
-    !(sortDirectionButton instanceof HTMLButtonElement) ||
-    !(resetButton instanceof HTMLButtonElement) ||
-    !status ||
-    !grid ||
-    !tableWrap ||
-    !(tableBody instanceof HTMLTableSectionElement)
-  ) {
-    throw new Error("Les éléments du catalogue Persona sont introuvables.");
-  }
-
   const elementNames = {
     sla: "Slash",
     str: "Strike",
@@ -163,15 +146,20 @@
     return filtered;
   }
 
+  // First letter of the name, shown when a Persona has no portrait.
+  function makeFallback(persona) {
+    const fallback = document.createElement("span");
+    fallback.className = "persona-portrait-fallback";
+    fallback.textContent = persona.name.slice(0, 1);
+    fallback.setAttribute("aria-hidden", "true");
+    return fallback;
+  }
+
   function addPortrait(container, persona, compact = false) {
     container.className = `persona-portrait${compact ? " persona-portrait-compact" : ""}`;
 
     if (!persona.portrait) {
-      const fallback = document.createElement("span");
-      fallback.className = "persona-portrait-fallback";
-      fallback.textContent = persona.name.slice(0, 1);
-      fallback.setAttribute("aria-hidden", "true");
-      container.append(fallback);
+      container.append(makeFallback(persona));
       return;
     }
 
@@ -180,17 +168,9 @@
     image.alt = persona.name;
     image.loading = "lazy";
     image.decoding = "async";
-    image.addEventListener(
-      "error",
-      () => {
-        const fallback = document.createElement("span");
-        fallback.className = "persona-portrait-fallback";
-        fallback.textContent = persona.name.slice(0, 1);
-        fallback.setAttribute("aria-hidden", "true");
-        container.replaceChildren(fallback);
-      },
-      { once: true },
-    );
+    image.addEventListener("error", () => container.replaceChildren(makeFallback(persona)), {
+      once: true,
+    });
     container.append(image);
   }
 
@@ -321,7 +301,7 @@
       );
       renderChips(arcanaFilters, arcana, selectedArcana, (value) => {
         selectedArcana = value;
-        updateArcanaChips();
+        updateChips(arcanaFilters, selectedArcana);
         render();
       }, true, false);
       renderChips(
@@ -332,7 +312,7 @@
         selectedSkillElement,
         (value) => {
           selectedSkillElement = value;
-          updateSkillChips();
+          updateChips(skillElementFilters, selectedSkillElement);
           render();
         },
         true,
@@ -345,18 +325,10 @@
     }
   }
 
-  function updateArcanaChips() {
-    const current = arcanaFilters.querySelectorAll(".persona-chip");
-    for (const chip of current) {
-      const selected = (chip.dataset.value || "") === selectedArcana;
-      chip.classList.toggle("is-selected", selected);
-      chip.setAttribute("aria-pressed", String(selected));
-    }
-  }
-
-  function updateSkillChips() {
-    for (const chip of skillElementFilters.querySelectorAll(".persona-chip")) {
-      const selected = (chip.dataset.value || "") === selectedSkillElement;
+  // Marks the chip whose value matches the active filter.
+  function updateChips(container, activeValue) {
+    for (const chip of container.querySelectorAll(".persona-chip")) {
+      const selected = (chip.dataset.value || "") === activeValue;
       chip.classList.toggle("is-selected", selected);
       chip.setAttribute("aria-pressed", String(selected));
     }
@@ -378,8 +350,8 @@
     sortSelect.value = "level";
     sortDirection = 1;
     sortDirectionButton.textContent = "↑";
-    updateArcanaChips();
-    updateSkillChips();
+    updateChips(arcanaFilters, selectedArcana);
+    updateChips(skillElementFilters, selectedSkillElement);
     render();
   });
 
