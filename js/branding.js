@@ -6,7 +6,8 @@
     if (links.length === 0) return false;
 
     links.forEach((link) => {
-      link.textContent = "By Brskyng · menu by deltea";
+      link.textContent = "By Brskyng";
+      link.removeAttribute("href");
     });
 
     return true;

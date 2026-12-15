@@ -113,7 +113,6 @@ Persona-Wiki/
 
 - **Brskyng**
 - **Malefikosse**
-- Menu d’accueil : recréation du menu de Persona 3 Reload par [deltea](https://deltea.space)
 - Données des Personas : [ibunroku](https://www.ibunroku.com/p3r/personas)
 - Portraits des Personas : rendus de [Persona 5 Tactica](https://www.ibunroku.com/p5t/personas) (164) et de [Persona 3 Reload](https://www.ibunroku.com/p3r/personas) (22) via ibunroku, de Persona 5: The Phantom X (5), et 3 images fournies par l’équipe (Baal Zebul, Hecate, Mishaguji)
 - Données des compétences : [Megaten Fusion Tool](https://aqiu384.github.io/megaten-fusion-tool/p3r/skills)
