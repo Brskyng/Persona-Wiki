@@ -384,6 +384,15 @@ html.menu-already-entered:where(.home) main > div[class~="bg-bg/90"] {
   backdrop-filter: blur(6px);
 }
 
+/* The Personas panel changes height with the view (the table scrolls inside
+   a 60vh box), so its gradient uses fixed lengths instead of percentages:
+   the grid and table views then get the same shading as the full grid. */
+
+:where(html.wiki) .personas-panel {
+  background:
+    linear-gradient(160deg, rgba(1, 95, 204, .38) 0, rgba(3, 31, 100, .9) 1220px, rgba(2, 14, 54, .93) 3800px);
+}
+
 /* cyan wedge on the top-left corner */
 
 :where(html.wiki) .items-panel::before,
