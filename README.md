@@ -134,7 +134,7 @@ La liste complète est aussi visible sur le wiki, dans la rubrique **Credits** (
 
 ## Outils utilisés
 
-- Claude Sonnet 5.5 : récupération des données et des assets des sites mentionnés dans les crédits.
+- Claude Sonnet 5.5 : récupération des données et des assets des sites mentionnés dans les crédits et optimisation du code pour le rendu final.
 - Copilot : application du CSS sur toutes les pages.
 
 ---
